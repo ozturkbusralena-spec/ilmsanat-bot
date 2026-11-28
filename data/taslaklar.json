@@ -9036,5 +9036,11 @@
     "tur": "tablo",
     "durum": "kacirildi",
     "guncelleme": "2026-11-28T12:27:53.814Z"
+  },
+  "2026-11-28_1800_haber": {
+    "zaman": "2026-11-28T17:00:00.000Z",
+    "tur": "haber",
+    "durum": "kacirildi",
+    "guncelleme": "2026-11-28T20:27:50.001Z"
   }
 }
