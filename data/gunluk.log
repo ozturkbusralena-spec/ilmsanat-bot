@@ -1,5 +1,3 @@
-2.11.2026, 16:30:02 [2026-11-02_1800_haber] üretim başladı (haber)
-2.11.2026, 16:30:15 Seçilen haber: Anadolu Agency — Iran’s national security chief, Russian president discuss regional developments, reaffirm strategic cooperation (İran Ulusal Güvenlik Konseyi sekreterinin Putin ile bölgesel gelişmeleri görüşmesi, ABD-İran savaşı gölgesinde Rusya'nın Orta Doğu'daki rolünü gösteren, Anadolu dahil birden fazla kaynakta yer alan ve henüz işlenmemiş önemli bir büyük güç gelişmesidir.)
 2.11.2026, 16:30:44 [2026-11-02_1800_haber] Magnific: ses, görseller, müzik…
 2.11.2026, 16:31:07 [2026-11-02_1800_haber] Kling hareket klipleri (2)…
 2.11.2026, 16:45:04 Kling sahne 2 başarısız, durağan görsel kullanılacak: Magnific /v1/ai/image-to-video/kling-v2-6-pro: 13 dakikada bitmedi
@@ -1998,3 +1996,5 @@
 28.11.2026, 21:27:49 Tek tur başladı
 28.11.2026, 21:27:50 ALARM 18:00 HABER kaçırıldı: o saatlerde bot hiç çalışmadı (GitHub zamanlayıcısı gecikti).
 28.11.2026, 21:27:53 Tek tur bitti
+29.11.2026, 02:29:28 Tek tur başladı
+29.11.2026, 02:29:31 Tek tur bitti
