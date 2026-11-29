@@ -9042,5 +9042,369 @@
     "tur": "haber",
     "durum": "kacirildi",
     "guncelleme": "2026-11-28T20:27:50.001Z"
+  },
+  "2026-11-29_0900_haber": {
+    "zaman": "2026-11-29T08:00:00.000Z",
+    "tur": "haber",
+    "durum": "paylasildi",
+    "guncelleme": "2026-11-29T09:34:35.726Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-11-29_0900_haber/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1DeFOekApFDxic-REfjKe6Tf_nVLGcrIh&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-11-29_0900_haber/kapak_kucuk.jpg",
+    "aciklama": "Pakistan Sends Troops to Saudi Arabia\n\nThe Pakistan Army held a send-off ceremony on Saturday for troops proceeding to Saudi Arabia. Defence Minister Khawaja Muhammad Asif, Saudi Ambassador Rajeh Tami Albugamy, Chief of General Staff Lt. Gen. Omer Ahmed Bokhari and Lahore Corps Commander Lt. Gen. Muhammad Umer Bashir attended. According to the army, the soldiers will carry out assigned responsibilities within Saudi territory under agreed commitments and the established framework of defence cooperation.\n\nThe army described the deployment as a sign of Pakistan's commitment to the kingdom's security, sovereignty and territorial integrity, and to the sanctity of the Two Noble Sanctuaries in Mecca and Medina. Anadolu Agency reports the move comes amid growing Houthi attacks and emerging security concerns.\n\nPakistan and Saudi Arabia signed a mutual defence pact last year. It led to a trilateral pact signed in Mecca in August by Turkish President Recep Tayyip Erdogan, Pakistani Prime Minister Shehbaz Sharif and Saudi Crown Prince Mohammed bin Salman, aimed at collective deterrence and defence. Days before the deployment, the pact's defence and foreign ministers met in Islamabad.\n\nSource: Anadolu Agency, Middle East Eye\n\n#Pakistan #SaudiArabia #Turkey #DefencePact #MiddleEast #Geopolitics #Security #Houthis #IlmSanat",
+    "baslik": "Pakistan Sends Troops to Saudi Arabia",
+    "plan": {
+      "etiket": "KEY DEVELOPMENT",
+      "baslik": "Pakistan Sends **Troops** to **Saudi Arabia**",
+      "hook_satirlar": [
+        "Pakistan is sending",
+        "soldiers to defend",
+        "**Saudi Arabia**"
+      ],
+      "cumleler": [
+        "Pakistan is sending soldiers to defend Saudi Arabia.",
+        "On Saturday, the army held a send-off ceremony for troops bound for the kingdom.",
+        "Defence Minister Khawaja Asif and Saudi Ambassador Rajeh Albugamy attended.",
+        "The army says the troops will serve inside Saudi territory under an agreed defence framework.",
+        "It pledged to guard the kingdom's sovereignty and the holy sanctuaries of Mecca and Medina.",
+        "A bilateral defence pact from last year grew into a trilateral deal with Turkey, signed in Mecca in August.",
+        "Days ago, its ministers met in Islamabad and reaffirmed their support for defending the kingdom."
+      ],
+      "sahneler": [
+        {
+          "cumle": 0,
+          "gorsel_prompt": "19th-century academic oil painting, columns of soldier silhouettes marching toward a desert horizon at dusk, dark desaturated navy sky with muted brass light, dramatic chiaroscuro, cinematic wide composition, visible brushstrokes, no faces, no text",
+          "hareket_prompt": "slow push-in toward the horizon, dust drifting gently, soft light flicker"
+        },
+        {
+          "cumle": 1,
+          "gorsel_prompt": "19th-century academic oil painting, military parade ground at evening with ranks of soldiers seen from behind, brass band instruments glinting, dark navy and muted brass tones, dramatic chiaroscuro, visible brushstrokes, no faces, no flags, no text",
+          "hareket_prompt": "slow lateral drift along the ranks, faint mist, gentle light flicker"
+        },
+        {
+          "cumle": 3,
+          "gorsel_prompt": "antique copperplate engraving style map of the Arabian Peninsula and Arabian Sea, compass rose, sea routes, aged paper in navy and muted brass tones, dramatic vignette lighting, no letters or text",
+          "hareket_prompt": "slow push-in across the map toward the Arabian Peninsula, subtle light sweep"
+        },
+        {
+          "cumle": 4,
+          "gorsel_prompt": "19th-century orientalist oil painting, distant view of a sacred mosque with minarets under a dark navy night sky, warm brass lamplight glowing, dramatic chiaroscuro, visible brushstrokes, no people's faces, no text",
+          "hareket_prompt": "very slow push-in, drifting clouds, lamplight softly flickering"
+        },
+        {
+          "cumle": 5,
+          "gorsel_prompt": "19th-century academic oil painting, three ornate brass seals resting on an unsigned parchment treaty on a dark wooden table, candlelight, navy shadows, dramatic chiaroscuro, visible brushstrokes, no text or letters",
+          "hareket_prompt": "slow overhead drift across the table, candle flame gently flickering"
+        },
+        {
+          "cumle": 6,
+          "gorsel_prompt": "19th-century academic oil painting, grand government hall at night with a long empty conference table and tall windows, muted brass chandeliers, dark navy tones, dramatic chiaroscuro, visible brushstrokes, no faces, no text",
+          "hareket_prompt": "slow push-in down the length of the table, soft chandelier light flicker"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "damga",
+          "cumle": 1,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "SEND-OFF\nCEREMONY",
+          "alt": "Saturday"
+        },
+        {
+          "tur": "kartlar",
+          "cumle": 2,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "PAKISTAN",
+              "unvan": "Defence Minister Khawaja Asif",
+              "cumle": 2
+            },
+            {
+              "ulke": "SAUDI ARABIA",
+              "unvan": "Ambassador Rajeh Albugamy",
+              "cumle": 2
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 4,
+          "satirlar": [
+            "Protecting",
+            "**Mecca** and Medina"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "kartlar",
+          "cumle": 5,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "TURKEY",
+              "unvan": "President Erdogan",
+              "cumle": 5
+            },
+            {
+              "ulke": "PAKISTAN",
+              "unvan": "PM Shehbaz Sharif",
+              "cumle": 5
+            },
+            {
+              "ulke": "SAUDI ARABIA",
+              "unvan": "Crown Prince Mohammed bin Salman",
+              "cumle": 5
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        }
+      ],
+      "aciklama": "Pakistan Sends Troops to Saudi Arabia\n\nThe Pakistan Army held a send-off ceremony on Saturday for troops proceeding to Saudi Arabia. Defence Minister Khawaja Muhammad Asif, Saudi Ambassador Rajeh Tami Albugamy, Chief of General Staff Lt. Gen. Omer Ahmed Bokhari and Lahore Corps Commander Lt. Gen. Muhammad Umer Bashir attended. According to the army, the soldiers will carry out assigned responsibilities within Saudi territory under agreed commitments and the established framework of defence cooperation.\n\nThe army described the deployment as a sign of Pakistan's commitment to the kingdom's security, sovereignty and territorial integrity, and to the sanctity of the Two Noble Sanctuaries in Mecca and Medina. Anadolu Agency reports the move comes amid growing Houthi attacks and emerging security concerns.\n\nPakistan and Saudi Arabia signed a mutual defence pact last year. It led to a trilateral pact signed in Mecca in August by Turkish President Recep Tayyip Erdogan, Pakistani Prime Minister Shehbaz Sharif and Saudi Crown Prince Mohammed bin Salman, aimed at collective deterrence and defence. Days before the deployment, the pact's defence and foreign ministers met in Islamabad.\n\nSource: Anadolu Agency, Middle East Eye\n\n#Pakistan #SaudiArabia #Turkey #DefencePact #MiddleEast #Geopolitics #Security #Houthis #IlmSanat",
+      "tur": "haber",
+      "kaynaklar": [
+        {
+          "ad": "Anadolu Agency",
+          "baslik": "Pakistan deploys troops to Saudi Arabia in face of growing attacks by Houthis",
+          "link": "https://www.aa.com.tr/en/asia-pacific/pakistan-deploys-troops-to-saudi-arabia-in-face-of-growing-attacks-by-houthis/4141780"
+        },
+        {
+          "ad": "Middle East Eye",
+          "baslik": "Pakistan army holds send-off ceremony for troops proceeding to Saudi Arabia",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/pakistan-army-holds-send-ceremony-troops-deploying-saudi-arabia"
+        }
+      ]
+    },
+    "sonuc": "📸 Instagram: https://www.instagram.com/reel/DgUhIN2xWq5/\n\n🎵 TikTok taslağı: gelen kutuna gönderildi — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
+    "tiktokTamam": true
+  },
+  "2026-11-29_1100_tablo": {
+    "zaman": "2026-11-29T10:00:00.000Z",
+    "tur": "tablo",
+    "durum": "paylasildi",
+    "guncelleme": "2026-11-29T10:03:34.437Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-11-29_1100_tablo/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1F0tjVgmjsISc-pP2OvqoJLtuAw84hpth&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-11-29_1100_tablo/kapak_kucuk.jpg",
+    "aciklama": "Gérôme's Palm Trees Before the Orient\n\n\"Study of Palm Trees\" by the French painter Jean-Léon Gérôme (Vesoul 1824–1904 Paris) is dated 1855/56, around the time of the artist's first journey to Egypt. Executed in oil on canvas and later laid down on board, the study records the forms of trunks and fronds and the play of light with a directness rarely found in his highly finished exhibition pictures.\n\nGérôme trained in Paris under Paul Delaroche and went on to become one of the most influential teachers at the École des Beaux-Arts. His meticulously detailed Orientalist scenes brought him great success in the nineteenth century. Modern scholarship, however, has examined how such works presented the Middle East and North Africa as timeless and unchanging, shaped as much by European expectations as by observation.\n\nSmall studies like this one help to complicate that picture: they show the artist looking closely at a landscape before its elements were reassembled into composed, staged canvases. The work is in the collection of The Metropolitan Museum of Art, New York.\n\nSource: The Metropolitan Museum of Art\n\n#Gerome #JeanLeonGerome #Orientalism #OrientalistArt #19thCenturyArt #MetMuseum #ArtHistory #Egypt #OilStudy #IlmSanat",
+    "baslik": "Gérôme's Palm Trees Before the Orient",
+    "plan": {
+      "baslik": "Gérôme's **Palm Trees** Before the **Orient**",
+      "hook_satirlar": [
+        "Before his staged Orients,",
+        "Gérôme simply painted",
+        "**palm trees**"
+      ],
+      "cumleler": [
+        "Before his famous staged Orients, Jean-Léon Gérôme simply painted palm trees.",
+        "This small study is dated 1855 to 1856, around the time of his first journey to Egypt.",
+        "Painted in oil on canvas and later laid down on board, it captures trunks, fronds and light with direct, unpolished strokes.",
+        "Born in Vesoul in 1824, Gérôme trained in Paris under Paul Delaroche.",
+        "He became one of the most influential teachers at the École des Beaux-Arts.",
+        "His finished Orientalist canvases, prized for precision, are now criticised for presenting an imagined, timeless East.",
+        "Studies like this reveal the direct observation that fed those carefully composed pictures.",
+        "Today it belongs to The Metropolitan Museum of Art in New York."
+      ],
+      "odaklar": [
+        {
+          "cumle": 0,
+          "odak": "genel"
+        },
+        {
+          "cumle": 1,
+          "odak": "orta"
+        },
+        {
+          "cumle": 2,
+          "odak": "sol_ust"
+        },
+        {
+          "cumle": 3,
+          "odak": "sag_ust"
+        },
+        {
+          "cumle": 5,
+          "odak": "sol_alt"
+        },
+        {
+          "cumle": 7,
+          "odak": "genel"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "damga",
+          "cumle": 1,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "OIL STUDY",
+          "alt": "1855/56"
+        },
+        {
+          "tur": "damga",
+          "cumle": 3,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "JEAN-LÉON\nGÉRÔME",
+          "alt": "1824–1904"
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 5,
+          "satirlar": [
+            "Precise in detail,",
+            "**imagined** in vision"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 6,
+          "satirlar": [
+            "Observation",
+            "behind the **fantasy**"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        }
+      ],
+      "aciklama": "Gérôme's Palm Trees Before the Orient\n\n\"Study of Palm Trees\" by the French painter Jean-Léon Gérôme (Vesoul 1824–1904 Paris) is dated 1855/56, around the time of the artist's first journey to Egypt. Executed in oil on canvas and later laid down on board, the study records the forms of trunks and fronds and the play of light with a directness rarely found in his highly finished exhibition pictures.\n\nGérôme trained in Paris under Paul Delaroche and went on to become one of the most influential teachers at the École des Beaux-Arts. His meticulously detailed Orientalist scenes brought him great success in the nineteenth century. Modern scholarship, however, has examined how such works presented the Middle East and North Africa as timeless and unchanging, shaped as much by European expectations as by observation.\n\nSmall studies like this one help to complicate that picture: they show the artist looking closely at a landscape before its elements were reassembled into composed, staged canvases. The work is in the collection of The Metropolitan Museum of Art, New York.\n\nSource: The Metropolitan Museum of Art\n\n#Gerome #JeanLeonGerome #Orientalism #OrientalistArt #19thCenturyArt #MetMuseum #ArtHistory #Egypt #OilStudy #IlmSanat",
+      "etiket": "ORIENTALIST ART",
+      "tur": "tablo",
+      "eser": {
+        "baslik": "Study of Palm Trees",
+        "ressam": "Jean-Léon Gérôme",
+        "ressamBilgi": "French, Vesoul 1824–1904 Paris",
+        "tarih": "1855/56",
+        "teknik": "Oil on canvas, laid down on board",
+        "gorsel": "https://images.metmuseum.org/CRDImages/ep/original/DP354141.jpg",
+        "link": "https://www.metmuseum.org/art/collection/search/441364",
+        "kaynak": "The Metropolitan Museum of Art"
+      },
+      "kaynaklar": [
+        {
+          "ad": "The Metropolitan Museum of Art",
+          "baslik": "Study of Palm Trees",
+          "link": "https://www.metmuseum.org/art/collection/search/441364"
+        }
+      ]
+    },
+    "sonuc": "📸 Instagram: https://www.instagram.com/reel/DgUkKwIhynS/\n\n🎵 TikTok taslağı: yüklendi, TikTok işliyor (bazen 20–30 dk sürüyor; sonra gelen kutuna düşer) — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
+    "tiktokTamam": true
+  },
+  "2026-11-29_1400_analiz": {
+    "zaman": "2026-11-29T13:00:00.000Z",
+    "tur": "analiz",
+    "durum": "onay_bekliyor",
+    "guncelleme": "2026-11-29T10:11:40.273Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-11-29_1400_analiz/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1BjOD46jRnuL0Dh1SXJcuIPavk5Ebtesx&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-11-29_1400_analiz/kapak_kucuk.jpg",
+    "aciklama": "Where Is the War in Iran Heading?\n\nAnadolu Agency (AA), Türkiye's state news agency, has published a piece in its Analysis section titled \"Where is the war in Iran heading?\" (İran'da savaş nereye gidiyor?).\n\nRather than reporting a single development, the analysis frames the conflict around its trajectory, treating the war's direction as an open question rather than a settled outcome.\n\nThis video credits the Anadolu Agency Analysis desk as its source; readers are encouraged to consult the original article for the full argument.\n\nSource: Anadolu Ajansı (Anadolu Agency), Analysis\n\n#Iran #MiddleEast #Geopolitics #Analysis #AnadoluAgency #War #InternationalRelations #WorldNews #IlmSanat",
+    "baslik": "Where Is the War in Iran Heading?",
+    "plan": {
+      "etiket": "ANALYSIS",
+      "baslik": "Where Is **the War in Iran** Heading?",
+      "hook_satirlar": [
+        "Anadolu Agency asks",
+        "where the war in Iran",
+        "goes **next**"
+      ],
+      "cumleler": [
+        "Anadolu Agency is asking where the war in Iran goes next.",
+        "The question comes from the agency's analysis desk, not its breaking news wire.",
+        "That distinction matters.",
+        "Headlines track each new development; analysis looks past them, toward the direction of the conflict.",
+        "Iran sits at the centre of that question.",
+        "What happens there next will shape everything that follows.",
+        "By posing it as a question, the agency treats the war as unsettled, its course still open.",
+        "Ilm Sanat will follow where that question leads."
+      ],
+      "sahneler": [
+        {
+          "cumle": 0,
+          "gorsel_prompt": "19th-century academic oil painting of a vast Persian plateau at dusk, distant mountain ridges under heavy storm clouds, a lone caravan road vanishing toward the horizon, dark desaturated navy and muted brass tones, dramatic chiaroscuro, cinematic composition, visible brushstrokes, no text, no people's faces",
+          "hareket_prompt": "slow push-in along the road toward the horizon, clouds drifting gently, faint light flicker on the ridges"
+        },
+        {
+          "cumle": 1,
+          "gorsel_prompt": "Dim 19th-century study interior, a writing desk with an oil lamp, scattered dispatches, a brass compass and an antique map of Persia, dark navy shadows and muted brass highlights, dramatic chiaroscuro, copperplate engraving texture blended with oil painting, visible brushstrokes, no legible text",
+          "hareket_prompt": "gentle drift across the desk, lamp flame flickering softly, dust motes floating in the light"
+        },
+        {
+          "cumle": 3,
+          "gorsel_prompt": "Antique engraved map of Iran and the surrounding region on aged parchment, brass dividers resting on it, a candle casting long shadows, desaturated navy and brass palette, dramatic chiaroscuro, cinematic top-down composition, no letters or labels visible",
+          "hareket_prompt": "slow overhead push-in toward the centre of the map, candlelight flickering gently"
+        },
+        {
+          "cumle": 4,
+          "gorsel_prompt": "19th-century academic oil painting of a Persian city skyline with domes and minarets silhouetted against a smoky twilight sky, muted brass glow on the horizon, dark navy tones, dramatic chiaroscuro, visible brushstrokes, no people, no text",
+          "hareket_prompt": "slow lateral drift across the skyline, haze and mist moving softly, subtle glow pulsing on the horizon"
+        },
+        {
+          "cumle": 6,
+          "gorsel_prompt": "Symbolic oil painting of a crossroads in a mountain pass, several roads diverging into fog under a brooding sky, a single lantern on a stone marker, dark desaturated navy and muted brass tones, dramatic chiaroscuro, cinematic composition, visible brushstrokes, no text",
+          "hareket_prompt": "slow push-in toward the crossroads, fog rolling gently, lantern light flickering"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "kartlar",
+          "cumle": 1,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "ANADOLU AGENCY",
+              "unvan": "Analysis desk poses the question",
+              "cumle": 1
+            },
+            {
+              "ulke": "IRAN",
+              "unvan": "Centre of the war",
+              "cumle": 4
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "damga",
+          "cumle": 3,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "AA\nANALYSIS",
+          "alt": "Beyond the headlines"
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 6,
+          "satirlar": [
+            "The war's course",
+            "remains **open**"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        }
+      ],
+      "aciklama": "Where Is the War in Iran Heading?\n\nAnadolu Agency (AA), Türkiye's state news agency, has published a piece in its Analysis section titled \"Where is the war in Iran heading?\" (İran'da savaş nereye gidiyor?).\n\nRather than reporting a single development, the analysis frames the conflict around its trajectory, treating the war's direction as an open question rather than a settled outcome.\n\nThis video credits the Anadolu Agency Analysis desk as its source; readers are encouraged to consult the original article for the full argument.\n\nSource: Anadolu Ajansı (Anadolu Agency), Analysis\n\n#Iran #MiddleEast #Geopolitics #Analysis #AnadoluAgency #War #InternationalRelations #WorldNews #IlmSanat",
+      "tur": "analiz",
+      "kaynaklar": [
+        {
+          "ad": "Anadolu Ajansı Analiz",
+          "baslik": "İran'da savaş nereye gidiyor?",
+          "link": "https://www.aa.com.tr/tr/analiz/iranda-savas-nereye-gidiyor/4135464"
+        }
+      ]
+    }
   }
 }
