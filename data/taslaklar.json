@@ -9304,8 +9304,8 @@
   "2026-11-29_1400_analiz": {
     "zaman": "2026-11-29T13:00:00.000Z",
     "tur": "analiz",
-    "durum": "onay_bekliyor",
-    "guncelleme": "2026-11-29T10:11:40.273Z",
+    "durum": "suresi_gecti",
+    "guncelleme": "2026-11-29T17:54:55.644Z",
     "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-11-29_1400_analiz/video.mp4",
     "driveUrl": "https://drive.usercontent.google.com/download?id=1BjOD46jRnuL0Dh1SXJcuIPavk5Ebtesx&export=download&confirm=t",
     "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-11-29_1400_analiz/kapak_kucuk.jpg",
@@ -9406,5 +9406,130 @@
         }
       ]
     }
+  },
+  "2026-11-29_1800_haber": {
+    "zaman": "2026-11-29T17:00:00.000Z",
+    "tur": "haber",
+    "durum": "paylasildi",
+    "guncelleme": "2026-11-29T18:09:55.630Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-11-29_1800_haber/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1VyvHHHLsM3s8TZvXtCHLA-nqIFSHBNs3&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-11-29_1800_haber/kapak_kucuk.jpg",
+    "aciklama": "Iran weighs military plans to break US blockade\n\nNozar Nemati, deputy commander of Iran's army ground forces, said on Sunday that plans to break the US naval blockade by military means are under consideration. He stated that Supreme Leader Mojtaba Khamenei places particular importance on ending the blockade, and that no nation would accept a prolonged one. \"We in the military cannot wait for diplomacy to break the blockade,\" he said, while noting that diplomatic efforts continue.\n\nThe standoff follows the war launched by the US and Israel against Iran on February 28. Iran closed the Strait of Hormuz on March 2, and Washington responded by imposing a naval blockade on April 13. Iranian oil exports have fallen sharply since the blockade began.\n\nSource: Anadolu Agency, Middle East Monitor\n\n#Iran #StraitOfHormuz #NavalBlockade #USA #MiddleEast #Geopolitics #Oil #PersianGulf #IlmSanat",
+    "baslik": "Iran weighs military plans to break US blockade",
+    "plan": {
+      "etiket": "ESCALATION",
+      "baslik": "Iran weighs **military plans** to break **US blockade**",
+      "hook_satirlar": [
+        "Iran's army weighs",
+        "**force** to break",
+        "the US naval blockade"
+      ],
+      "cumleler": [
+        "Iran's army says it is weighing military plans to break the US naval blockade.",
+        "Nozar Nemati, deputy commander of the army's ground forces, made the remarks on Sunday.",
+        "He said Supreme Leader Mojtaba Khamenei places special weight on ending the blockade.",
+        "The military, he said, cannot wait for diplomacy, though diplomatic efforts continue.",
+        "Iran shut the Strait of Hormuz on March 2, days after the US and Israel launched a war against it on February 28.",
+        "Washington answered with a naval blockade on April 13.",
+        "Iranian oil exports have fallen sharply ever since."
+      ],
+      "sahneler": [
+        {
+          "cumle": 0,
+          "gorsel_prompt": "19th-century academic oil painting of grey warships forming a cordon across a dark sea at dusk, silhouettes of naval vessels against a stormy sky, dark desaturated navy and muted brass tones, dramatic chiaroscuro, cinematic composition, visible brushstrokes, no text",
+          "hareket_prompt": "slow push-in toward the line of ships, drifting low clouds, faint shimmer on the water"
+        },
+        {
+          "cumle": 1,
+          "gorsel_prompt": "19th-century academic oil painting of a dim military command room, a long table with campaign maps and brass compasses, a uniformed figure seen only in silhouette from behind beside a window, dark navy and muted brass tones, dramatic chiaroscuro, visible brushstrokes, no text",
+          "hareket_prompt": "gentle lateral drift across the table, soft lamp light flicker"
+        },
+        {
+          "cumle": 3,
+          "gorsel_prompt": "Symbolic 19th-century oil painting of a sealed diplomatic envelope and a quill resting beside a brass telescope and an officer's sabre on a dark wooden desk, candlelight, dark desaturated navy and brass tones, chiaroscuro, visible brushstrokes, no text or letters",
+          "hareket_prompt": "slow push-in on the desk objects, candle flame gently flickering"
+        },
+        {
+          "cumle": 4,
+          "gorsel_prompt": "Antique copperplate engraving style map of the Strait of Hormuz and the Persian Gulf coastline, narrow channel between rugged shores, aged parchment in muted navy and brass tones, dramatic vignette lighting, no lettering or labels",
+          "hareket_prompt": "slow zoom into the narrow strait, subtle drifting mist over the map"
+        },
+        {
+          "cumle": 5,
+          "gorsel_prompt": "19th-century academic oil painting of a large naval fleet at anchor on open sea under heavy clouds, distant coastline barely visible, dark desaturated navy and muted brass tones, dramatic chiaroscuro, cinematic wide composition, visible brushstrokes, no flags or text",
+          "hareket_prompt": "slow drift right along the fleet, clouds moving gently overhead"
+        },
+        {
+          "cumle": 6,
+          "gorsel_prompt": "19th-century academic oil painting of an idle oil tanker port at night, empty quays, silent storage tanks and still cranes, lone lantern glow on dark water, desaturated navy and brass tones, chiaroscuro, visible brushstrokes, no text",
+          "hareket_prompt": "slow pull-back from the empty quay, faint lantern flicker, light mist over water"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "kartlar",
+          "cumle": 1,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "NOZAR NEMATI",
+              "unvan": "Deputy commander, Iran army ground forces",
+              "cumle": 1
+            },
+            {
+              "ulke": "MOJTABA KHAMENEI",
+              "unvan": "Supreme Leader of Iran",
+              "cumle": 2
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "damga",
+          "cumle": 4,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "HORMUZ\nCLOSED",
+          "alt": "March 2"
+        },
+        {
+          "tur": "damga",
+          "cumle": 5,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "US NAVAL\nBLOCKADE",
+          "alt": "Since April 13"
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 6,
+          "satirlar": [
+            "Iranian oil exports",
+            "**falling** sharply"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        }
+      ],
+      "aciklama": "Iran weighs military plans to break US blockade\n\nNozar Nemati, deputy commander of Iran's army ground forces, said on Sunday that plans to break the US naval blockade by military means are under consideration. He stated that Supreme Leader Mojtaba Khamenei places particular importance on ending the blockade, and that no nation would accept a prolonged one. \"We in the military cannot wait for diplomacy to break the blockade,\" he said, while noting that diplomatic efforts continue.\n\nThe standoff follows the war launched by the US and Israel against Iran on February 28. Iran closed the Strait of Hormuz on March 2, and Washington responded by imposing a naval blockade on April 13. Iranian oil exports have fallen sharply since the blockade began.\n\nSource: Anadolu Agency, Middle East Monitor\n\n#Iran #StraitOfHormuz #NavalBlockade #USA #MiddleEast #Geopolitics #Oil #PersianGulf #IlmSanat",
+      "tur": "haber",
+      "kaynaklar": [
+        {
+          "ad": "Anadolu Agency",
+          "baslik": "Iranian commander says military plans under consideration to break US naval blockade",
+          "link": "https://www.aa.com.tr/en/middle-east/iranian-commander-says-military-plans-under-consideration-to-break-us-naval-blockade/4142148"
+        },
+        {
+          "ad": "Middle East Monitor",
+          "baslik": "Iranian commander says military plans under consideration to break US naval blockade",
+          "link": "https://www.middleeastmonitor.com/20261129-iranian-commander-says-military-plans-under-consideration-to-break-us-naval-blockade/"
+        }
+      ]
+    },
+    "sonuc": "📸 Instagram: https://www.instagram.com/reel/DgVbzsIJOGT/\n\n🎵 TikTok taslağı: yüklendi, TikTok işliyor (bazen 20–30 dk sürüyor; sonra gelen kutuna düşer) — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
+    "tiktokTamam": true
   }
 }
