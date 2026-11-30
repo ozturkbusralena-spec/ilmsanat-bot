@@ -9531,5 +9531,150 @@
     },
     "sonuc": "📸 Instagram: https://www.instagram.com/reel/DgVbzsIJOGT/\n\n🎵 TikTok taslağı: yüklendi, TikTok işliyor (bazen 20–30 dk sürüyor; sonra gelen kutuna düşer) — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
     "tiktokTamam": true
+  },
+  "2026-11-30_0900_haber": {
+    "zaman": "2026-11-30T08:00:00.000Z",
+    "tur": "haber",
+    "durum": "kacirildi",
+    "guncelleme": "2026-11-30T16:00:43.335Z"
+  },
+  "2026-11-30_1400_analiz": {
+    "zaman": "2026-11-30T13:00:00.000Z",
+    "tur": "analiz",
+    "durum": "kacirildi",
+    "guncelleme": "2026-11-30T16:00:43.899Z"
+  },
+  "2026-11-30_1800_haber": {
+    "zaman": "2026-11-30T17:00:00.000Z",
+    "tur": "haber",
+    "durum": "paylasildi",
+    "guncelleme": "2026-11-30T17:04:09.317Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-11-30_1800_haber/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1jdjfXrIudFUf7cfS7pqRxEYA9kRY1VDd&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-11-30_1800_haber/kapak_kucuk.jpg",
+    "aciklama": "Israel Clears Foreign Troops for Gaza\n\nIsrael's cabinet has approved an initial pilot deployment of the International Stabilization Force (ISF) into Gaza, defining its sole mission as disarming Hamas. The Israeli Foreign Ministry said no reconstruction will begin before the entire Strip is demilitarised. Israel's public broadcaster KAN reported the decision followed US pressure and talks between Prime Minister Benjamin Netanyahu and Trump envoy Jared Kushner.\n\nThe ISF was authorised by UN Security Council Resolution 2803 in November 2025, endorsing President Donald Trump's 20-point plan. Its UN-envisaged role is broader: protecting civilians and aid operations, securing borders, training Palestinian police and helping demilitarise the territory. Commanded by US Major-General Jasper Jeffers, it is expected to grow to 20,000 soldiers, yet only six countries have pledged troops. Nickolay Mladenov of the Board of Peace called the approval a meaningful step.\n\nHamas spokesman Hazem Qassem said the deployment must not detract from Israel's ceasefire commitments, including entry of the technocratic committee, aid access and lifting the blockade. Gaza's health ministry reports at least 1,720 Palestinians killed since the October 2025 ceasefire, while about 100,000 tents remain stuck outside the enclave.\n\nSource: Anadolu Agency, Middle East Eye, Al Jazeera\n\n#Gaza #Palestine #Israel #Hamas #ISF #BoardOfPeace #UNSecurityCouncil #MiddleEast #Geopolitics #IlmSanat",
+    "baslik": "Israel Clears Foreign Troops for Gaza",
+    "plan": {
+      "etiket": "KEY DEVELOPMENT",
+      "baslik": "Israel Clears **Foreign Troops** for **Gaza**",
+      "hook_satirlar": [
+        "Foreign troops cleared for Gaza",
+        "with a single mission:",
+        "**disarming** Hamas"
+      ],
+      "cumleler": [
+        "Israel has cleared the first foreign troops for Gaza, with a single mission: disarming Hamas.",
+        "Its cabinet approved a pilot deployment of the US-led International Stabilization Force.",
+        "The UN mandate is far broader, including protecting civilians and training a Palestinian police force.",
+        "Israel says reconstruction will not start until the entire Strip is demilitarised.",
+        "Hamas says the deployment cannot replace Israel's ceasefire obligations, including lifting the blockade.",
+        "Only six countries have pledged soldiers, and no start date or size has been announced.",
+        "Since the October 2025 ceasefire, at least 1,720 Palestinians have been killed."
+      ],
+      "sahneler": [
+        {
+          "cumle": 0,
+          "gorsel_prompt": "19th-century academic oil painting, silhouettes of a column of foreign soldiers approaching a ruined coastal city at dusk, dark desaturated navy and muted brass tones, dramatic chiaroscuro, smoke over shattered rooftops, cinematic wide composition, visible brushstrokes, no text",
+          "hareket_prompt": "slow push-in toward the column, drifting smoke, faint flicker of distant light"
+        },
+        {
+          "cumle": 1,
+          "gorsel_prompt": "19th-century academic oil painting, a dim government council chamber with a long wooden table, scattered papers and a single brass lamp, empty chairs, dark navy and muted brass palette, dramatic chiaroscuro, visible brushstrokes, no people's faces, no text",
+          "hareket_prompt": "gentle lateral drift along the table, soft lamp light flicker"
+        },
+        {
+          "cumle": 2,
+          "gorsel_prompt": "antique copperplate engraving style map of the Gaza coastline and Mediterranean shore, muted brass and navy tones, aged paper texture, dramatic vignette lighting, cinematic composition, no letters or text",
+          "hareket_prompt": "slow push-in over the coastline, subtle light sweep across the map"
+        },
+        {
+          "cumle": 4,
+          "gorsel_prompt": "19th-century academic oil painting, closed iron gates of a desert border crossing with lines of waiting supply wagons, dark desaturated navy and muted brass tones, overcast sky, dramatic chiaroscuro, visible brushstrokes, no text",
+          "hareket_prompt": "slow drift toward the closed gates, clouds moving gently overhead"
+        },
+        {
+          "cumle": 5,
+          "gorsel_prompt": "19th-century academic oil painting, a handful of military tents on an empty plain at twilight, few lanterns glowing, vast unfilled ground, dark navy and muted brass tones, dramatic chiaroscuro, visible brushstrokes, no flags, no text",
+          "hareket_prompt": "slow pull-back revealing the empty plain, lanterns softly flickering"
+        },
+        {
+          "cumle": 6,
+          "gorsel_prompt": "19th-century academic oil painting, rows of rain-soaked displacement tents among ruined buildings under a stormy winter sky, puddles reflecting dim light, dark desaturated navy and muted brass tones, dramatic chiaroscuro, visible brushstrokes, no people's faces, no text",
+          "hareket_prompt": "slow push-in through light rain and mist, gentle cloud movement"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "damga",
+          "cumle": 1,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "PILOT\nDEPLOYMENT",
+          "alt": "Approved 30 Nov 2026"
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 2,
+          "satirlar": [
+            "UN mandate: **protect** civilians",
+            "Israel's terms: disarm Hamas only"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "kartlar",
+          "cumle": 3,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "ISRAEL",
+              "unvan": "No rebuilding before demilitarisation",
+              "cumle": 3
+            },
+            {
+              "ulke": "HAMAS",
+              "unvan": "Demands blockade lifted, aid allowed in",
+              "cumle": 4
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 6,
+          "satirlar": [
+            "**1,720** Palestinians killed",
+            "since the ceasefire began"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        }
+      ],
+      "aciklama": "Israel Clears Foreign Troops for Gaza\n\nIsrael's cabinet has approved an initial pilot deployment of the International Stabilization Force (ISF) into Gaza, defining its sole mission as disarming Hamas. The Israeli Foreign Ministry said no reconstruction will begin before the entire Strip is demilitarised. Israel's public broadcaster KAN reported the decision followed US pressure and talks between Prime Minister Benjamin Netanyahu and Trump envoy Jared Kushner.\n\nThe ISF was authorised by UN Security Council Resolution 2803 in November 2025, endorsing President Donald Trump's 20-point plan. Its UN-envisaged role is broader: protecting civilians and aid operations, securing borders, training Palestinian police and helping demilitarise the territory. Commanded by US Major-General Jasper Jeffers, it is expected to grow to 20,000 soldiers, yet only six countries have pledged troops. Nickolay Mladenov of the Board of Peace called the approval a meaningful step.\n\nHamas spokesman Hazem Qassem said the deployment must not detract from Israel's ceasefire commitments, including entry of the technocratic committee, aid access and lifting the blockade. Gaza's health ministry reports at least 1,720 Palestinians killed since the October 2025 ceasefire, while about 100,000 tents remain stuck outside the enclave.\n\nSource: Anadolu Agency, Middle East Eye, Al Jazeera\n\n#Gaza #Palestine #Israel #Hamas #ISF #BoardOfPeace #UNSecurityCouncil #MiddleEast #Geopolitics #IlmSanat",
+      "tur": "haber",
+      "kaynaklar": [
+        {
+          "ad": "Anadolu Agency",
+          "baslik": "Israel approves trial deployment of International Stabilization Force in Gaza",
+          "link": "https://www.aa.com.tr/en/middle-east/israel-approves-trial-deployment-of-international-stabilization-force-in-gaza/4142387"
+        },
+        {
+          "ad": "Middle East Eye",
+          "baslik": "Israel approves pilot deployment of US-backed forces into Gaza to 'disarm Hamas'",
+          "link": "https://www.middleeasteye.net/news/israel-approves-pilot-deployment-us-backed-forces-gaza-disarm-hamas"
+        },
+        {
+          "ad": "Al Jazeera",
+          "baslik": "Israel clears ‘stabilisation’ force to enter Gaza: What happens next?",
+          "link": "https://www.aljazeera.com/news/2026/11/30/israel-clears-stabilisation-force-to-enter-gaza-what-happens-next"
+        }
+      ]
+    },
+    "sonuc": "📸 Instagram: https://www.instagram.com/reel/DgX5EBjhhIV/\n\n🎵 TikTok taslağı: yüklendi, TikTok işliyor (bazen 20–30 dk sürüyor; sonra gelen kutuna düşer) — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
+    "tiktokTamam": true
   }
 }
