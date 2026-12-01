@@ -9676,5 +9676,139 @@
     },
     "sonuc": "📸 Instagram: https://www.instagram.com/reel/DgX5EBjhhIV/\n\n🎵 TikTok taslağı: yüklendi, TikTok işliyor (bazen 20–30 dk sürüyor; sonra gelen kutuna düşer) — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
     "tiktokTamam": true
+  },
+  "2026-12-01_0900_haber": {
+    "zaman": "2026-12-01T08:00:00.000Z",
+    "tur": "haber",
+    "durum": "paylasildi",
+    "guncelleme": "2026-12-01T08:03:27.836Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-01_0900_haber/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1MxgVtx7riOQAjmTAfOvjBJYd7BeHD0z6&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-01_0900_haber/kapak_kucuk.jpg",
+    "aciklama": "Houthi drone sets Saudi gas station ablaze\n\nThe Houthis launched a drone at a gas station in Khamis Mushait, southwestern Saudi Arabia, on Monday. Coalition spokesperson Turki al-Maliki said a limited fire broke out, with no civilian casualties and no impact on operational capacity. Houthi military spokesperson Yahya Saree claimed the attack as retaliation for Saudi strikes on gas stations and civilian sites in Yemen. Separately, al-Maliki said air defences destroyed two Houthi cruise missiles fired towards the Riyadh area and six drones over the Eastern Province.\n\nYemen's civil war reignited in July amid regional turmoil set off by the US and Israeli war on Iran. Saudi Arabia backs the internationally recognised government, which is trying to win back territory the Iran-aligned Houthis seized in a September offensive, including the Red Sea coast and the Bab al-Mandeb Strait.\n\nThe World Health Organization reports 2,260 killed and 10,519 wounded as of November 16. The World Food Programme says more than 370,000 people have been displaced, almost 40 percent of them women and children. In Taiz, families have spent nearly six weeks in bare tents as prices rise about 60 percent under a Houthi siege.\n\nSource: Al Jazeera, Reuters, Middle East Eye, Anadolu Agency\n\n#Yemen #Houthis #SaudiArabia #MiddleEast #Geopolitics #Taiz #HumanitarianCrisis #RedSea #IlmSanat",
+    "baslik": "Houthi drone sets Saudi gas station ablaze",
+    "plan": {
+      "etiket": "ESCALATION",
+      "baslik": "Houthi drone sets **Saudi gas station** ablaze",
+      "hook_satirlar": [
+        "A Houthi drone sets",
+        "a Saudi gas station on **fire**",
+        "as Yemen's displaced pass 370,000"
+      ],
+      "cumleler": [
+        "A Houthi drone has set a Saudi gas station on fire, as Yemen's displaced pass 370,000.",
+        "The strike hit the city of Khamis Mushait on Monday.",
+        "The Saudi-led coalition called the fire limited, with no civilian casualties.",
+        "The Houthis called it retaliation for Saudi strikes on Yemeni gas stations and civilian sites.",
+        "Separately, the coalition says it downed two cruise missiles aimed at Riyadh, and six drones.",
+        "The WHO says the escalation has killed 2,260 people.",
+        "In Taiz, displaced families now face winter in bare tents."
+      ],
+      "sahneler": [
+        {
+          "cumle": 0,
+          "gorsel_prompt": "19th-century academic oil painting of a lonely desert fuel depot at night, a limited fire glowing orange against dark navy sky, smoke rising, small drone silhouette high above, dramatic chiaroscuro, muted brass tones, visible brushstrokes, cinematic vertical composition, no text",
+          "hareket_prompt": "Slow push-in toward the glowing fire, smoke drifting gently upward, soft flicker of firelight"
+        },
+        {
+          "cumle": 1,
+          "gorsel_prompt": "Antique copperplate engraving style map of the southwestern Arabian Peninsula and Yemen highlands, mountains and desert towns, aged paper, dark navy and brass tones, dramatic lighting, no letters or text",
+          "hareket_prompt": "Slow drift across the map from Yemen northward, gentle vignette breathing"
+        },
+        {
+          "cumle": 3,
+          "gorsel_prompt": "19th-century oil painting of a Yemeni mountain city at dusk with tall mud-brick tower houses, distant smoke columns on the horizon, dark desaturated navy sky, brass highlights, chiaroscuro, visible brushstrokes, no people faces, no text",
+          "hareket_prompt": "Slow lateral drift across the skyline, smoke columns rising softly, clouds moving slowly"
+        },
+        {
+          "cumle": 4,
+          "gorsel_prompt": "Academic oil painting of a vast desert city skyline at night under a dark navy sky, faint streaks of light high in the clouds, muted brass glow from the city, dramatic chiaroscuro, cinematic composition, visible brushstrokes, no text",
+          "hareket_prompt": "Slow tilt upward toward the night sky, faint light streaks fading, clouds drifting"
+        },
+        {
+          "cumle": 5,
+          "gorsel_prompt": "Symbolic 19th-century oil painting of an empty ruined street in an old Arabian town, scattered rubble and abandoned belongings, cold dawn light, dark navy and muted brass palette, chiaroscuro, visible brushstrokes, no bodies, no text",
+          "hareket_prompt": "Very slow push-in down the street, dust and mist drifting gently"
+        },
+        {
+          "cumle": 6,
+          "gorsel_prompt": "19th-century academic oil painting of a makeshift camp of bare canvas tents on a cold rocky plain at dusk, distant small silhouettes of families, faint lantern glow, dark desaturated navy and brass tones, dramatic chiaroscuro, visible brushstrokes, no faces, no text",
+          "hareket_prompt": "Slow drift across the tents, lantern light flickering softly, light mist rolling in"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "damga",
+          "cumle": 1,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "KHAMIS\nMUSHAIT",
+          "alt": "Drone strike · Monday"
+        },
+        {
+          "tur": "kartlar",
+          "cumle": 2,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "SAUDI-LED COALITION",
+              "unvan": "Fire limited, no civilian casualties",
+              "cumle": 2
+            },
+            {
+              "ulke": "HOUTHIS",
+              "unvan": "Claim retaliation for Saudi strikes",
+              "cumle": 3
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 5,
+          "satirlar": [
+            "**2,260** killed",
+            "10,519 wounded",
+            "as of November 16"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 6,
+          "satirlar": [
+            "**370,000+** displaced",
+            "nearly 40% women and children"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        }
+      ],
+      "aciklama": "Houthi drone sets Saudi gas station ablaze\n\nThe Houthis launched a drone at a gas station in Khamis Mushait, southwestern Saudi Arabia, on Monday. Coalition spokesperson Turki al-Maliki said a limited fire broke out, with no civilian casualties and no impact on operational capacity. Houthi military spokesperson Yahya Saree claimed the attack as retaliation for Saudi strikes on gas stations and civilian sites in Yemen. Separately, al-Maliki said air defences destroyed two Houthi cruise missiles fired towards the Riyadh area and six drones over the Eastern Province.\n\nYemen's civil war reignited in July amid regional turmoil set off by the US and Israeli war on Iran. Saudi Arabia backs the internationally recognised government, which is trying to win back territory the Iran-aligned Houthis seized in a September offensive, including the Red Sea coast and the Bab al-Mandeb Strait.\n\nThe World Health Organization reports 2,260 killed and 10,519 wounded as of November 16. The World Food Programme says more than 370,000 people have been displaced, almost 40 percent of them women and children. In Taiz, families have spent nearly six weeks in bare tents as prices rise about 60 percent under a Houthi siege.\n\nSource: Al Jazeera, Reuters, Middle East Eye, Anadolu Agency\n\n#Yemen #Houthis #SaudiArabia #MiddleEast #Geopolitics #Taiz #HumanitarianCrisis #RedSea #IlmSanat",
+      "tur": "haber",
+      "kaynaklar": [
+        {
+          "ad": "Al Jazeera",
+          "baslik": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
+          "link": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000"
+        },
+        {
+          "ad": "Middle East Eye",
+          "baslik": "Saudi-led coalition says it intercepted Houthi missiles, drones",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-houthi-missiles-drones"
+        },
+        {
+          "ad": "Anadolu Agency",
+          "baslik": "Saudi-led coalition says it intercepted 2 Houthi cruise missiles, 6 drones",
+          "link": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-intercepted-2-houthi-cruise-missiles-6-drones/4143414"
+        }
+      ]
+    },
+    "sonuc": "📸 Instagram: https://www.instagram.com/reel/DgZgBDUh1_K/\n\n🎵 TikTok taslağı: yüklendi, TikTok işliyor (bazen 20–30 dk sürüyor; sonra gelen kutuna düşer) — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
+    "tiktokTamam": true
   }
 }
