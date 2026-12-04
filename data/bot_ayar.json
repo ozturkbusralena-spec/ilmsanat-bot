@@ -1,8 +1,7 @@
 {
   "durdu": false,
-  "saglikTarihi": "2026-12-01",
+  "saglikTarihi": "2026-12-04",
   "epostaAlarmlari": {
-    "kacirildi_2026-11-30_0900_haber": "2026-11-30",
-    "kacirildi_2026-11-30_1400_analiz": "2026-11-30"
+    "kacirildi_2026-12-04_0900_haber": "2026-12-04"
   }
 }

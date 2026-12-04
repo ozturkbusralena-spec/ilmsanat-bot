@@ -9810,5 +9810,279 @@
     },
     "sonuc": "📸 Instagram: https://www.instagram.com/reel/DgZgBDUh1_K/\n\n🎵 TikTok taslağı: yüklendi, TikTok işliyor (bazen 20–30 dk sürüyor; sonra gelen kutuna düşer) — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
     "tiktokTamam": true
+  },
+  "2026-12-04_0900_haber": {
+    "zaman": "2026-12-04T08:00:00.000Z",
+    "tur": "haber",
+    "durum": "kacirildi",
+    "guncelleme": "2026-12-04T13:52:40.978Z"
+  },
+  "2026-12-04_1400_analiz": {
+    "zaman": "2026-12-04T13:00:00.000Z",
+    "tur": "analiz",
+    "durum": "paylasildi",
+    "guncelleme": "2026-12-04T14:08:51.707Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-04_1400_analiz/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=16ZAuhHl_c7a86WJH4JyfQ_1vmQbO5qte&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-04_1400_analiz/kapak_kucuk.jpg",
+    "aciklama": "Pakistan Deploys Troops Under the Mecca Pact\n\nOn 29 November, Pakistan announced it had deployed troops to Saudi Arabia under the Mecca Joint Defence Agreement. The announcement came right after a 27–28 November meeting in Islamabad, where Saudi, Pakistani and Turkish officials discussed collective defence, technological development and military training, and reaffirmed their commitment to Saudi security against Houthi attacks.\n\nSince the US and Israel launched their war on Iran in late February, Riyadh has been pulled back into the Yemen conflict, with Houthi missiles and drones targeting airports, energy infrastructure and Riyadh's financial centre. Giorgio Cafiero, CEO of Gulf State Analytics, argues the pact is unlikely to change the conflict's outcome, but Turkish and Pakistani contributions in counter-drone technology, intelligence sharing and air-defence coordination offer real potential.\n\nEgypt appears the likeliest fourth signatory, though rivalry between Saudi Arabia and the UAE may make Cairo cautious. Bangladesh and Syria have openly expressed interest, and analysts mention Azerbaijan, Kuwait and Qatar. Whether the alliance stays trilateral or grows into a NATO-like structure depends on deeper coordination among Riyadh, Islamabad and Ankara.\n\nSource: Anadolu Agency (Analysis by Giorgio Cafiero)\n\n#MeccaPact #SaudiArabia #Pakistan #Turkiye #Houthis #Geopolitics #MiddleEast #DefenceAlliance #Egypt #IlmSanat",
+    "baslik": "Pakistan Deploys Troops Under the Mecca Pact",
+    "plan": {
+      "etiket": "ANALYSIS",
+      "baslik": "Pakistan Deploys Troops Under the **Mecca Pact**",
+      "hook_satirlar": [
+        "Pakistani troops",
+        "deployed to **Saudi Arabia**",
+        "under a pact born in August"
+      ],
+      "cumleler": [
+        "Pakistan has deployed troops to Saudi Arabia under a defence pact announced only in August.",
+        "The move followed talks in Islamabad between Saudi, Pakistani and Turkish officials.",
+        "The trigger is the Houthis, now striking Saudi airports, energy sites and Riyadh's financial district.",
+        "For Pakistan, guarding Mecca and Medina also carries religious weight.",
+        "Analyst Giorgio Cafiero argues the pact won't decide the conflict, but Turkish and Pakistani counter-drone and air-defence help matters.",
+        "Egypt looks closest to joining, while Bangladesh and Syria have openly asked in.",
+        "The real question: a three-way partnership, or something closer to NATO?"
+      ],
+      "sahneler": [
+        {
+          "cumle": 0,
+          "gorsel_prompt": "19th-century academic oil painting, columns of soldiers in silhouette marching across a desert plain at dusk toward a distant walled Arabian city, dust haze, dark desaturated navy and muted brass tones, dramatic chiaroscuro, cinematic wide composition, visible brushstrokes, no faces, no text",
+          "hareket_prompt": "Slow push-in toward the distant city, dust drifting gently across the frame"
+        },
+        {
+          "cumle": 1,
+          "gorsel_prompt": "19th-century academic oil painting, a candlelit council chamber with a long wooden table, three empty high-backed chairs, an unrolled antique map of the Arabian Peninsula and Anatolia, brass instruments, deep shadows, navy and muted brass palette, visible brushstrokes, no people, no text",
+          "hareket_prompt": "Slow drift along the table, candle flames flickering softly"
+        },
+        {
+          "cumle": 2,
+          "gorsel_prompt": "19th-century oil painting, a night desert skyline with a modern city's towers rendered in academic style, faint streaks of light arcing across a dark cloudy sky, distant glow over refinery silhouettes, dark navy and brass tones, dramatic chiaroscuro, visible brushstrokes, no text",
+          "hareket_prompt": "Slow push-in, clouds drifting, distant glow pulsing gently"
+        },
+        {
+          "cumle": 3,
+          "gorsel_prompt": "19th-century orientalist academic oil painting, the courtyard of a great mosque with arcades and minarets under a twilight sky, small robed silhouettes from afar, warm brass lamplight against deep navy shadows, visible brushstrokes, no faces, no text",
+          "hareket_prompt": "Gentle upward tilt toward the minarets, lamplight flickering"
+        },
+        {
+          "cumle": 5,
+          "gorsel_prompt": "Antique copperplate engraving style map of the Middle East, North Africa and South Asia, compass rose and sea monsters, aged parchment toned in muted navy and brass, dramatic vignette lighting, no legible text or letters",
+          "hareket_prompt": "Slow drift across the map from west to east, soft light sweep"
+        },
+        {
+          "cumle": 6,
+          "gorsel_prompt": "19th-century academic oil painting, a lone fortress on a rocky ridge above a vast plain at dawn, storm clouds parting, dark desaturated navy and muted brass tones, dramatic chiaroscuro, cinematic composition, visible brushstrokes, no text",
+          "hareket_prompt": "Slow pull-back revealing the plain, clouds moving gently, light breaking through"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "kartlar",
+          "cumle": 1,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "SAUDI ARABIA",
+              "unvan": "Founding signatory",
+              "cumle": 1
+            },
+            {
+              "ulke": "PAKISTAN",
+              "unvan": "Host of Islamabad talks",
+              "cumle": 1
+            },
+            {
+              "ulke": "TÜRKİYE",
+              "unvan": "Founding signatory",
+              "cumle": 1
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "damga",
+          "cumle": 2,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "HOUTHI\nSTRIKES",
+          "alt": "Airports · Energy · Finance hub"
+        },
+        {
+          "tur": "kartlar",
+          "cumle": 5,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "EGYPT",
+              "unvan": "Likeliest fourth member",
+              "cumle": 5
+            },
+            {
+              "ulke": "BANGLADESH",
+              "unvan": "Openly seeks to join",
+              "cumle": 5
+            },
+            {
+              "ulke": "SYRIA",
+              "unvan": "Openly seeks to join",
+              "cumle": 5
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 6,
+          "satirlar": [
+            "Trilateral pact",
+            "or a **NATO**-style bloc?"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        }
+      ],
+      "aciklama": "Pakistan Deploys Troops Under the Mecca Pact\n\nOn 29 November, Pakistan announced it had deployed troops to Saudi Arabia under the Mecca Joint Defence Agreement. The announcement came right after a 27–28 November meeting in Islamabad, where Saudi, Pakistani and Turkish officials discussed collective defence, technological development and military training, and reaffirmed their commitment to Saudi security against Houthi attacks.\n\nSince the US and Israel launched their war on Iran in late February, Riyadh has been pulled back into the Yemen conflict, with Houthi missiles and drones targeting airports, energy infrastructure and Riyadh's financial centre. Giorgio Cafiero, CEO of Gulf State Analytics, argues the pact is unlikely to change the conflict's outcome, but Turkish and Pakistani contributions in counter-drone technology, intelligence sharing and air-defence coordination offer real potential.\n\nEgypt appears the likeliest fourth signatory, though rivalry between Saudi Arabia and the UAE may make Cairo cautious. Bangladesh and Syria have openly expressed interest, and analysts mention Azerbaijan, Kuwait and Qatar. Whether the alliance stays trilateral or grows into a NATO-like structure depends on deeper coordination among Riyadh, Islamabad and Ankara.\n\nSource: Anadolu Agency (Analysis by Giorgio Cafiero)\n\n#MeccaPact #SaudiArabia #Pakistan #Turkiye #Houthis #Geopolitics #MiddleEast #DefenceAlliance #Egypt #IlmSanat",
+      "tur": "analiz",
+      "kaynaklar": [
+        {
+          "ad": "Anadolu Ajansı Analiz",
+          "baslik": "İslamabad toplantısı ve Mekke Ortak Savunma Anlaşması'nın geleceği",
+          "link": "https://www.aa.com.tr/tr/analiz/islamabad-toplantisi-ve-mekke-ortak-savunma-anlasmasinin-gelecegi/4144035"
+        }
+      ]
+    },
+    "sonuc": "📸 Instagram: https://www.instagram.com/reel/Dgh4MPOpbat/\n\n🎵 TikTok taslağı: yüklendi, TikTok işliyor (bazen 20–30 dk sürüyor; sonra gelen kutuna düşer) — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
+    "tiktokTamam": true
+  },
+  "2026-12-04_1800_haber": {
+    "zaman": "2026-12-04T17:00:00.000Z",
+    "tur": "haber",
+    "durum": "onay_bekliyor",
+    "guncelleme": "2026-12-04T14:14:32.004Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-04_1800_haber/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1vIBEc0OwiDDt29zkrBpOjZeg70Qfc_UK&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-04_1800_haber/kapak_kucuk.jpg",
+    "aciklama": "Hezbollah supporters clash with Lebanon's army\n\nOn Friday, 4 December 2026, army riot police fired tear gas at Hezbollah supporters who tried to reach the main gate of the Grand Serail, the seat of the prime minister's office in Beirut. Protesters threw stones and launched fireworks, starting fires nearby, according to Lebanon's National News Agency. The same day, a grenade and gun attack wounded three soldiers patrolling near a Hezbollah protest on the airport road; earlier in the week a soldier was killed when struck by a vehicle.\n\nThe unrest follows the cabinet's decision on Tuesday, at the request of Justice Minister Adel Nassar, to refer a case to the Judicial Council, Lebanon's highest exceptional criminal court. On 5 October, security forces stopped a truck carrying around 780kg of explosives, including TNT and C-4, at a checkpoint in Dahr al-Baidar. Hezbollah acknowledged ownership, saying they were meant for use against Israeli forces, and called a 'Friday of Rage'.\n\nThe case is described as the Lebanese state's most assertive move against Hezbollah in years, as the government pursues disarmament under a US-brokered framework agreement with Israel signed in July. Prime Minister Nawaf Salam warned of 'no tolerance' for road blockages, while President Joseph Aoun criticised the protests.\n\nSource: Anadolu Agency, Al Jazeera, Middle East Eye\n\n#Lebanon #Beirut #Hezbollah #LebaneseArmy #MiddleEast #Geopolitics #NawafSalam #JosephAoun #IlmSanat",
+    "baslik": "Hezbollah supporters clash with Lebanon's army",
+    "plan": {
+      "etiket": "ESCALATION",
+      "baslik": "**Hezbollah** supporters clash with **Lebanon's army**",
+      "hook_satirlar": [
+        "Hezbollah supporters and",
+        "Lebanon's army clash",
+        "at the gates of **government**"
+      ],
+      "cumleler": [
+        "Hezbollah supporters and Lebanon's army are clashing at the gates of government.",
+        "Troops fired tear gas outside the Grand Serail, the prime minister's seat.",
+        "Protesters hit back with stones and fireworks.",
+        "Near Beirut's airport road, a grenade and gun attack wounded three soldiers.",
+        "The trigger: an October truck carrying roughly 780 kilograms of explosives.",
+        "Hezbollah admits it owns them.",
+        "The cabinet has sent the case to the Judicial Council, Lebanon's top security court.",
+        "Prime Minister Nawaf Salam says he will tolerate no road blockages."
+      ],
+      "sahneler": [
+        {
+          "cumle": 0,
+          "gorsel_prompt": "19th-century academic oil painting of a grand Ottoman-era government palace in Beirut at dusk, stone arches and iron gates, crowd silhouettes facing a line of soldier silhouettes, dark desaturated navy and muted brass tones, dramatic chiaroscuro, cinematic composition, visible brushstrokes, no text",
+          "hareket_prompt": "Slow push-in toward the palace gates, faint smoke drifting across the foreground"
+        },
+        {
+          "cumle": 1,
+          "gorsel_prompt": "Academic oil painting of drifting pale gas clouds before a monumental stone palace entrance at night, helmeted soldier silhouettes in a line, lanterns glowing brass, navy shadows, dramatic chiaroscuro, visible brushstrokes, no faces, no text",
+          "hareket_prompt": "Gentle lateral drift with slowly rolling mist and flickering lamplight"
+        },
+        {
+          "cumle": 3,
+          "gorsel_prompt": "19th-century oil painting of a long road toward an airport on the edge of a city at night, an empty patrol vehicle silhouette, scattered debris, distant glow on the horizon, dark navy and muted brass palette, chiaroscuro, visible brushstrokes, no people's faces, no text",
+          "hareket_prompt": "Slow forward dolly along the road, distant light softly pulsing"
+        },
+        {
+          "cumle": 4,
+          "gorsel_prompt": "Copperplate engraving style scene of a covered cargo truck halted at a mountain checkpoint in the Lebanese hills, wooden crates under tarpaulin, barrier gate, moonlit pass, dark desaturated navy and brass tones, dramatic chiaroscuro, no text or markings",
+          "hareket_prompt": "Slow push-in on the crates, light clouds drifting across the moon"
+        },
+        {
+          "cumle": 6,
+          "gorsel_prompt": "Academic oil painting of an empty ornate courtroom chamber, long wooden bench, brass scales of justice on a table, tall windows with shafts of cold light, navy and muted brass palette, dramatic chiaroscuro, visible brushstrokes, no text",
+          "hareket_prompt": "Gentle push-in toward the scales, dust motes floating in the light shafts"
+        },
+        {
+          "cumle": 7,
+          "gorsel_prompt": "Antique engraved map-style view of Beirut by the sea at twilight, rooftops and minarets, smoke rising from blocked streets, dark navy sea and muted brass sky, cinematic chiaroscuro, visible brushstrokes, no letters or labels",
+          "hareket_prompt": "Slow aerial drift over the city with clouds moving softly overhead"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "damga",
+          "cumle": 3,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "3 SOLDIERS\nWOUNDED",
+          "alt": "Airport road · 4 Dec 2026"
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 4,
+          "satirlar": [
+            "**780 KG**",
+            "of explosives",
+            "seized on 5 October"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "kartlar",
+          "cumle": 5,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "HEZBOLLAH",
+              "unvan": "Admits owning the explosives",
+              "cumle": 5
+            },
+            {
+              "ulke": "JUDICIAL COUNCIL",
+              "unvan": "Top national security court",
+              "cumle": 6
+            },
+            {
+              "ulke": "NAWAF SALAM",
+              "unvan": "Prime Minister: 'no tolerance'",
+              "cumle": 7
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        }
+      ],
+      "aciklama": "Hezbollah supporters clash with Lebanon's army\n\nOn Friday, 4 December 2026, army riot police fired tear gas at Hezbollah supporters who tried to reach the main gate of the Grand Serail, the seat of the prime minister's office in Beirut. Protesters threw stones and launched fireworks, starting fires nearby, according to Lebanon's National News Agency. The same day, a grenade and gun attack wounded three soldiers patrolling near a Hezbollah protest on the airport road; earlier in the week a soldier was killed when struck by a vehicle.\n\nThe unrest follows the cabinet's decision on Tuesday, at the request of Justice Minister Adel Nassar, to refer a case to the Judicial Council, Lebanon's highest exceptional criminal court. On 5 October, security forces stopped a truck carrying around 780kg of explosives, including TNT and C-4, at a checkpoint in Dahr al-Baidar. Hezbollah acknowledged ownership, saying they were meant for use against Israeli forces, and called a 'Friday of Rage'.\n\nThe case is described as the Lebanese state's most assertive move against Hezbollah in years, as the government pursues disarmament under a US-brokered framework agreement with Israel signed in July. Prime Minister Nawaf Salam warned of 'no tolerance' for road blockages, while President Joseph Aoun criticised the protests.\n\nSource: Anadolu Agency, Al Jazeera, Middle East Eye\n\n#Lebanon #Beirut #Hezbollah #LebaneseArmy #MiddleEast #Geopolitics #NawafSalam #JosephAoun #IlmSanat",
+      "tur": "haber",
+      "kaynaklar": [
+        {
+          "ad": "Anadolu Agency",
+          "baslik": "Lebanese army, Hezbollah supporters clash near government headquarters in Beirut",
+          "link": "https://www.aa.com.tr/en/middle-east/lebanese-army-hezbollah-supporters-clash-near-government-headquarters-in-beirut/4147899"
+        },
+        {
+          "ad": "Al Jazeera",
+          "baslik": "Grenade attack injures Lebanese soldiers amid Hezbollah protests",
+          "link": "https://www.aljazeera.com/news/2026/12/4/grenade-attack-injures-lebanese-soldiers-amid-hezbollah-protests"
+        },
+        {
+          "ad": "Middle East Eye",
+          "baslik": "Hezbollah calls for 'Day of Rage' following clashes with Lebanese army",
+          "link": "https://www.middleeasteye.net/news/hezbollah-calls-day-rage-following-clashes-lebanese-army"
+        }
+      ]
+    }
   }
 }
