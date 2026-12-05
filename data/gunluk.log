@@ -1,25 +1,3 @@
-3.11.2026, 18:00:03 Instagram: video işleniyor…
-3.11.2026, 18:00:59 TikTok: video yükleniyor… v_inbox_file~v2.7703991296646072342
-3.11.2026, 18:03:55 Tek tur bitti
-3.11.2026, 18:24:04 Tek tur başladı
-3.11.2026, 18:24:08 Tek tur bitti
-3.11.2026, 19:10:50 Tek tur başladı
-3.11.2026, 19:10:54 Tek tur bitti
-3.11.2026, 19:56:53 Tek tur başladı
-3.11.2026, 19:56:54 Tek tur bitti
-3.11.2026, 20:43:22 Tek tur başladı
-3.11.2026, 20:43:26 Tek tur bitti
-3.11.2026, 21:28:56 Tek tur başladı
-3.11.2026, 21:29:00 Tek tur bitti
-3.11.2026, 22:16:01 Tek tur başladı
-3.11.2026, 22:16:05 Tek tur bitti
-3.11.2026, 22:58:46 Tek tur başladı
-3.11.2026, 22:58:50 Tek tur bitti
-3.11.2026, 23:34:26 Tek tur başladı
-3.11.2026, 23:34:30 Tek tur bitti
-4.11.2026, 00:19:12 Tek tur başladı
-4.11.2026, 00:19:16 Tek tur bitti
-4.11.2026, 00:55:19 Tek tur başladı
 4.11.2026, 00:55:23 Tek tur bitti
 4.11.2026, 01:31:24 Tek tur başladı
 4.11.2026, 01:31:28 Tek tur bitti
@@ -1998,3 +1976,25 @@
 4.12.2026, 22:46:12 Tek tur bitti
 5.12.2026, 04:09:06 Tek tur başladı
 5.12.2026, 04:09:10 Tek tur bitti
+5.12.2026, 12:49:16 Tek tur başladı
+5.12.2026, 12:49:19 ALARM 09:00 HABER kaçırıldı: o saatlerde bot hiç çalışmadı (GitHub zamanlayıcısı gecikti).
+5.12.2026, 12:49:20 ALARM 11:00 PAZAR TABLOSU kaçırıldı: o saatlerde bot hiç çalışmadı (GitHub zamanlayıcısı gecikti).
+5.12.2026, 12:49:20 [2026-12-05_1400_analiz] üretim başladı (analiz)
+5.12.2026, 12:49:36 Seçilen analiz: Anadolu Ajansı Analiz — Soğuk çadırlardan yıkılmış hastanelere: İsrail, Gazze'nin hayatını elinden almayı sürdürüyor (Gazze'deki insani krizi ve ateşkes anlaşmasının işlevsizliğini ele alan bu analiz, kanalın Orta Doğu önceliğine doğrudan uyuyor ve son paylaşımlarda Türkiye merkezli olmayan bir konu.)
+5.12.2026, 12:50:05 [2026-12-05_1400_analiz] Magnific: ses, görseller, müzik…
+5.12.2026, 12:50:39 [2026-12-05_1400_analiz] Kling hareket klipleri (2)…
+5.12.2026, 12:52:43 [2026-12-05_1400_analiz] Remotion kurgusu…
+5.12.2026, 12:56:54 [2026-12-05_1400_analiz] Video hazır: /home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-05_1400_analiz/video.mp4
+5.12.2026, 12:57:04 Paylaşım saati bekleniyor (14:00)
+5.12.2026, 13:01:08 Telegram: Telegram getUpdates: fetch failed
+5.12.2026, 13:03:51 Telegram: Telegram getUpdates: fetch failed
+5.12.2026, 13:09:05 Telegram: Telegram getUpdates: fetch failed
+5.12.2026, 13:09:16 Telegram: Telegram getUpdates: fetch failed
+5.12.2026, 13:11:28 Telegram: Telegram getUpdates: fetch failed
+5.12.2026, 13:11:39 Telegram: Telegram getUpdates: fetch failed
+5.12.2026, 13:11:49 Telegram: Telegram getUpdates: fetch failed
+5.12.2026, 13:19:06 Telegram: Telegram getUpdates: fetch failed
+5.12.2026, 13:58:20 Telegram: Telegram getUpdates: fetch failed
+5.12.2026, 14:00:01 Instagram: video işleniyor…
+5.12.2026, 14:00:41 TikTok: video yükleniyor… v_inbox_file~v2.7715804099576743958
+5.12.2026, 14:03:38 Tek tur bitti

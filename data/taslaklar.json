@@ -10084,5 +10084,149 @@
         }
       ]
     }
+  },
+  "2026-12-05_0900_haber": {
+    "zaman": "2026-12-05T08:00:00.000Z",
+    "tur": "haber",
+    "durum": "kacirildi",
+    "guncelleme": "2026-12-05T11:49:19.989Z"
+  },
+  "2026-12-05_1400_analiz": {
+    "zaman": "2026-12-05T13:00:00.000Z",
+    "tur": "analiz",
+    "durum": "paylasildi",
+    "guncelleme": "2026-12-05T13:03:37.994Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-05_1400_analiz/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=104ttwTE6Dv8OQUsTha_c3VNShzaY0F0r&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-05_1400_analiz/kapak_kucuk.jpg",
+    "aciklama": "From Cold Tents to Ruined Hospitals\n\nAn analysis published by Anadolu Agency (AA) argues that Israel is continuing to take away the conditions of life in Gaza. The piece frames its case through two settings: the cold tents where people seek shelter, and the hospitals that now stand destroyed.\n\nThe central claim of the analysis lies in a single word: continuing. In its reading, the pressure on Gaza's daily life is not a past episode but an ongoing process, reaching from the most basic shelter to the institutions meant to heal.\n\nSource: Anadolu Agency (AA) Analysis, \"Soğuk çadırlardan yıkılmış hastanelere: İsrail, Gazze'nin hayatını elinden almayı sürdürüyor\"\n\n#Gaza #Palestine #Israel #MiddleEast #Humanitarian #Hospitals #Geopolitics #Analysis #AnadoluAgency #IlmSanat",
+    "baslik": "From Cold Tents to Ruined Hospitals",
+    "plan": {
+      "etiket": "ANALYSIS",
+      "baslik": "From **Cold Tents** to **Ruined Hospitals**",
+      "hook_satirlar": [
+        "From freezing tents",
+        "to ruined hospitals,",
+        "Gaza's life is still being **taken**"
+      ],
+      "cumleler": [
+        "From freezing tents to ruined hospitals, Gaza's life is still being taken apart.",
+        "That is the argument of a new analysis from Anadolu Agency.",
+        "It frames the story through two settings: makeshift tents and wrecked hospitals.",
+        "In the tents, shelter offers no escape from the cold.",
+        "In the hospitals, the places meant to heal now lie in ruins.",
+        "The analysis places responsibility for both on Israel.",
+        "Its central claim is that Israel keeps stripping Gaza of the basic conditions of life.",
+        "The key word is continuing: the pressure, it argues, has not stopped."
+      ],
+      "sahneler": [
+        {
+          "cumle": 0,
+          "gorsel_prompt": "19th-century academic oil painting, a vast field of pale canvas tents under a cold winter night sky, ruined stone buildings on the horizon, dark desaturated navy and muted brass tones, dramatic chiaroscuro, cinematic wide composition, visible brushstrokes, no people's faces, no text",
+          "hareket_prompt": "slow push-in across the tents, faint mist drifting low over the ground, gentle cloud movement"
+        },
+        {
+          "cumle": 1,
+          "gorsel_prompt": "copperplate engraving style antique map of the Gaza coastline along the Mediterranean, aged paper, fine hatching, dark navy wash with muted brass highlights, dramatic vignette lighting, no letters or text",
+          "hareket_prompt": "slow drift across the map from sea to coast, soft candlelight flicker"
+        },
+        {
+          "cumle": 3,
+          "gorsel_prompt": "19th-century oil painting, interior of a thin canvas tent at night, a small dim oil lamp, worn blankets and an empty cooking pot, frost on the fabric, dark navy and brass palette, strong chiaroscuro, visible brushstrokes, no faces, no text",
+          "hareket_prompt": "gentle push-in toward the lamp, subtle flame flicker, canvas walls breathing slightly in the wind"
+        },
+        {
+          "cumle": 4,
+          "gorsel_prompt": "19th-century academic oil painting, a collapsed hospital hall with broken arches, overturned iron beds and scattered medical instruments, dust in shafts of cold light, dark desaturated navy and muted brass tones, dramatic chiaroscuro, cinematic composition, no people, no text",
+          "hareket_prompt": "slow dolly forward through the ruined hall, dust motes drifting in the light beams"
+        },
+        {
+          "cumle": 5,
+          "gorsel_prompt": "symbolic oil painting, a lone silhouetted figure standing before a wall of shattered buildings at dusk, smoke-dark sky, muted brass horizon light, navy shadows, visible brushstrokes, no face visible, no flags, no text",
+          "hareket_prompt": "slow pull-back revealing the scale of the ruins, clouds moving slowly overhead"
+        },
+        {
+          "cumle": 7,
+          "gorsel_prompt": "19th-century oil painting, a desolate coastal city skyline in ruins at twilight beside a grey sea, a single faint light in a distant window, dark navy and muted brass palette, dramatic chiaroscuro, visible brushstrokes, no text",
+          "hareket_prompt": "very slow push-in toward the distant light, gentle sea mist rolling across the frame"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "damga",
+          "cumle": 1,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "AA\nANALYSIS",
+          "alt": "Anadolu Agency"
+        },
+        {
+          "tur": "kartlar",
+          "cumle": 3,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "TENTS",
+              "unvan": "Shelter without warmth",
+              "cumle": 3
+            },
+            {
+              "ulke": "HOSPITALS",
+              "unvan": "Places of healing in ruins",
+              "cumle": 4
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "kartlar",
+          "cumle": 5,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "ISRAEL",
+              "unvan": "Held responsible in the analysis",
+              "cumle": 5
+            },
+            {
+              "ulke": "GAZA",
+              "unvan": "Basic conditions of life under strain",
+              "cumle": 6
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 7,
+          "satirlar": [
+            "The pressure",
+            "has **not** stopped"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        }
+      ],
+      "aciklama": "From Cold Tents to Ruined Hospitals\n\nAn analysis published by Anadolu Agency (AA) argues that Israel is continuing to take away the conditions of life in Gaza. The piece frames its case through two settings: the cold tents where people seek shelter, and the hospitals that now stand destroyed.\n\nThe central claim of the analysis lies in a single word: continuing. In its reading, the pressure on Gaza's daily life is not a past episode but an ongoing process, reaching from the most basic shelter to the institutions meant to heal.\n\nSource: Anadolu Agency (AA) Analysis, \"Soğuk çadırlardan yıkılmış hastanelere: İsrail, Gazze'nin hayatını elinden almayı sürdürüyor\"\n\n#Gaza #Palestine #Israel #MiddleEast #Humanitarian #Hospitals #Geopolitics #Analysis #AnadoluAgency #IlmSanat",
+      "tur": "analiz",
+      "kaynaklar": [
+        {
+          "ad": "Anadolu Ajansı Analiz",
+          "baslik": "Soğuk çadırlardan yıkılmış hastanelere: İsrail, Gazze'nin hayatını elinden almayı sürdürüyor",
+          "link": "https://www.aa.com.tr/tr/analiz/soguk-cadirlardan-yikilmis-hastanelere-israil-gazzenin-hayatini-elinden-almayi-surduruyor/4145222"
+        }
+      ]
+    },
+    "sonuc": "📸 Instagram: https://www.instagram.com/reel/DgkVh7YoVxN/\n\n🎵 TikTok taslağı: yüklendi, TikTok işliyor (bazen 20–30 dk sürüyor; sonra gelen kutuna düşer) — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
+    "tiktokTamam": true
+  },
+  "2026-12-05_1100_tablo": {
+    "zaman": "2026-12-05T10:00:00.000Z",
+    "tur": "tablo",
+    "durum": "kacirildi",
+    "guncelleme": "2026-12-05T11:49:20.435Z"
   }
 }
