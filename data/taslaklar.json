@@ -10234,5 +10234,385 @@
     "tur": "haber",
     "durum": "kacirildi",
     "guncelleme": "2026-12-05T19:34:15.437Z"
+  },
+  "2026-12-06_0900_haber": {
+    "zaman": "2026-12-06T08:00:00.000Z",
+    "tur": "haber",
+    "durum": "paylasildi",
+    "guncelleme": "2026-12-06T09:23:09.036Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-06_0900_haber/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1C46mp5GQaBgHtn7mx3BbaW85tZ2Y4AMQ&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-06_0900_haber/kapak_kucuk.jpg",
+    "aciklama": "Israel says Qassam chief killed in Gaza City\n\nIsrael said on Sunday, 6 December 2026, that it had killed Nafez Sabih, head of Hamas's military wing, the Al-Qassam Brigades, in an overnight air strike on an apartment in the al-Quds residential tower in the al-Sahaba neighbourhood of Gaza City. A source at al-Shifa Hospital said at least four people were killed and several wounded. A relative of Sabih confirmed his death to Al Jazeera, and sources close to Hamas confirmed it to AFP; Hamas issued no immediate official comment.\n\nIn a joint statement, caretaker Prime Minister Benjamin Netanyahu and Defence Minister Israel Katz described Sabih as the fifth head of Hamas's military wing killed since October 2023, saying no Hamas leader would be immune. Katz separately said the army holds nearly 70% of Gaza's territory as a security zone, while nearly all of the Strip's 2.1 million Palestinians live in the remaining area.\n\nDespite a ceasefire that took effect in October 2025, near-daily Israeli attacks have killed at least 1,744 people, according to Palestinian authorities. Since October 2023, Gaza's Health Ministry reports 74,812 Palestinians killed and 176,423 injured, mostly women and children.\n\nSource: Anadolu Agency, Middle East Eye, Al Jazeera\n\n#Gaza #Palestine #Hamas #AlQassam #GazaCity #Ceasefire #Israel #MiddleEast #News #IlmSanat",
+    "baslik": "Israel says Qassam chief killed in Gaza City",
+    "plan": {
+      "etiket": "KEY DEVELOPMENT",
+      "baslik": "Israel says **Qassam chief** killed in **Gaza City**",
+      "hook_satirlar": [
+        "Israel says it killed",
+        "a **fifth** head of",
+        "Hamas's armed wing"
+      ],
+      "cumleler": [
+        "Israel says it has killed a fifth head of Hamas's armed wing since October 2023.",
+        "Nafez Sabih, commander of the Al-Qassam Brigades, died in an overnight strike on Gaza City.",
+        "The target was an apartment in the al-Quds residential tower.",
+        "Hospital sources said at least four people were killed.",
+        "A relative confirmed his death; Hamas offered no immediate comment.",
+        "Netanyahu and Katz vowed no Hamas leader would be immune.",
+        "Since an October 2025 ceasefire, at least 1,744 Palestinians have been killed."
+      ],
+      "sahneler": [
+        {
+          "cumle": 0,
+          "gorsel_prompt": "19th-century academic oil painting of a dense coastal city at night seen from above, distant glow of a single explosion lighting rooftops, dark desaturated navy sky and muted brass highlights, dramatic chiaroscuro, cinematic wide composition, visible brushstrokes, no text",
+          "hareket_prompt": "Slow push-in toward the glowing rooftops, faint smoke drifting, soft light flicker"
+        },
+        {
+          "cumle": 1,
+          "gorsel_prompt": "Antique copperplate engraving style map of the Gaza coastline with Gaza City marked by a small brass compass rose, aged parchment tinted in navy and brass, dramatic vignette lighting, no letters or text",
+          "hareket_prompt": "Gentle drift across the map toward the city, subtle candlelight flicker on the parchment"
+        },
+        {
+          "cumle": 2,
+          "gorsel_prompt": "Oil painting of a tall damaged residential tower block at dawn, one apartment window blown open with smoke curling out, surrounding concrete buildings in shadow, navy and muted brass palette, chiaroscuro, visible brushstrokes, no people's faces, no text",
+          "hareket_prompt": "Slow upward tilt along the tower facade, thin smoke drifting from the window"
+        },
+        {
+          "cumle": 4,
+          "gorsel_prompt": "Academic oil painting of silhouetted mourners gathered in a narrow street between ruined buildings at dusk, backs turned, lanterns casting warm brass light against deep navy shadows, solemn mood, visible brushstrokes, no faces, no text",
+          "hareket_prompt": "Very slow push-in, lantern light gently flickering, faint mist in the street"
+        },
+        {
+          "cumle": 5,
+          "gorsel_prompt": "Dark oil painting of an empty government chamber with a long polished table and two vacant chairs under a single hanging lamp, heavy curtains, navy and brass tones, strong chiaroscuro, cinematic composition, no text, no people",
+          "hareket_prompt": "Slow dolly toward the table, lamp light softly flickering, dust motes drifting"
+        },
+        {
+          "cumle": 6,
+          "gorsel_prompt": "Wide 19th-century oil painting of a flooded tent encampment beside ruined buildings under heavy rain clouds, silhouetted figures far in the distance, desaturated navy and muted brass palette, dramatic sky, visible brushstrokes, no text",
+          "hareket_prompt": "Slow lateral drift across the camp, rain falling gently, clouds moving overhead"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "damga",
+          "cumle": 2,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "AL-QUDS\nTOWER",
+          "alt": "Gaza City · 6 Dec 2026"
+        },
+        {
+          "tur": "damga",
+          "cumle": 3,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "AT LEAST\n4 KILLED",
+          "alt": "al-Shifa Hospital source"
+        },
+        {
+          "tur": "kartlar",
+          "cumle": 5,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "NAFEZ SABIH",
+              "unvan": "Head of Al-Qassam Brigades",
+              "cumle": 1
+            },
+            {
+              "ulke": "BENJAMIN NETANYAHU",
+              "unvan": "Caretaker Prime Minister",
+              "cumle": 5
+            },
+            {
+              "ulke": "ISRAEL KATZ",
+              "unvan": "Defence Minister",
+              "cumle": 5
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 6,
+          "satirlar": [
+            "**1,744** killed",
+            "since the October 2025",
+            "ceasefire"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        }
+      ],
+      "aciklama": "Israel says Qassam chief killed in Gaza City\n\nIsrael said on Sunday, 6 December 2026, that it had killed Nafez Sabih, head of Hamas's military wing, the Al-Qassam Brigades, in an overnight air strike on an apartment in the al-Quds residential tower in the al-Sahaba neighbourhood of Gaza City. A source at al-Shifa Hospital said at least four people were killed and several wounded. A relative of Sabih confirmed his death to Al Jazeera, and sources close to Hamas confirmed it to AFP; Hamas issued no immediate official comment.\n\nIn a joint statement, caretaker Prime Minister Benjamin Netanyahu and Defence Minister Israel Katz described Sabih as the fifth head of Hamas's military wing killed since October 2023, saying no Hamas leader would be immune. Katz separately said the army holds nearly 70% of Gaza's territory as a security zone, while nearly all of the Strip's 2.1 million Palestinians live in the remaining area.\n\nDespite a ceasefire that took effect in October 2025, near-daily Israeli attacks have killed at least 1,744 people, according to Palestinian authorities. Since October 2023, Gaza's Health Ministry reports 74,812 Palestinians killed and 176,423 injured, mostly women and children.\n\nSource: Anadolu Agency, Middle East Eye, Al Jazeera\n\n#Gaza #Palestine #Hamas #AlQassam #GazaCity #Ceasefire #Israel #MiddleEast #News #IlmSanat",
+      "tur": "haber",
+      "kaynaklar": [
+        {
+          "ad": "Anadolu Agency",
+          "baslik": "Israeli army claims Hamas commander killed in overnight Gaza attack",
+          "link": "https://www.aa.com.tr/en/world/israeli-army-claims-hamas-commander-killed-in-overnight-gaza-attack/4149272"
+        },
+        {
+          "ad": "Middle East Eye",
+          "baslik": "Israel says Hamas military commander killed in Gaza airstrike",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-says-hamas-military-commander-killed-gaza-airstrike"
+        },
+        {
+          "ad": "Al Jazeera",
+          "baslik": "Israel says it kills Hamas commander Nafez Sabih in Gaza attack",
+          "link": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack"
+        }
+      ]
+    },
+    "sonuc": "📸 Instagram: https://www.instagram.com/reel/DgmhFOvCd9i/\n\n🎵 TikTok taslağı: yüklendi, TikTok işliyor (bazen 20–30 dk sürüyor; sonra gelen kutuna düşer) — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
+    "tiktokTamam": true
+  },
+  "2026-12-06_1100_tablo": {
+    "zaman": "2026-12-06T10:00:00.000Z",
+    "tur": "tablo",
+    "durum": "paylasildi",
+    "guncelleme": "2026-12-06T10:03:58.840Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-06_1100_tablo/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1XJ0Jjgi3gj0wf5vTP4zWCZV41W_quSgc&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-06_1100_tablo/kapak_kucuk.jpg",
+    "aciklama": "Gérôme's Prayer in the Mosque: truth or staging?\n\nJean-Léon Gérôme (Vesoul 1824 – Paris 1904) completed Prayer in the Mosque by 1874. The oil on canvas depicts communal prayer in the Mosque of Amr ibn al-As in Cairo, a foundation dating to the seventh century and among the oldest mosques in Egypt. Rows of worshippers pray in unison beneath the building's colonnades.\n\nGérôme trained under Paul Delaroche, first travelled to Egypt in 1856 and returned to the region on later journeys. As a professor at the École des Beaux-Arts in Paris, he became one of the most influential teachers of his era.\n\nHis highly finished, near-invisible brushwork lends his Near Eastern scenes an air of documentary accuracy. Yet these canvases were composed in the studio from sketches, studies and collected objects, and scholars of Orientalism read them as constructed images, shaped by the expectations of European audiences as much as by direct observation. The painting is in the collection of The Metropolitan Museum of Art, New York.\n\nSource: The Metropolitan Museum of Art\n\n#Gerome #PrayerInTheMosque #Orientalism #OrientalistArt #Cairo #IslamicArchitecture #19thCenturyArt #MetMuseum #ArtHistory #IlmSanat",
+    "baslik": "Gérôme's Prayer in the Mosque: truth or staging?",
+    "plan": {
+      "baslik": "Gérôme's **Prayer in the Mosque**: truth or **staging**?",
+      "hook_satirlar": [
+        "This prayer looks like a **photograph**",
+        "yet it was built",
+        "in a Paris studio"
+      ],
+      "cumleler": [
+        "This prayer scene looks like a photograph, yet it was built in a Paris studio.",
+        "Its setting is the Mosque of Amr ibn al-As in Cairo, founded in the seventh century.",
+        "Rows of worshippers stand, bow and kneel together beneath long colonnades.",
+        "Jean-Léon Gérôme, born in Vesoul in 1824, trained under Paul Delaroche and first travelled to Egypt in 1856.",
+        "As a professor at the École des Beaux-Arts, he shaped generations of painters.",
+        "His polished, almost invisible brushwork suggests documentary truth.",
+        "Scholars, however, read such works as composites, shaped by European expectations as much as by observation.",
+        "The painting, completed by 1874, belongs to the Metropolitan Museum of Art in New York."
+      ],
+      "odaklar": [
+        {
+          "cumle": 0,
+          "odak": "genel"
+        },
+        {
+          "cumle": 1,
+          "odak": "sol_ust"
+        },
+        {
+          "cumle": 2,
+          "odak": "orta"
+        },
+        {
+          "cumle": 3,
+          "odak": "sag_ust"
+        },
+        {
+          "cumle": 5,
+          "odak": "sag_alt"
+        },
+        {
+          "cumle": 6,
+          "odak": "sol_alt"
+        },
+        {
+          "cumle": 7,
+          "odak": "genel"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "kartlar",
+          "cumle": 1,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "CAIRO",
+              "unvan": "Mosque of Amr ibn al-As, 7th century",
+              "cumle": 1
+            },
+            {
+              "ulke": "NEW YORK",
+              "unvan": "The Metropolitan Museum of Art",
+              "cumle": 7
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "damga",
+          "cumle": 3,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "JEAN-LÉON\nGÉRÔME",
+          "alt": "Vesoul 1824 – Paris 1904"
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 6,
+          "satirlar": [
+            "A documentary **surface**",
+            "shaped by a European gaze"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        }
+      ],
+      "aciklama": "Gérôme's Prayer in the Mosque: truth or staging?\n\nJean-Léon Gérôme (Vesoul 1824 – Paris 1904) completed Prayer in the Mosque by 1874. The oil on canvas depicts communal prayer in the Mosque of Amr ibn al-As in Cairo, a foundation dating to the seventh century and among the oldest mosques in Egypt. Rows of worshippers pray in unison beneath the building's colonnades.\n\nGérôme trained under Paul Delaroche, first travelled to Egypt in 1856 and returned to the region on later journeys. As a professor at the École des Beaux-Arts in Paris, he became one of the most influential teachers of his era.\n\nHis highly finished, near-invisible brushwork lends his Near Eastern scenes an air of documentary accuracy. Yet these canvases were composed in the studio from sketches, studies and collected objects, and scholars of Orientalism read them as constructed images, shaped by the expectations of European audiences as much as by direct observation. The painting is in the collection of The Metropolitan Museum of Art, New York.\n\nSource: The Metropolitan Museum of Art\n\n#Gerome #PrayerInTheMosque #Orientalism #OrientalistArt #Cairo #IslamicArchitecture #19thCenturyArt #MetMuseum #ArtHistory #IlmSanat",
+      "etiket": "ORIENTALIST ART",
+      "tur": "tablo",
+      "eser": {
+        "baslik": "Prayer in the Mosque",
+        "ressam": "Jean-Léon Gérôme",
+        "ressamBilgi": "French, Vesoul 1824–1904 Paris",
+        "tarih": "by 1874",
+        "teknik": "Oil on canvas",
+        "gorsel": "https://images.metmuseum.org/CRDImages/ep/original/DT1971.jpg",
+        "link": "https://www.metmuseum.org/art/collection/search/436482",
+        "kaynak": "The Metropolitan Museum of Art"
+      },
+      "kaynaklar": [
+        {
+          "ad": "The Metropolitan Museum of Art",
+          "baslik": "Prayer in the Mosque",
+          "link": "https://www.metmuseum.org/art/collection/search/436482"
+        }
+      ]
+    },
+    "sonuc": "📸 Instagram: https://www.instagram.com/reel/DgmluvDTuiX/\n\n🎵 TikTok taslağı: yüklendi, TikTok işliyor (bazen 20–30 dk sürüyor; sonra gelen kutuna düşer) — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
+    "tiktokTamam": true
+  },
+  "2026-12-06_1400_analiz": {
+    "zaman": "2026-12-06T13:00:00.000Z",
+    "tur": "analiz",
+    "durum": "onay_bekliyor",
+    "guncelleme": "2026-12-06T10:14:26.747Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-06_1400_analiz/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1LyQIe0Dsgv1BtKEdZ8wDHdkjGF9jKpn8&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-06_1400_analiz/kapak_kucuk.jpg",
+    "aciklama": "Can Iraq's National Dialogue Solve Its Problems?\n\nIraq is turning to a National Dialogue Meeting as a forum for addressing the country's problems. An analysis published by Anadolu Agency's Analysis desk poses the central question directly: can this meeting actually resolve them?\n\nA national dialogue brings competing actors to a single table. Its value, however, depends less on the gathering itself than on whether any understanding reached there is implemented afterwards. The analysis treats the initiative as an open question rather than a settled breakthrough.\n\nSource: Anadolu Agency (AA Analiz)\n\n#Iraq #NationalDialogue #MiddleEast #Baghdad #Geopolitics #Analysis #IraqiPolitics #AnadoluAgency #IlmSanat",
+    "baslik": "Can Iraq's National Dialogue Solve Its Problems?",
+    "plan": {
+      "etiket": "ANALYSIS",
+      "baslik": "Can **Iraq's National Dialogue** Solve Its **Problems**?",
+      "hook_satirlar": [
+        "Iraq is betting on",
+        "a National **Dialogue**",
+        "to untangle its problems."
+      ],
+      "cumleler": [
+        "Iraq is betting on a National Dialogue Meeting to untangle its problems.",
+        "Whether it can succeed is the question at the centre of a new Anadolu Agency analysis.",
+        "A national dialogue is, by design, an attempt to bring competing actors to one table.",
+        "But a meeting, on its own, is not a solution.",
+        "Its real test lies in what follows: whether any understanding reached is carried out once the talks end.",
+        "That is why the analysis frames the gathering as an open question rather than a breakthrough.",
+        "The answer will not come from the meeting room, but from the months after it."
+      ],
+      "sahneler": [
+        {
+          "cumle": 0,
+          "gorsel_prompt": "19th-century academic oil painting of the Tigris river at dusk with the silhouette of an old Baghdad skyline, domes and minarets against a heavy navy sky, muted brass light on the water, dramatic chiaroscuro, cinematic wide composition, visible brushstrokes, no text, no people's faces",
+          "hareket_prompt": "slow push-in toward the skyline, gentle drifting clouds, soft shimmer of light on the river"
+        },
+        {
+          "cumle": 1,
+          "gorsel_prompt": "antique copperplate engraving style map of Mesopotamia showing the Tigris and Euphrates rivers, aged parchment tinted in dark navy and muted brass, a brass compass and quill resting on the map, dramatic side lighting, no letters or text visible",
+          "hareket_prompt": "slow overhead drift across the map, faint candlelight flicker"
+        },
+        {
+          "cumle": 2,
+          "gorsel_prompt": "19th-century oil painting of a long empty council table in a grand hall with arched windows, many carved chairs arranged around it, candles and papers, deep navy shadows and brass highlights, dramatic chiaroscuro, visible brushstrokes, no people, no text",
+          "hareket_prompt": "slow dolly along the length of the table, candle flames flickering gently"
+        },
+        {
+          "cumle": 4,
+          "gorsel_prompt": "academic oil painting of a sealed document and a brass inkwell on a desk beside a tall window at night, a single lamp casting warm brass light, dark desaturated navy room, cinematic chiaroscuro, visible brushstrokes, no readable text",
+          "hareket_prompt": "slow push-in on the sealed document, lamp light softly flickering"
+        },
+        {
+          "cumle": 5,
+          "gorsel_prompt": "19th-century oil painting of silhouetted figures seen from behind standing at a crossroads of a dusty road near ancient Mesopotamian ruins, overcast navy sky, muted brass horizon glow, dramatic chiaroscuro, no faces, no text",
+          "hareket_prompt": "gentle drift forward, slow-moving clouds, light mist over the road"
+        },
+        {
+          "cumle": 6,
+          "gorsel_prompt": "academic oil painting of dawn breaking over the Tigris with an old stone bridge, mist rising from the water, deep navy fading to muted brass light, cinematic composition, visible brushstrokes, no people, no text",
+          "hareket_prompt": "slow pull-back revealing the river, mist drifting, light gradually brightening"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "damga",
+          "cumle": 1,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "AA\nANALYSIS",
+          "alt": "Anadolu Agency"
+        },
+        {
+          "tur": "kartlar",
+          "cumle": 2,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "IRAQ",
+              "unvan": "Convening a National Dialogue Meeting",
+              "cumle": 2
+            },
+            {
+              "ulke": "ANADOLU AGENCY",
+              "unvan": "Asks: can it solve the problems?",
+              "cumle": 5
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 3,
+          "satirlar": [
+            "A meeting",
+            "is **not**",
+            "a solution"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 6,
+          "satirlar": [
+            "The real test",
+            "comes **after**",
+            "the talks"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        }
+      ],
+      "aciklama": "Can Iraq's National Dialogue Solve Its Problems?\n\nIraq is turning to a National Dialogue Meeting as a forum for addressing the country's problems. An analysis published by Anadolu Agency's Analysis desk poses the central question directly: can this meeting actually resolve them?\n\nA national dialogue brings competing actors to a single table. Its value, however, depends less on the gathering itself than on whether any understanding reached there is implemented afterwards. The analysis treats the initiative as an open question rather than a settled breakthrough.\n\nSource: Anadolu Agency (AA Analiz)\n\n#Iraq #NationalDialogue #MiddleEast #Baghdad #Geopolitics #Analysis #IraqiPolitics #AnadoluAgency #IlmSanat",
+      "tur": "analiz",
+      "kaynaklar": [
+        {
+          "ad": "Anadolu Ajansı Analiz",
+          "baslik": "Irak'ta Ulusal Diyalog Toplantısı sorunları çözebilecek mi?",
+          "link": "https://www.aa.com.tr/tr/analiz/irakta-ulusal-diyalog-toplantisi-sorunlari-cozebilecek-mi/4145194"
+        }
+      ]
+    }
   }
 }
