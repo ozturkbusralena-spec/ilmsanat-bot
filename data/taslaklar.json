@@ -10495,8 +10495,8 @@
   "2026-12-06_1400_analiz": {
     "zaman": "2026-12-06T13:00:00.000Z",
     "tur": "analiz",
-    "durum": "onay_bekliyor",
-    "guncelleme": "2026-12-06T10:14:26.747Z",
+    "durum": "suresi_gecti",
+    "guncelleme": "2026-12-06T17:35:27.311Z",
     "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-06_1400_analiz/video.mp4",
     "driveUrl": "https://drive.usercontent.google.com/download?id=1LyQIe0Dsgv1BtKEdZ8wDHdkjGF9jKpn8&export=download&confirm=t",
     "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-06_1400_analiz/kapak_kucuk.jpg",
@@ -10614,5 +10614,126 @@
         }
       ]
     }
+  },
+  "2026-12-06_1800_haber": {
+    "zaman": "2026-12-06T17:00:00.000Z",
+    "tur": "haber",
+    "durum": "paylasildi",
+    "guncelleme": "2026-12-06T17:48:34.922Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-06_1800_haber/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1F751mwjXQFB6gaxZBf6XjPeLGlyOohH1&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-06_1800_haber/kapak_kucuk.jpg",
+    "aciklama": "Houthi drone strikes Riyadh's Faisaliah Tower\n\nA drone struck the Faisaliah Tower, a 250-metre landmark with a large glass orb in a busy commercial district of Riyadh, on Sunday. A Reuters reporter saw the drone flying low over the Saudi capital before it exploded against the tower's east-facing facade. Saudi Civil Defense said the strike caused limited material damage, while the Saudi-led coalition said an initial assessment found no injuries.\n\nYemen's Houthis claimed the attack. Spokesman Yahya Saree described it as a direct hit causing significant damage, calling it a response to Saudi 'aggression' against the capital Sanaa. On Saturday the group had said it would target the tower after a Saudi-led coalition attack on an oil installation in Houthi-held Sanaa.\n\nSource: Anadolu Agency, Middle East Eye, Reuters\n\n#Riyadh #SaudiArabia #Yemen #Houthis #FaisaliahTower #Sanaa #MiddleEast #Geopolitics #IlmSanat",
+    "baslik": "Houthi drone strikes Riyadh's Faisaliah Tower",
+    "plan": {
+      "etiket": "ESCALATION",
+      "baslik": "Houthi drone strikes Riyadh's **Faisaliah Tower**",
+      "hook_satirlar": [
+        "A drone flew low over Riyadh",
+        "and hit its most famous",
+        "**skyscraper**"
+      ],
+      "cumleler": [
+        "A drone flew low over Riyadh and exploded against one of the city's most famous skyscrapers.",
+        "The target was the Faisaliah Tower, a 250-metre landmark crowned by a large glass orb.",
+        "A Reuters reporter watched it strike the tower's east-facing facade on Sunday, in a busy commercial district.",
+        "Saudi Civil Defense reported only limited material damage, and an initial assessment found no injuries.",
+        "Yemen's Houthis claimed the attack, with spokesman Yahya Saree calling it a direct hit that caused significant damage.",
+        "The group had warned on Saturday it would target the tower after a Saudi-led coalition strike on an oil installation in Sanaa."
+      ],
+      "sahneler": [
+        {
+          "cumle": 0,
+          "gorsel_prompt": "19th-century academic oil painting of a desert city skyline at dusk seen from above, a small dark winged silhouette gliding low over rooftops, dark desaturated navy sky with muted brass light on the horizon, dramatic chiaroscuro, cinematic wide composition, visible brushstrokes, no text",
+          "hareket_prompt": "Slow push-in toward the skyline as thin clouds drift across the sky, faint light flicker on the horizon"
+        },
+        {
+          "cumle": 1,
+          "gorsel_prompt": "Academic oil painting of a tall tapering modern tower rising from a desert city, a large glass sphere suspended near its pointed summit, rendered in dark navy and muted brass tones, dramatic chiaroscuro, low-angle cinematic composition, visible brushstrokes, no text or letters",
+          "hareket_prompt": "Slow upward tilt along the tower toward the glass orb, soft glints of light moving across the glass"
+        },
+        {
+          "cumle": 2,
+          "gorsel_prompt": "Oil painting of the glass facade of a tall tower struck by a burst of brass-orange light and smoke on its eastern face, busy avenue below with tiny silhouettes, dark desaturated navy palette, dramatic chiaroscuro, cinematic composition, visible brushstrokes, no people's faces, no text",
+          "hareket_prompt": "Gentle slow drift to the side as smoke slowly billows from the facade, subtle flicker of firelight"
+        },
+        {
+          "cumle": 3,
+          "gorsel_prompt": "Academic oil painting of a quiet city street at dawn below a tall glass tower with faint smoke trailing from one side, emergency lantern glow, muted brass and navy tones, dramatic chiaroscuro, cinematic composition, visible brushstrokes, no people's faces, no text",
+          "hareket_prompt": "Slow push-in with thin mist drifting through the street and soft flickering lantern light"
+        },
+        {
+          "cumle": 4,
+          "gorsel_prompt": "Copperplate engraving style antique map of the Arabian Peninsula and Yemen, mountainous highlands shaded in navy ink, a faint brass line arcing north across the desert, aged paper texture, dramatic shadows, no text or letters",
+          "hareket_prompt": "Slow pan following the arc northward across the map, gentle candlelight flicker over the paper"
+        },
+        {
+          "cumle": 5,
+          "gorsel_prompt": "19th-century oil painting of an old mountain city with tower houses at night, distant oil storage tanks glowing brass-orange with rising smoke, dark navy sky, dramatic chiaroscuro, cinematic wide composition, visible brushstrokes, no text",
+          "hareket_prompt": "Slow pull-back as smoke rises gently and clouds drift over the mountains"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "damga",
+          "cumle": 1,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "FAISALIAH\nTOWER",
+          "alt": "250 metres · Riyadh"
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 3,
+          "satirlar": [
+            "Limited material **damage**",
+            "No injuries reported"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "kartlar",
+          "cumle": 4,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "HOUTHIS",
+              "unvan": "Claimed a direct hit on the tower",
+              "cumle": 4
+            },
+            {
+              "ulke": "SAUDI-LED COALITION",
+              "unvan": "Struck an oil installation in Sanaa",
+              "cumle": 5
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        }
+      ],
+      "aciklama": "Houthi drone strikes Riyadh's Faisaliah Tower\n\nA drone struck the Faisaliah Tower, a 250-metre landmark with a large glass orb in a busy commercial district of Riyadh, on Sunday. A Reuters reporter saw the drone flying low over the Saudi capital before it exploded against the tower's east-facing facade. Saudi Civil Defense said the strike caused limited material damage, while the Saudi-led coalition said an initial assessment found no injuries.\n\nYemen's Houthis claimed the attack. Spokesman Yahya Saree described it as a direct hit causing significant damage, calling it a response to Saudi 'aggression' against the capital Sanaa. On Saturday the group had said it would target the tower after a Saudi-led coalition attack on an oil installation in Houthi-held Sanaa.\n\nSource: Anadolu Agency, Middle East Eye, Reuters\n\n#Riyadh #SaudiArabia #Yemen #Houthis #FaisaliahTower #Sanaa #MiddleEast #Geopolitics #IlmSanat",
+      "tur": "haber",
+      "kaynaklar": [
+        {
+          "ad": "Anadolu Agency",
+          "baslik": "Houthi drone hits office tower in Riyadh, Saudi Civil Defense says",
+          "link": "https://www.aa.com.tr/en/middle-east/houthi-drone-hits-office-tower-in-riyadh-saudi-civil-defense-says/4149688"
+        },
+        {
+          "ad": "Middle East Eye",
+          "baslik": "Houthis claim attack on Riyadh’s Faisaliah Tower",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-claim-attack-riyadhs-faisaliah-tower"
+        },
+        {
+          "ad": "Middle East Eye",
+          "baslik": "Riyadh’s Faisaliah tower struck by drone, report says",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/riyadhs-faisaliah-tower-struck-drone-report-says"
+        }
+      ]
+    },
+    "sonuc": "📸 Instagram: https://www.instagram.com/reel/DgnbN1sIICG/\n\n🎵 TikTok taslağı: gelen kutuna gönderildi — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
+    "tiktokTamam": true
   }
 }
