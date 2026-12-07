@@ -10735,5 +10735,153 @@
     },
     "sonuc": "📸 Instagram: https://www.instagram.com/reel/DgnbN1sIICG/\n\n🎵 TikTok taslağı: gelen kutuna gönderildi — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
     "tiktokTamam": true
+  },
+  "2026-12-07_0900_haber": {
+    "zaman": "2026-12-07T08:00:00.000Z",
+    "tur": "haber",
+    "durum": "kacirildi",
+    "guncelleme": "2026-12-07T16:08:35.032Z"
+  },
+  "2026-12-07_1400_analiz": {
+    "zaman": "2026-12-07T13:00:00.000Z",
+    "tur": "analiz",
+    "durum": "kacirildi",
+    "guncelleme": "2026-12-07T16:08:35.415Z"
+  },
+  "2026-12-07_1800_haber": {
+    "zaman": "2026-12-07T17:00:00.000Z",
+    "tur": "haber",
+    "durum": "paylasildi",
+    "guncelleme": "2026-12-07T17:02:23.233Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-07_1800_haber/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=162BRM1wMMDpmNqjgTyOcL1t8j0I-5kUc&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-07_1800_haber/kapak_kucuk.jpg",
+    "aciklama": "Eisenkot Says He Has Formed a Government\n\nIsraeli opposition leader Gadi Eisenkot has formally notified Knesset Speaker Matan Kahana, and according to Israeli media President Isaac Herzog, that he has succeeded in forming a government. In a letter to Kahana, he said he would seek to bring it before the Knesset for approval.\n\nKahana's notice to the plenary triggers a seven-day window for a confidence vote, which must be held no later than December 14 and could come as soon as Wednesday. Under Israel's Basic Law on the government, the Knesset votes on confidence before the prime minister and ministers take their oaths.\n\nThe move follows weeks of coalition talks after October's election, in which Netanyahu's bloc fell short of a majority and Eisenkot's Yashar party became central to efforts to replace him. Hurdles remain, including negotiations with United Torah Judaism over military-service exemptions for religious students and divisions over cooperation with Arab lawmakers. If the vote passes, Netanyahu's tenure would end.\n\nSource: Middle East Eye, Anadolu Agency, TRT World\n\n#Israel #Knesset #Eisenkot #Netanyahu #IsraeliPolitics #CoalitionGovernment #MiddleEast #Geopolitics #IlmSanat",
+    "baslik": "Eisenkot Says He Has Formed a Government",
+    "plan": {
+      "etiket": "KEY DEVELOPMENT",
+      "baslik": "**Eisenkot** Says He Has Formed a **Government**",
+      "hook_satirlar": [
+        "Eisenkot has built a government",
+        "that could end",
+        "Netanyahu's **rule**"
+      ],
+      "cumleler": [
+        "Gadi Eisenkot says he has assembled a government that could end Benjamin Netanyahu's time in power.",
+        "The opposition leader formally notified Knesset Speaker Matan Kahana and President Isaac Herzog.",
+        "Once Kahana informs the plenary, a seven-day clock starts for a confidence vote, due by December 14.",
+        "That vote could come as soon as Wednesday.",
+        "Netanyahu's bloc fell short of a majority in October's election.",
+        "Eisenkot's coalition spans the political spectrum, united against the outgoing government.",
+        "But talks with ultra-Orthodox United Torah Judaism over military-service exemptions remain a crucial hurdle."
+      ],
+      "sahneler": [
+        {
+          "cumle": 0,
+          "gorsel_prompt": "19th-century academic oil painting of a modern parliament building at dusk seen from a distance, stone facade and long reflecting approach, dark desaturated navy sky with muted brass light from windows, dramatic chiaroscuro, cinematic vertical composition, visible brushstrokes, no text, no people's faces",
+          "hareket_prompt": "slow push-in toward the building, faint clouds drifting across the sky, window light gently flickering"
+        },
+        {
+          "cumle": 1,
+          "gorsel_prompt": "academic oil painting of a sealed formal letter resting on a dark wooden desk beside a brass inkwell and quill, candlelight casting deep shadows, navy and muted brass palette, dramatic chiaroscuro, visible brushstrokes, no legible text",
+          "hareket_prompt": "gentle slow push-in on the letter, candle flame softly flickering"
+        },
+        {
+          "cumle": 2,
+          "gorsel_prompt": "19th-century oil painting of an antique brass mantel clock on a marble ledge in a dim parliamentary corridor, long shadows, dark navy tones with muted brass highlights, chiaroscuro, cinematic composition, visible brushstrokes, no numbers or text",
+          "hareket_prompt": "slow drift to the right around the clock, subtle light shimmer on brass"
+        },
+        {
+          "cumle": 4,
+          "gorsel_prompt": "copperplate engraving style antique map of Israel and the eastern Mediterranean coast, aged paper toned in navy and muted brass, dramatic vignette lighting, fine etched lines, no lettering or labels",
+          "hareket_prompt": "slow push-in across the map, soft dust particles drifting in the light"
+        },
+        {
+          "cumle": 5,
+          "gorsel_prompt": "academic oil painting of a semicircular parliamentary chamber with rows of empty seats, silhouetted figures gathered in the distance, dark navy shadows and muted brass lamplight, dramatic chiaroscuro, visible brushstrokes, no faces, no text",
+          "hareket_prompt": "slow wide drift across the chamber, lamplight gently flickering"
+        },
+        {
+          "cumle": 6,
+          "gorsel_prompt": "19th-century oil painting of a dim study with stacked old religious books and a lone oil lamp on a table, deep shadows, navy and muted brass tones, chiaroscuro, cinematic composition, visible brushstrokes, no text, no faces",
+          "hareket_prompt": "slow push-in toward the lamp, faint smoke rising, soft light flicker"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "kartlar",
+          "cumle": 1,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "GADI EISENKOT",
+              "unvan": "Opposition leader, Yashar party",
+              "cumle": 1
+            },
+            {
+              "ulke": "MATAN KAHANA",
+              "unvan": "Knesset Speaker",
+              "cumle": 1
+            },
+            {
+              "ulke": "ISAAC HERZOG",
+              "unvan": "President of Israel",
+              "cumle": 1
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "damga",
+          "cumle": 2,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "CONFIDENCE\nVOTE",
+          "alt": "No later than Dec. 14"
+        },
+        {
+          "tur": "damga",
+          "cumle": 4,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "NO MAJORITY",
+          "alt": "October election"
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 6,
+          "satirlar": [
+            "Ultra-Orthodox talks",
+            "remain the key",
+            "**hurdle**"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        }
+      ],
+      "aciklama": "Eisenkot Says He Has Formed a Government\n\nIsraeli opposition leader Gadi Eisenkot has formally notified Knesset Speaker Matan Kahana, and according to Israeli media President Isaac Herzog, that he has succeeded in forming a government. In a letter to Kahana, he said he would seek to bring it before the Knesset for approval.\n\nKahana's notice to the plenary triggers a seven-day window for a confidence vote, which must be held no later than December 14 and could come as soon as Wednesday. Under Israel's Basic Law on the government, the Knesset votes on confidence before the prime minister and ministers take their oaths.\n\nThe move follows weeks of coalition talks after October's election, in which Netanyahu's bloc fell short of a majority and Eisenkot's Yashar party became central to efforts to replace him. Hurdles remain, including negotiations with United Torah Judaism over military-service exemptions for religious students and divisions over cooperation with Arab lawmakers. If the vote passes, Netanyahu's tenure would end.\n\nSource: Middle East Eye, Anadolu Agency, TRT World\n\n#Israel #Knesset #Eisenkot #Netanyahu #IsraeliPolitics #CoalitionGovernment #MiddleEast #Geopolitics #IlmSanat",
+      "tur": "haber",
+      "kaynaklar": [
+        {
+          "ad": "Middle East Eye",
+          "baslik": "Eisenkot tells Israeli parliament speaker he has formed a government",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-tells-israeli-parliament-speaker-he-has-formed-government"
+        },
+        {
+          "ad": "Anadolu Agency",
+          "baslik": "Israel’s Eisenkot informs Knesset of gov't formation, clearing way for swearing-in within week",
+          "link": "https://www.aa.com.tr/en/middle-east/israel-s-eisenkot-informs-knesset-of-govt-formation-clearing-way-for-swearing-in-within-week/4150468"
+        },
+        {
+          "ad": "TRT World",
+          "baslik": "TRT World - Eisenkot tells Herzog he has formed government, paving way for Netanyahu’s possible exit",
+          "link": "https://www.trtworld.com/article/08b6dead2bf2"
+        }
+      ]
+    },
+    "sonuc": "📸 Instagram: https://www.instagram.com/reel/Dgp6lWkTUBa/\n\n❌ TikTok hatası: Unexpected token 'u', \"upstream f\"... is not valid JSON",
+    "tiktokTamam": false
   }
 }
