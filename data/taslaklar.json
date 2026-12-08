@@ -10883,5 +10883,138 @@
     },
     "sonuc": "📸 Instagram: https://www.instagram.com/reel/Dgp6lWkTUBa/\n\n❌ TikTok hatası: Unexpected token 'u', \"upstream f\"... is not valid JSON",
     "tiktokTamam": false
+  },
+  "2026-12-08_0900_haber": {
+    "zaman": "2026-12-08T08:00:00.000Z",
+    "tur": "haber",
+    "durum": "kacirildi",
+    "guncelleme": "2026-12-08T16:19:50.003Z"
+  },
+  "2026-12-08_1400_analiz": {
+    "zaman": "2026-12-08T13:00:00.000Z",
+    "tur": "analiz",
+    "durum": "kacirildi",
+    "guncelleme": "2026-12-08T16:19:50.464Z"
+  },
+  "2026-12-08_1800_haber": {
+    "zaman": "2026-12-08T17:00:00.000Z",
+    "tur": "haber",
+    "durum": "paylasildi",
+    "guncelleme": "2026-12-08T17:03:43.912Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-08_1800_haber/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1al5jB45gntNZyuQYT9ZzDOSNyCJV4PE-&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-08_1800_haber/kapak_kucuk.jpg",
+    "aciklama": "Syria marks two years since Assad's fall\n\nSyrian cities held official and public celebrations marking the second anniversary of the fall of Bashar al-Assad's regime. In Damascus, chants rang from minarets before dawn under the call \"Dawn of Liberation,\" and crowds gathered in Umayyad Square. Flag-raising ceremonies and Interior Ministry parades took place in Aleppo, Raqqa, Latakia, Homs, Daraa and other provinces.\n\nIn Homs, President Ahmad al-Sharaa, in military uniform, led dawn prayer at the Khalid ibn al-Walid Mosque and pledged to build a Syria worthy of its history and its people's sacrifices. Defense Minister Murhaf Abu Qasra said Liberation Day was not a gift, but the fruit of the sacrifices of martyrs, the wounded and waiting mothers.\n\nOn Dec. 8, 2024, opposition forces entered Damascus, ending 61 years of Baath Party rule and 53 years of Assad family rule, nearly 14 years after the 2011 uprising began in Daraa. Assad fled to Russia; Sharaa was named transitional president on Jan. 29, 2025, and in October 2025 decreed Dec. 8 a public holiday.\n\nSource: Anadolu Agency, Middle East Monitor, Al Jazeera\n\n#Syria #Damascus #LiberationDay #Assad #AhmadAlSharaa #Homs #MiddleEast #Geopolitics #IlmSanat",
+    "baslik": "Syria marks two years since Assad's fall",
+    "plan": {
+      "etiket": "KEY DEVELOPMENT",
+      "baslik": "Syria marks **two years** since **Assad's fall**",
+      "hook_satirlar": [
+        "Two years after Assad fell,",
+        "Syria filled its **squares**"
+      ],
+      "cumleler": [
+        "Two years after Assad fell, Syria filled its squares from Aleppo to Daraa.",
+        "Before dawn, Damascus minarets rang with victory chants.",
+        "In Homs, President Ahmad al-Sharaa, in uniform, led dawn prayer at the Khalid ibn al-Walid Mosque.",
+        "Flags rose and security forces paraded in Aleppo, Raqqa and Latakia.",
+        "Defense Minister Murhaf Abu Qasra said the day was no gift, but the fruit of sacrifice.",
+        "On December 8, 2024, opposition forces took Damascus, ending 53 years of Assad family rule.",
+        "Sharaa has since made the date a public holiday: Liberation Day."
+      ],
+      "sahneler": [
+        {
+          "cumle": 0,
+          "gorsel_prompt": "19th-century academic oil painting of a vast city square at dusk filled with dense crowds seen from above as distant silhouettes, plain unmarked banners rising over them, Levantine domes and minarets on the horizon, dark desaturated navy and muted brass tones, dramatic chiaroscuro, cinematic composition, visible brushstrokes, no text",
+          "hareket_prompt": "slow push-in over the crowd, gentle drifting haze, soft flicker of warm lamplight"
+        },
+        {
+          "cumle": 1,
+          "gorsel_prompt": "19th-century academic oil painting of Damascus rooftops and slender minarets before dawn, faint lantern glow in the minaret balconies, deep navy sky with first brass light on the horizon, dramatic chiaroscuro, cinematic composition, visible brushstrokes, no people's faces, no text",
+          "hareket_prompt": "slow upward tilt along a minaret, light mist drifting, sky gradually brightening"
+        },
+        {
+          "cumle": 2,
+          "gorsel_prompt": "19th-century academic oil painting of the interior of a grand Ottoman-style mosque with domes and arches, rows of worshippers seen from behind as silhouettes kneeling in prayer, oil lamps glowing, dark navy shadows and muted brass light, dramatic chiaroscuro, visible brushstrokes, no faces, no text",
+          "hareket_prompt": "slow forward dolly through the arches, gentle flicker of lamp light"
+        },
+        {
+          "cumle": 3,
+          "gorsel_prompt": "19th-century academic oil painting of a column of uniformed soldiers and armored vehicles in silhouette parading through a wide roundabout, a plain unmarked flag rising on a tall pole, crowds at the edges, dark desaturated navy and muted brass tones, dramatic chiaroscuro, visible brushstrokes, no text",
+          "hareket_prompt": "slow lateral drift along the parade, flag gently waving, dust softly rising"
+        },
+        {
+          "cumle": 5,
+          "gorsel_prompt": "antique copperplate engraving style map of Syria with the city of Damascus highlighted by a soft brass glow, compass rose and decorative border without lettering, aged paper in navy and brass tones, dramatic vignette, no text or letters",
+          "hareket_prompt": "slow push-in toward the glowing city, faint light flicker across the paper"
+        },
+        {
+          "cumle": 6,
+          "gorsel_prompt": "19th-century academic oil painting of an empty city square at night after a celebration, a single plain unmarked flag lit by lanterns, old stone facades and a domed skyline, dark navy and muted brass tones, dramatic chiaroscuro, visible brushstrokes, no text",
+          "hareket_prompt": "slow pull-back from the flag, drifting clouds, gentle lantern flicker"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "kartlar",
+          "cumle": 2,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "AHMAD AL-SHARAA",
+              "unvan": "Transitional president, led dawn prayer in Homs",
+              "cumle": 2
+            },
+            {
+              "ulke": "MURHAF ABU QASRA",
+              "unvan": "Defense minister",
+              "cumle": 4
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "damga",
+          "cumle": 5,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "ASSAD REGIME\nFALLS",
+          "alt": "DEC 8, 2024"
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 6,
+          "satirlar": [
+            "December 8:",
+            "**Liberation** Day"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        }
+      ],
+      "aciklama": "Syria marks two years since Assad's fall\n\nSyrian cities held official and public celebrations marking the second anniversary of the fall of Bashar al-Assad's regime. In Damascus, chants rang from minarets before dawn under the call \"Dawn of Liberation,\" and crowds gathered in Umayyad Square. Flag-raising ceremonies and Interior Ministry parades took place in Aleppo, Raqqa, Latakia, Homs, Daraa and other provinces.\n\nIn Homs, President Ahmad al-Sharaa, in military uniform, led dawn prayer at the Khalid ibn al-Walid Mosque and pledged to build a Syria worthy of its history and its people's sacrifices. Defense Minister Murhaf Abu Qasra said Liberation Day was not a gift, but the fruit of the sacrifices of martyrs, the wounded and waiting mothers.\n\nOn Dec. 8, 2024, opposition forces entered Damascus, ending 61 years of Baath Party rule and 53 years of Assad family rule, nearly 14 years after the 2011 uprising began in Daraa. Assad fled to Russia; Sharaa was named transitional president on Jan. 29, 2025, and in October 2025 decreed Dec. 8 a public holiday.\n\nSource: Anadolu Agency, Middle East Monitor, Al Jazeera\n\n#Syria #Damascus #LiberationDay #Assad #AhmadAlSharaa #Homs #MiddleEast #Geopolitics #IlmSanat",
+      "tur": "haber",
+      "kaynaklar": [
+        {
+          "ad": "Anadolu Agency",
+          "baslik": "Syria marks 2nd anniversary of Assad regime’s fall with nationwide celebrations",
+          "link": "https://www.aa.com.tr/en/middle-east/syria-marks-2nd-anniversary-of-assad-regime-s-fall-with-nationwide-celebrations/4151728"
+        },
+        {
+          "ad": "Middle East Monitor",
+          "baslik": "Syria marks 2nd anniversary of Assad regime’s fall with nationwide celebrations",
+          "link": "https://www.middleeastmonitor.com/20261208-syria-marks-2nd-anniversary-of-assad-regimes-fall-with-nationwide-celebrations/"
+        },
+        {
+          "ad": "Al Jazeera",
+          "baslik": "Syrians celebrate anniversary of Assad’s toppling",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/syrians-celebrate-anniversary-of-assads-toppling"
+        }
+      ]
+    },
+    "sonuc": "📸 Instagram: https://www.instagram.com/reel/DgsfYewot3Y/\n\n🎵 TikTok taslağı: yüklendi, TikTok işliyor (bazen 20–30 dk sürüyor; sonra gelen kutuna düşer) — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
+    "tiktokTamam": true
   }
 }
