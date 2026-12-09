@@ -11016,5 +11016,272 @@
     },
     "sonuc": "📸 Instagram: https://www.instagram.com/reel/DgsfYewot3Y/\n\n🎵 TikTok taslağı: yüklendi, TikTok işliyor (bazen 20–30 dk sürüyor; sonra gelen kutuna düşer) — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
     "tiktokTamam": true
+  },
+  "2026-12-09_0900_haber": {
+    "zaman": "2026-12-09T08:00:00.000Z",
+    "tur": "haber",
+    "durum": "kacirildi",
+    "guncelleme": "2026-12-09T14:12:29.719Z"
+  },
+  "2026-12-09_1400_analiz": {
+    "zaman": "2026-12-09T13:00:00.000Z",
+    "tur": "analiz",
+    "durum": "paylasildi",
+    "guncelleme": "2026-12-09T14:42:42.703Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-09_1400_analiz/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1Q9e82JG6PRYtizKa7PEcNoPa1Xbz-4mg&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-09_1400_analiz/kapak_kucuk.jpg",
+    "aciklama": "Baghdad Tightens Grip on Erbil\n\nIn an opinion piece dated 1 December 2026, SETA's Murat Yeşiltaş argues that Iraq did not stabilise after U.S. troops withdrew on 30 September. Instead, the Iran conflict and the disruption in the Strait of Hormuz pushed the country into a new phase of power realignment.\n\nOn 24 November, Prime Minister Ali al-Zaidi, citing an investigation into smuggling at the Northern Oil Company, placed all Kurdistan Regional Government (KRG) border crossings under the federal Border Crossings Authority and transferred management of oil fields in Kirkuk, Nineveh and Salah ad-Din. Al-Zaidi later hosted KRG Prime Minister Masrour Barzani and his delegation in Baghdad to discuss oil, the budget and civil servant salaries.\n\nIn a 9 December 2026 perspective, SETA's Hüseyin Arslan describes the moment as a divided Erbil facing a determined Baghdad, and a test of Iraqi federalism. Yeşiltaş concludes that Türkiye should strengthen Baghdad while preserving Erbil's autonomy and regional stability.\n\nSource: SETA (Hüseyin Arslan; Murat Yeşiltaş)\n\n#Iraq #Baghdad #Erbil #KurdistanRegion #Federalism #Kirkuk #Turkiye #MiddleEast #Geopolitics #IlmSanat",
+    "baslik": "Baghdad Tightens Grip on Erbil",
+    "plan": {
+      "etiket": "ANALYSIS",
+      "baslik": "**Baghdad** Tightens Grip on **Erbil**",
+      "hook_satirlar": [
+        "Baghdad takes Kurdistan's",
+        "border gates under",
+        "**federal** control"
+      ],
+      "cumleler": [
+        "Baghdad has placed Iraqi Kurdistan's border gates under federal control.",
+        "U.S. troops left Iraq on September 30, yet the country did not settle.",
+        "The Iran conflict and the disruption in the Strait of Hormuz set off a new power realignment.",
+        "On November 24, Prime Minister Ali al-Zaidi pointed to a smuggling probe at the Northern Oil Company.",
+        "He put every KRG border crossing under federal authority and shifted management of key oil fields.",
+        "KRG Prime Minister Masrour Barzani then met him in Baghdad over oil, the budget and salaries.",
+        "SETA's Hüseyin Arslan frames the standoff as a divided Erbil facing a determined Baghdad.",
+        "For Ankara, Murat Yeşiltaş argues, the task is backing Baghdad while preserving Erbil's autonomy."
+      ],
+      "sahneler": [
+        {
+          "cumle": 0,
+          "gorsel_prompt": "19th-century academic oil painting of a fortified mountain border gate in northern Mesopotamia at dusk, heavy wooden barrier and stone watchtower, silhouetted guards from behind, dark desaturated navy and muted brass tones, dramatic chiaroscuro, cinematic vertical composition, visible brushstrokes, no text",
+          "hareket_prompt": "slow push-in toward the gate, faint lantern flicker, light mist drifting across the mountains"
+        },
+        {
+          "cumle": 2,
+          "gorsel_prompt": "antique copperplate engraving style map of the Persian Gulf and Strait of Hormuz, sailing ships and tankers rendered as small silhouettes, stormy sea, dark navy and brass tones, chiaroscuro lighting, visible texture, no letters or labels",
+          "hareket_prompt": "gentle lateral drift across the map, slow clouds shadows passing over the water"
+        },
+        {
+          "cumle": 3,
+          "gorsel_prompt": "19th-century oil painting of oil derricks and pipelines on the plains near Kirkuk at night, flare glowing on the horizon, lone silhouette of an inspector with a lantern, dark navy and muted brass palette, dramatic chiaroscuro, visible brushstrokes, no text",
+          "hareket_prompt": "slow push-in, flickering flare light, smoke drifting softly upward"
+        },
+        {
+          "cumle": 4,
+          "gorsel_prompt": "antique engraved map of northern Iraq showing rivers Tigris and Zab, mountain ranges and scattered oil derrick symbols, a brass compass and wax seal resting on the parchment, dark desaturated tones, candlelit chiaroscuro, no letters or text",
+          "hareket_prompt": "slow top-down drift over the map, candlelight gently flickering"
+        },
+        {
+          "cumle": 6,
+          "gorsel_prompt": "19th-century academic oil painting of a grand government hall in Baghdad, long negotiating table with papers and brass inkwells, two empty chairs facing each other, tall arched windows with cold light, dark navy and brass tones, chiaroscuro, visible brushstrokes, no faces, no text",
+          "hareket_prompt": "slow dolly push toward the table, dust motes drifting in window light"
+        },
+        {
+          "cumle": 7,
+          "gorsel_prompt": "19th-century oil painting of a mountain road winding from Anatolian highlands down toward Mesopotamian plains, a lone caravan in silhouette, distant city lights on both sides, dark navy sky with brass sunset glow, dramatic chiaroscuro, visible brushstrokes, no text",
+          "hareket_prompt": "slow pull-back revealing the valley, clouds drifting gently across the sky"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "damga",
+          "cumle": 1,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "U.S. TROOPS\nWITHDRAW",
+          "alt": "30 September 2026"
+        },
+        {
+          "tur": "kartlar",
+          "cumle": 3,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "IRAQ",
+              "unvan": "PM Ali al-Zaidi",
+              "cumle": 3
+            },
+            {
+              "ulke": "KRG",
+              "unvan": "PM Masrour Barzani",
+              "cumle": 5
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "damga",
+          "cumle": 4,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "BORDER GATES\nFEDERALISED",
+          "alt": "24 November 2026"
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 6,
+          "satirlar": [
+            "A divided **Erbil**",
+            "a determined Baghdad"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        }
+      ],
+      "aciklama": "Baghdad Tightens Grip on Erbil\n\nIn an opinion piece dated 1 December 2026, SETA's Murat Yeşiltaş argues that Iraq did not stabilise after U.S. troops withdrew on 30 September. Instead, the Iran conflict and the disruption in the Strait of Hormuz pushed the country into a new phase of power realignment.\n\nOn 24 November, Prime Minister Ali al-Zaidi, citing an investigation into smuggling at the Northern Oil Company, placed all Kurdistan Regional Government (KRG) border crossings under the federal Border Crossings Authority and transferred management of oil fields in Kirkuk, Nineveh and Salah ad-Din. Al-Zaidi later hosted KRG Prime Minister Masrour Barzani and his delegation in Baghdad to discuss oil, the budget and civil servant salaries.\n\nIn a 9 December 2026 perspective, SETA's Hüseyin Arslan describes the moment as a divided Erbil facing a determined Baghdad, and a test of Iraqi federalism. Yeşiltaş concludes that Türkiye should strengthen Baghdad while preserving Erbil's autonomy and regional stability.\n\nSource: SETA (Hüseyin Arslan; Murat Yeşiltaş)\n\n#Iraq #Baghdad #Erbil #KurdistanRegion #Federalism #Kirkuk #Turkiye #MiddleEast #Geopolitics #IlmSanat",
+      "tur": "analiz",
+      "kaynaklar": [
+        {
+          "ad": "SETA",
+          "baslik": "Bölünmüş Erbil, Kararlı Bağdat ve Irak Federalizminin Sınavı",
+          "link": "https://www.setav.org/bolunmus-erbil-kararli-bagdat-ve-irak-federalizminin-sinavi"
+        },
+        {
+          "ad": "SETA",
+          "baslik": "Türkiye’s Policy Toward Baghdad and Irbil",
+          "link": "https://www.setav.org/en/turkiyes-policy-toward-baghdad-and-irbil"
+        }
+      ]
+    },
+    "sonuc": "📸 Instagram: https://www.instagram.com/reel/Dgu0S5jhva0/\n\n🎵 TikTok taslağı: gelen kutuna gönderildi — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
+    "tiktokTamam": true
+  },
+  "2026-12-09_1800_haber": {
+    "zaman": "2026-12-09T17:00:00.000Z",
+    "tur": "haber",
+    "durum": "paylasildi",
+    "guncelleme": "2026-12-09T17:03:30.590Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-09_1800_haber/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1pPpBUdImvzyVs57dqdlMi-yKsDvVJyJv&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-09_1800_haber/kapak_kucuk.jpg",
+    "aciklama": "Houthi strike hits Riyadh's Kingdom Tower\n\nA projectile fired by Yemen's Houthis struck the lower part of Riyadh's 99-storey Kingdom Tower overnight, at 1:27 am local time, according to Saudi Civil Defense. Thirteen people were injured: seven Saudi citizens and six residents of Syrian, Egyptian, Indian, Yemeni, Tunisian and Palestinian nationality. Witnesses said nearby shop windows were shattered.\n\nThe Saudi-led coalition said its air defences destroyed two ballistic missiles launched towards the capital. Houthi spokesman Yahya Saree had earlier urged people inside the tower and in the surrounding area to leave, calling it a legitimate target. The attack came two days after the Houthis targeted Al Faisaliah Tower.\n\nSaudi Arabia intervened in Yemen's civil war in 2015 in support of the internationally recognised government. Since a truce collapsed in July, the two sides have exchanged near-daily fire, and the Houthis captured new territory along the Red Sea coast in September.\n\nSource: Al Jazeera, Anadolu Agency, TRT World\n\n#Riyadh #SaudiArabia #Yemen #Houthis #KingdomTower #MiddleEast #Geopolitics #RedSea #WorldNews #IlmSanat",
+    "baslik": "Houthi strike hits Riyadh's Kingdom Tower",
+    "plan": {
+      "etiket": "KEY DEVELOPMENT",
+      "baslik": "Houthi strike hits Riyadh's **Kingdom Tower**",
+      "hook_satirlar": [
+        "A Houthi projectile",
+        "has hit Riyadh's",
+        "**Kingdom Tower**"
+      ],
+      "cumleler": [
+        "A Houthi projectile has hit Riyadh's landmark Kingdom Tower.",
+        "Thirteen people were injured: seven Saudis and six foreign residents.",
+        "The strike hit the lower part of the 99-storey skyscraper, shattering nearby shop windows.",
+        "Saudi Arabia says its air defences destroyed two ballistic missiles aimed at the capital.",
+        "Houthi spokesman Yahya Saree had warned everyone to leave it.",
+        "Two days earlier, the Houthis targeted Al Faisaliah Tower.",
+        "Fire has been near-daily since a truce collapsed in July."
+      ],
+      "sahneler": [
+        {
+          "cumle": 0,
+          "gorsel_prompt": "19th-century academic oil painting of a towering modern skyscraper with a distinctive arched opening at its crown, rising over a desert city at night, a plume of smoke drifting near its base, dark desaturated navy and muted brass tones, dramatic chiaroscuro, cinematic vertical composition, visible brushstrokes, no text",
+          "hareket_prompt": "Slow push-in toward the tower, smoke gently drifting upward, faint flicker of city lights"
+        },
+        {
+          "cumle": 1,
+          "gorsel_prompt": "Oil painting of a quiet city street at night with distant silhouettes of emergency vehicles and figures seen from behind under warm lamplight, haze in the air, navy and brass palette, dramatic chiaroscuro, visible brushstrokes, no faces, no text",
+          "hareket_prompt": "Gentle lateral drift, soft mist moving across the street, lamplight flickering subtly"
+        },
+        {
+          "cumle": 2,
+          "gorsel_prompt": "Academic oil painting of shattered shop windows glittering on a pavement at the foot of a giant skyscraper, smoke curling above, muted brass reflections on dark glass, deep navy shadows, cinematic low angle, visible brushstrokes, no text",
+          "hareket_prompt": "Slow tilt up from the broken glass to the tower, smoke drifting slowly"
+        },
+        {
+          "cumle": 3,
+          "gorsel_prompt": "19th-century oil painting of a night sky over a desert capital with two faint bright streaks of light meeting distant flashes high above the clouds, city silhouette below, navy and muted brass tones, dramatic chiaroscuro, visible brushstrokes, no text",
+          "hareket_prompt": "Slow push-in toward the sky, clouds drifting, distant light flashes fading softly"
+        },
+        {
+          "cumle": 4,
+          "gorsel_prompt": "Antique copperplate engraving style map of the Arabian Peninsula showing Yemen and Saudi Arabia with a dotted arc crossing northward toward an inland capital, aged paper in muted brass and navy tones, fine hatching, no letters or text",
+          "hareket_prompt": "Slow drift along the dotted arc from south to north, subtle paper texture light flicker"
+        },
+        {
+          "cumle": 5,
+          "gorsel_prompt": "Oil painting of a slender pyramid-shaped skyscraper with a glowing orb near its tip standing in a night skyline, haze around it, dark navy and brass palette, dramatic chiaroscuro, cinematic composition, visible brushstrokes, no text",
+          "hareket_prompt": "Gentle slow push-in, thin clouds passing in front of the skyline"
+        },
+        {
+          "cumle": 6,
+          "gorsel_prompt": "Academic oil painting of a rugged Red Sea coastline and mountains at dusk with distant smoke columns on the horizon, desaturated navy and muted brass tones, dramatic light breaking through clouds, visible brushstrokes, no figures, no text",
+          "hareket_prompt": "Slow wide pull-back, clouds drifting and smoke columns rising softly"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "buyuk",
+          "cumle": 1,
+          "satirlar": [
+            "**13** injured",
+            "7 Saudis, 6 foreign residents"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "damga",
+          "cumle": 2,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "KINGDOM TOWER\nHIT",
+          "alt": "1:27 am local time"
+        },
+        {
+          "tur": "kartlar",
+          "cumle": 3,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "SAUDI ARABIA",
+              "unvan": "Says 2 ballistic missiles destroyed",
+              "cumle": 3
+            },
+            {
+              "ulke": "HOUTHIS",
+              "unvan": "Warned tower was a 'legitimate target'",
+              "cumle": 4
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "damga",
+          "cumle": 6,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "TRUCE\nCOLLAPSED",
+          "alt": "July"
+        }
+      ],
+      "aciklama": "Houthi strike hits Riyadh's Kingdom Tower\n\nA projectile fired by Yemen's Houthis struck the lower part of Riyadh's 99-storey Kingdom Tower overnight, at 1:27 am local time, according to Saudi Civil Defense. Thirteen people were injured: seven Saudi citizens and six residents of Syrian, Egyptian, Indian, Yemeni, Tunisian and Palestinian nationality. Witnesses said nearby shop windows were shattered.\n\nThe Saudi-led coalition said its air defences destroyed two ballistic missiles launched towards the capital. Houthi spokesman Yahya Saree had earlier urged people inside the tower and in the surrounding area to leave, calling it a legitimate target. The attack came two days after the Houthis targeted Al Faisaliah Tower.\n\nSaudi Arabia intervened in Yemen's civil war in 2015 in support of the internationally recognised government. Since a truce collapsed in July, the two sides have exchanged near-daily fire, and the Houthis captured new territory along the Red Sea coast in September.\n\nSource: Al Jazeera, Anadolu Agency, TRT World\n\n#Riyadh #SaudiArabia #Yemen #Houthis #KingdomTower #MiddleEast #Geopolitics #RedSea #WorldNews #IlmSanat",
+      "tur": "haber",
+      "kaynaklar": [
+        {
+          "ad": "Al Jazeera",
+          "baslik": "Damage seen at Saudi Arabia’s Kingdom Tower after Houthi attack",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack"
+        },
+        {
+          "ad": "Anadolu Agency",
+          "baslik": "13 injured in Houthi attack on tower in Saudi capital",
+          "link": "https://www.aa.com.tr/en/middle-east/13-injured-in-houthi-attack-on-tower-in-saudi-capital/4152565"
+        },
+        {
+          "ad": "TRT World",
+          "baslik": "TRT World - Houthi militia attacks iconic tower in Saudi capital Riyadh, wounding locals, foreigners",
+          "link": "https://www.trtworld.com/article/1ddcc57c49ec"
+        }
+      ]
+    },
+    "sonuc": "📸 Instagram: https://www.instagram.com/reel/DgvELMoBBxc/\n\n🎵 TikTok taslağı: yüklendi, TikTok işliyor (bazen 20–30 dk sürüyor; sonra gelen kutuna düşer) — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
+    "tiktokTamam": true
   }
 }
