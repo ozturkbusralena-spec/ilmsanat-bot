@@ -11283,5 +11283,140 @@
     },
     "sonuc": "📸 Instagram: https://www.instagram.com/reel/DgvELMoBBxc/\n\n🎵 TikTok taslağı: yüklendi, TikTok işliyor (bazen 20–30 dk sürüyor; sonra gelen kutuna düşer) — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
     "tiktokTamam": true
+  },
+  "2026-12-10_0900_haber": {
+    "zaman": "2026-12-10T08:00:00.000Z",
+    "tur": "haber",
+    "durum": "paylasildi",
+    "guncelleme": "2026-12-10T08:03:42.621Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-10_0900_haber/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1aE74zPyNZuAVBil52oyhoO7LkwYzWZ-B&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-10_0900_haber/kapak_kucuk.jpg",
+    "aciklama": "Netanyahu Told to Vacate Office Before Eisenkot Vote\n\nIsrael's Knesset has ordered Benjamin Netanyahu to vacate his office ahead of a confidence vote on a new government led by prime minister-designate Gadi Eisenkot, a former army chief and leader of the Yashar party, according to Israeli media. The Knesset convenes Thursday at 5.30 pm local time (1530GMT), when Eisenkot will present his cabinet and policy guidelines.\n\nEisenkot has named Avigdor Liberman as defence minister, a post he held between 2016 and 2018, Yair Lapid as foreign minister, and Yair Golan as internal security minister, succeeding Itamar Ben-Gvir. On Wednesday he secured a deal with United Torah Judaism, a longtime Netanyahu ally, while United Arab List (Ra'am) leader Mansour Abbas said his party would vote in favour without a coalition agreement. The Knesset also voted 65-44 to repeal a 2025 law that expanded the coalition's influence over judicial appointments.\n\nNetanyahu, who had offered Eisenkot a rotation deal that was rejected, skipped a protest outside parliament citing security reasons and accused Eisenkot of electoral fraud in a recorded message. Under Israeli law, the incoming government needs only more votes in favour than against, not an absolute majority of 61 in the 120-seat Knesset.\n\nSource: Anadolu Agency, TRT World\n\n#Israel #Knesset #Netanyahu #Eisenkot #Liberman #Lapid #MiddleEast #Geopolitics #IlmSanat",
+    "baslik": "Netanyahu Told to Vacate Office Before Eisenkot Vote",
+    "plan": {
+      "etiket": "KEY DEVELOPMENT",
+      "baslik": "Netanyahu Told to **Vacate Office** Before **Eisenkot Vote**",
+      "hook_satirlar": [
+        "Israel's parliament orders Netanyahu",
+        "to **vacate** his office",
+        "before a confidence vote"
+      ],
+      "cumleler": [
+        "Israel's parliament has ordered Benjamin Netanyahu to vacate his office before a confidence vote.",
+        "Former army chief Gadi Eisenkot presents his cabinet on Thursday.",
+        "Hawk Avigdor Liberman gets defence, and centrist Yair Lapid gets foreign affairs.",
+        "Liberal Yair Golan replaces Itamar Ben-Gvir at internal security.",
+        "Netanyahu's ultra-Orthodox ally, United Torah Judaism, has joined Eisenkot.",
+        "Netanyahu skipped a protest outside parliament, citing security, and alleged fraud by video.",
+        "To win, Eisenkot needs only more votes for than against."
+      ],
+      "sahneler": [
+        {
+          "cumle": 0,
+          "gorsel_prompt": "19th-century academic oil painting of an empty government office at night, a heavy wooden desk with scattered papers and an unlit brass lamp, half-packed boxes, tall window with moonlight, dark desaturated navy and muted brass tones, dramatic chiaroscuro, cinematic composition, visible brushstrokes, no text, no people",
+          "hareket_prompt": "Slow push-in toward the desk, faint moonlight flicker across the papers, dust drifting in the air"
+        },
+        {
+          "cumle": 1,
+          "gorsel_prompt": "19th-century academic oil painting of a grand parliamentary chamber with a semicircle of empty seats under dim chandelier light, a single dark silhouette standing at the rostrum, dark navy and muted brass tones, dramatic chiaroscuro, cinematic wide composition, visible brushstrokes, no text",
+          "hareket_prompt": "Slow drift forward toward the rostrum, chandelier light gently flickering"
+        },
+        {
+          "cumle": 2,
+          "gorsel_prompt": "Antique copperplate engraving style still life of a military helmet, a folded map of the Levant and a diplomatic leather portfolio on a dark table, muted brass and navy tones, dramatic side lighting, cinematic composition, no text or letters",
+          "hareket_prompt": "Gentle lateral drift across the objects, soft candlelight flicker"
+        },
+        {
+          "cumle": 4,
+          "gorsel_prompt": "19th-century oil painting of an old Jerusalem stone street at dusk, silhouettes of men in long black coats and wide hats walking away, warm brass lamplight against deep navy sky, dramatic chiaroscuro, visible brushstrokes, no faces, no text",
+          "hareket_prompt": "Slow push-in down the street, lamplight flickering, light evening mist"
+        },
+        {
+          "cumle": 5,
+          "gorsel_prompt": "19th-century academic oil painting of a crowd of dark silhouettes gathered outside a monumental stone parliament building at dusk, raised arms without banners, stormy navy sky with brass-tinted clouds, dramatic chiaroscuro, visible brushstrokes, no text, no faces",
+          "hareket_prompt": "Slow pull-back revealing the crowd, clouds drifting overhead"
+        },
+        {
+          "cumle": 6,
+          "gorsel_prompt": "Antique engraving style image of a brass balance scale on a dark desk in a parliamentary hall, two pans nearly level, candlelight, deep navy and muted brass tones, dramatic chiaroscuro, cinematic composition, no text",
+          "hareket_prompt": "Slow push-in on the scale, the pans swaying very gently, candlelight flicker"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "damga",
+          "cumle": 1,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "CONFIDENCE\nVOTE",
+          "alt": "Thursday, 5.30 pm local"
+        },
+        {
+          "tur": "kartlar",
+          "cumle": 2,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "LIBERMAN",
+              "unvan": "Defence minister",
+              "cumle": 2
+            },
+            {
+              "ulke": "LAPID",
+              "unvan": "Foreign minister",
+              "cumle": 2
+            },
+            {
+              "ulke": "GOLAN",
+              "unvan": "Internal security, replacing Ben-Gvir",
+              "cumle": 3
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "damga",
+          "cumle": 4,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "UTJ JOINS\nCOALITION",
+          "alt": "Signed Wednesday"
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 6,
+          "satirlar": [
+            "No 61-seat majority needed",
+            "Just **more yes** than no votes"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        }
+      ],
+      "aciklama": "Netanyahu Told to Vacate Office Before Eisenkot Vote\n\nIsrael's Knesset has ordered Benjamin Netanyahu to vacate his office ahead of a confidence vote on a new government led by prime minister-designate Gadi Eisenkot, a former army chief and leader of the Yashar party, according to Israeli media. The Knesset convenes Thursday at 5.30 pm local time (1530GMT), when Eisenkot will present his cabinet and policy guidelines.\n\nEisenkot has named Avigdor Liberman as defence minister, a post he held between 2016 and 2018, Yair Lapid as foreign minister, and Yair Golan as internal security minister, succeeding Itamar Ben-Gvir. On Wednesday he secured a deal with United Torah Judaism, a longtime Netanyahu ally, while United Arab List (Ra'am) leader Mansour Abbas said his party would vote in favour without a coalition agreement. The Knesset also voted 65-44 to repeal a 2025 law that expanded the coalition's influence over judicial appointments.\n\nNetanyahu, who had offered Eisenkot a rotation deal that was rejected, skipped a protest outside parliament citing security reasons and accused Eisenkot of electoral fraud in a recorded message. Under Israeli law, the incoming government needs only more votes in favour than against, not an absolute majority of 61 in the 120-seat Knesset.\n\nSource: Anadolu Agency, TRT World\n\n#Israel #Knesset #Netanyahu #Eisenkot #Liberman #Lapid #MiddleEast #Geopolitics #IlmSanat",
+      "tur": "haber",
+      "kaynaklar": [
+        {
+          "ad": "Anadolu Agency",
+          "baslik": "Knesset orders Netanyahu to vacate his office ahead of confidence vote: Israeli media",
+          "link": "https://www.aa.com.tr/en/middle-east/knesset-orders-netanyahu-to-vacate-his-office-ahead-of-confidence-vote-israeli-media/4153792"
+        },
+        {
+          "ad": "Anadolu Agency",
+          "baslik": "EXPLAINER - 25 ministers: How will Eisenkot’s coalition partners share portfolios in Israel’s incoming government?",
+          "link": "https://www.aa.com.tr/en/features/explainer-25-ministers-how-will-eisenkot-s-coalition-partners-share-portfolios-in-israel-s-incoming-government/4153753"
+        },
+        {
+          "ad": "TRT World",
+          "baslik": "TRT World - Eisenkot picks hawkish Liberman as defence minister, centrist Lapid as foreign minister",
+          "link": "https://www.trtworld.com/article/16e45c429e78"
+        }
+      ]
+    },
+    "sonuc": "📸 Instagram: https://www.instagram.com/reel/DgwrLmsOuhC/\n\n🎵 TikTok taslağı: yüklendi, TikTok işliyor (bazen 20–30 dk sürüyor; sonra gelen kutuna düşer) — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
+    "tiktokTamam": true
   }
 }
