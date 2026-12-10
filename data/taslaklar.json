@@ -11418,5 +11418,17 @@
     },
     "sonuc": "📸 Instagram: https://www.instagram.com/reel/DgwrLmsOuhC/\n\n🎵 TikTok taslağı: yüklendi, TikTok işliyor (bazen 20–30 dk sürüyor; sonra gelen kutuna düşer) — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
     "tiktokTamam": true
+  },
+  "2026-12-10_1400_analiz": {
+    "zaman": "2026-12-10T13:00:00.000Z",
+    "tur": "analiz",
+    "durum": "kacirildi",
+    "guncelleme": "2026-12-10T20:46:12.873Z"
+  },
+  "2026-12-10_1800_haber": {
+    "zaman": "2026-12-10T17:00:00.000Z",
+    "tur": "haber",
+    "durum": "kacirildi",
+    "guncelleme": "2026-12-10T20:46:13.429Z"
   }
 }
