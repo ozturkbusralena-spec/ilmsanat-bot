@@ -11430,5 +11430,135 @@
     "tur": "haber",
     "durum": "kacirildi",
     "guncelleme": "2026-12-10T20:46:13.429Z"
+  },
+  "2026-12-11_0900_haber": {
+    "zaman": "2026-12-11T08:00:00.000Z",
+    "tur": "haber",
+    "durum": "kacirildi",
+    "guncelleme": "2026-12-11T10:39:00.330Z"
+  },
+  "2026-12-11_1400_analiz": {
+    "zaman": "2026-12-11T13:00:00.000Z",
+    "tur": "analiz",
+    "durum": "paylasildi",
+    "guncelleme": "2026-12-11T13:03:59.304Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-11_1400_analiz/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=13VlFAAK_qx6j3ngWFgS71a5HzBn5TN8I&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-11_1400_analiz/kapak_kucuk.jpg",
+    "aciklama": "Hormuz: Neither War Nor Peace\n\nIn an analysis for Anadolu Agency, journalist and foreign affairs expert İlnur Çevik, a former chief adviser to the Turkish President, argues that the US-Israel war with Iran has settled into a low-intensity stalemate. After the so-called 12-Day War of June 2025 failed to bring down the regime, Washington imposed a naval blockade on the Strait of Hormuz in April 2026, later extending restrictions to Iran's land borders and the Caspian Sea through the Iron Gate Task Force.\n\nCiting CENTCOM and US Treasury figures, Çevik notes that 166 ships have been blocked, 7 disabled and more than 35 billion dollars of Iranian crude exports halted. The rial has suffered record losses and inflation is soaring. Yet Tehran has responded with a 'if I cannot sell, no one can' strategy: drones, anti-ship missiles and mines against shipping, seizures of commercial vessels, shadow-fleet tankers with AIS switched off, and expanded Caspian trade, which rose 45 percent in March–September 2026 according to outlets close to the government.\n\nThe cost is shared. Traffic through a strait carrying about 20 percent of world oil trade has fallen far below pre-war levels, hitting Saudi Arabia and Qatar, while the Houthis continue near-daily strikes on Riyadh. Çevik concludes that the blockade works as an economic attrition tool but remains a strategic knot, unable to halt Iran's asymmetric capacity or force concessions.\n\nSource: Anadolu Agency (Analysis by İlnur Çevik)\n\n#Hormuz #Iran #StraitOfHormuz #Blockade #OilMarkets #MiddleEast #Geopolitics #PersianGulf #Analysis #IlmSanat",
+    "baslik": "Hormuz: Neither War Nor Peace",
+    "plan": {
+      "etiket": "ANALYSIS",
+      "baslik": "Hormuz: **Neither War** Nor **Peace**",
+      "hook_satirlar": [
+        "A blockade has strangled Iran's oil,",
+        "yet Tehran still",
+        "refuses to **surrender**"
+      ],
+      "cumleler": [
+        "A blockade has strangled Iran's oil trade, yet Tehran still refuses to surrender.",
+        "After the June 2025 war failed to topple the regime, Washington blockaded Hormuz in April 2026.",
+        "US data show 166 ships stopped and more than 35 billion dollars of crude exports halted.",
+        "The rial has hit record lows.",
+        "But Tehran strikes back with mines, drones and anti-ship missiles.",
+        "Shadow tankers and booming Caspian trade keep shelves full.",
+        "Traffic through a strait carrying a fifth of world oil has collapsed, hurting Saudi Arabia and Qatar.",
+        "Neither war nor peace: a strategic knot squeezing everyone."
+      ],
+      "sahneler": [
+        {
+          "cumle": 0,
+          "gorsel_prompt": "19th-century academic oil painting of a narrow sea strait at dusk, a lone oil tanker silhouette halted between rugged desert cliffs, dark desaturated navy and muted brass tones, dramatic chiaroscuro, heavy storm clouds, cinematic composition, visible brushstrokes, no text",
+          "hareket_prompt": "slow push-in toward the tanker, clouds drifting gently, faint flicker of distant light on the water"
+        },
+        {
+          "cumle": 1,
+          "gorsel_prompt": "Antique copperplate engraving style map of the Strait of Hormuz and Persian Gulf, warships drawn as small silhouettes forming a line across the strait, aged paper in navy and brass tones, dramatic shading, no letters or labels",
+          "hareket_prompt": "slow drift across the map from west to east, subtle candlelight flicker over the paper"
+        },
+        {
+          "cumle": 2,
+          "gorsel_prompt": "19th-century oil painting of a crowded anchorage with many idle cargo ships and tankers under grey skies, a dark naval frigate silhouette in the foreground, desaturated navy and muted brass palette, chiaroscuro, visible brushstrokes, no text",
+          "hareket_prompt": "gentle lateral drift along the line of anchored ships, light mist rolling over the water"
+        },
+        {
+          "cumle": 4,
+          "gorsel_prompt": "Dramatic academic oil painting of a night sea with spherical naval mines floating beneath the surface and a faint glowing trail of a distant missile on the horizon, navy and brass tones, strong chiaroscuro, cinematic, visible brushstrokes, no text",
+          "hareket_prompt": "slow push-in toward the mines, soft flicker of light on the horizon, slight water motion"
+        },
+        {
+          "cumle": 5,
+          "gorsel_prompt": "19th-century oil painting of a Caspian harbour at twilight, cargo vessels unloading crates and grain sacks, a covered bazaar arcade with full stalls in the background, muted navy and brass palette, chiaroscuro lantern light, visible brushstrokes, no people's faces, no text",
+          "hareket_prompt": "slow drift from the harbour toward the bazaar arcade, lanterns gently flickering, light mist"
+        },
+        {
+          "cumle": 7,
+          "gorsel_prompt": "Symbolic academic oil painting of a heavy ship's rope tied in a massive knot over a dark stormy gulf, oil tankers faintly visible in the haze, desaturated navy and muted brass tones, dramatic chiaroscuro, cinematic composition, visible brushstrokes, no text",
+          "hareket_prompt": "very slow push-in on the knot, storm clouds drifting, faint flickers of light behind"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "damga",
+          "cumle": 1,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "HORMUZ\nBLOCKADE",
+          "alt": "April 2026"
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 2,
+          "satirlar": [
+            "**166** ships stopped",
+            "$35 billion+ in crude halted"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "kartlar",
+          "cumle": 6,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "SAUDI ARABIA",
+              "unvan": "Export losses, rerouted supply",
+              "cumle": 6
+            },
+            {
+              "ulke": "QATAR",
+              "unvan": "Shipment delays",
+              "cumle": 6
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 7,
+          "satirlar": [
+            "Neither **war**",
+            "nor peace"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        }
+      ],
+      "aciklama": "Hormuz: Neither War Nor Peace\n\nIn an analysis for Anadolu Agency, journalist and foreign affairs expert İlnur Çevik, a former chief adviser to the Turkish President, argues that the US-Israel war with Iran has settled into a low-intensity stalemate. After the so-called 12-Day War of June 2025 failed to bring down the regime, Washington imposed a naval blockade on the Strait of Hormuz in April 2026, later extending restrictions to Iran's land borders and the Caspian Sea through the Iron Gate Task Force.\n\nCiting CENTCOM and US Treasury figures, Çevik notes that 166 ships have been blocked, 7 disabled and more than 35 billion dollars of Iranian crude exports halted. The rial has suffered record losses and inflation is soaring. Yet Tehran has responded with a 'if I cannot sell, no one can' strategy: drones, anti-ship missiles and mines against shipping, seizures of commercial vessels, shadow-fleet tankers with AIS switched off, and expanded Caspian trade, which rose 45 percent in March–September 2026 according to outlets close to the government.\n\nThe cost is shared. Traffic through a strait carrying about 20 percent of world oil trade has fallen far below pre-war levels, hitting Saudi Arabia and Qatar, while the Houthis continue near-daily strikes on Riyadh. Çevik concludes that the blockade works as an economic attrition tool but remains a strategic knot, unable to halt Iran's asymmetric capacity or force concessions.\n\nSource: Anadolu Agency (Analysis by İlnur Çevik)\n\n#Hormuz #Iran #StraitOfHormuz #Blockade #OilMarkets #MiddleEast #Geopolitics #PersianGulf #Analysis #IlmSanat",
+      "tur": "analiz",
+      "kaynaklar": [
+        {
+          "ad": "Anadolu Ajansı Analiz",
+          "baslik": "Hürmüz'de ne savaş ne barış",
+          "link": "https://www.aa.com.tr/tr/analiz/hurmuzde-ne-savas-ne-baris/4155456"
+        }
+      ]
+    },
+    "sonuc": "📸 Instagram: https://www.instagram.com/reel/DgzyTWWiQNC/\n\n🎵 TikTok taslağı: yüklendi, TikTok işliyor (bazen 20–30 dk sürüyor; sonra gelen kutuna düşer) — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
+    "tiktokTamam": true
   }
 }
