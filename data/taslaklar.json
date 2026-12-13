@@ -11584,5 +11584,384 @@
     "tur": "tablo",
     "durum": "kacirildi",
     "guncelleme": "2026-12-12T18:58:19.671Z"
+  },
+  "2026-12-13_0900_haber": {
+    "zaman": "2026-12-13T08:00:00.000Z",
+    "tur": "haber",
+    "durum": "paylasildi",
+    "guncelleme": "2026-12-13T08:16:50.593Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-13_0900_haber/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1MZjWcE-RXWPe0IvgjDcVx5rIUuI0Lmc1&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-13_0900_haber/kapak_kucuk.jpg",
+    "aciklama": "Houthis claim strikes on Saudi oil and Riyadh\n\nHouthi military spokesperson Yahya Saree said the group targeted pumping station No. 9 on Saudi Arabia's East-West oil pipeline, causing a fire, as well as Jeddah Port, the King Abdullah Financial District in Riyadh and a gas pumping station supplying the capital. He also claimed an attack on a Border Guard headquarters on Ramin Island in the Red Sea and threatened further attacks. Saudi Arabia has not officially commented on the claims.\n\nSeparately, Saudi-led coalition spokesman Maj. Gen. Turki al-Maliki said on X that air defences intercepted and destroyed a Houthi drone fired towards the Riyadh region, without naming its intended target.\n\nThe Iran-backed Houthis seized Sanaa in September 2014; a Saudi-led coalition has backed Yemen's internationally recognized government since March 2015. A ceasefire from April 2022 brought relative calm, but renewed fighting since July 2026 has shifted territorial control. On Oct. 5, 2026, the government launched Operation Dawn of Yemen, which Presidential Leadership Council Chairman Rashad al-Alimi said aims to restore state authority in Sanaa.\n\nSource: Anadolu Agency, Middle East Eye\n\n#Yemen #Houthis #SaudiArabia #Riyadh #RedSea #MiddleEast #Geopolitics #DawnOfYemen #IlmSanat",
+    "baslik": "Houthis claim strikes on Saudi oil and Riyadh",
+    "plan": {
+      "etiket": "ESCALATION",
+      "baslik": "Houthis claim strikes on **Saudi oil** and **Riyadh**",
+      "hook_satirlar": [
+        "Houthis claim strikes on",
+        "Saudi oil, gas",
+        "and **Riyadh's** financial heart"
+      ],
+      "cumleler": [
+        "Yemen's Houthis say they hit Saudi oil, gas and finance targets in one wave.",
+        "Spokesman Yahya Saree claimed a fire at pumping station No. 9 on the East-West oil pipeline.",
+        "He also cited strikes on Jeddah Port and Riyadh's King Abdullah Financial District.",
+        "Saudi Arabia has issued no official response.",
+        "The Saudi-led coalition said its air defences destroyed a Houthi drone heading for Riyadh.",
+        "Renewed fighting since July has ended the calm of the 2022 ceasefire.",
+        "In October, Yemen's government launched Operation Dawn of Yemen to retake Sanaa."
+      ],
+      "sahneler": [
+        {
+          "cumle": 0,
+          "gorsel_prompt": "19th-century academic oil painting of a vast desert night sky over a distant Arabian city skyline, faint glowing trails of projectiles crossing the darkness, dark desaturated navy and muted brass tones, dramatic chiaroscuro, cinematic vertical composition, visible brushstrokes, no text",
+          "hareket_prompt": "slow push-in toward the city skyline, faint light flicker along the trails, drifting haze"
+        },
+        {
+          "cumle": 1,
+          "gorsel_prompt": "19th-century academic oil painting of an industrial oil pumping station with long pipeline stretching across desert dunes, orange fire glow and smoke rising at dusk, dark navy and muted brass palette, dramatic chiaroscuro, visible brushstrokes, no people, no text",
+          "hareket_prompt": "gentle lateral drift along the pipeline, smoke slowly rising, flickering firelight"
+        },
+        {
+          "cumle": 2,
+          "gorsel_prompt": "19th-century oil painting of a Red Sea harbour at night with cargo cranes and moored ships, distant modern towers silhouetted on the horizon, smoke over the docks, dark desaturated navy and brass tones, chiaroscuro, visible brushstrokes, no text",
+          "hareket_prompt": "slow push-in across the harbour water, soft mist drifting, gentle light flicker on waves"
+        },
+        {
+          "cumle": 4,
+          "gorsel_prompt": "19th-century academic oil painting of a night sky over desert city lights, a small dark winged silhouette caught in a searchlight beam, burst of brass-coloured light in the clouds, dark navy palette, dramatic chiaroscuro, visible brushstrokes, no text",
+          "hareket_prompt": "slow tilt upward toward the burst of light, clouds drifting, searchlight gently sweeping"
+        },
+        {
+          "cumle": 5,
+          "gorsel_prompt": "antique copperplate engraving style map of Yemen and the southern Arabian Peninsula with Red Sea coastline, mountains and caravan routes, aged paper in muted brass and navy tones, dramatic vignette lighting, no letters or text",
+          "hareket_prompt": "slow push-in over the map from the coast toward the highlands, subtle candlelight flicker"
+        },
+        {
+          "cumle": 6,
+          "gorsel_prompt": "19th-century academic oil painting of an old Yemeni highland city with tall mud-brick tower houses at dawn, silhouettes of distant soldiers on a ridge, first light breaking through clouds, dark navy and muted brass tones, chiaroscuro, visible brushstrokes, no faces, no flags, no text",
+          "hareket_prompt": "slow push-in toward the city as dawn light gradually brightens, clouds drifting"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "kartlar",
+          "cumle": 1,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "HOUTHIS",
+              "unvan": "Claim strikes via spokesman Yahya Saree",
+              "cumle": 1
+            },
+            {
+              "ulke": "SAUDI ARABIA",
+              "unvan": "No official statement on the claims",
+              "cumle": 3
+            },
+            {
+              "ulke": "SAUDI-LED COALITION",
+              "unvan": "Says drone intercepted over Riyadh",
+              "cumle": 4
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "damga",
+          "cumle": 4,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "DRONE\nINTERCEPTED",
+          "alt": "Riyadh region"
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 5,
+          "satirlar": [
+            "Fighting **renewed**",
+            "since July 2026",
+            "2022 truce broken"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "damga",
+          "cumle": 6,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "DAWN OF\nYEMEN",
+          "alt": "Launched Oct. 5, 2026"
+        }
+      ],
+      "aciklama": "Houthis claim strikes on Saudi oil and Riyadh\n\nHouthi military spokesperson Yahya Saree said the group targeted pumping station No. 9 on Saudi Arabia's East-West oil pipeline, causing a fire, as well as Jeddah Port, the King Abdullah Financial District in Riyadh and a gas pumping station supplying the capital. He also claimed an attack on a Border Guard headquarters on Ramin Island in the Red Sea and threatened further attacks. Saudi Arabia has not officially commented on the claims.\n\nSeparately, Saudi-led coalition spokesman Maj. Gen. Turki al-Maliki said on X that air defences intercepted and destroyed a Houthi drone fired towards the Riyadh region, without naming its intended target.\n\nThe Iran-backed Houthis seized Sanaa in September 2014; a Saudi-led coalition has backed Yemen's internationally recognized government since March 2015. A ceasefire from April 2022 brought relative calm, but renewed fighting since July 2026 has shifted territorial control. On Oct. 5, 2026, the government launched Operation Dawn of Yemen, which Presidential Leadership Council Chairman Rashad al-Alimi said aims to restore state authority in Sanaa.\n\nSource: Anadolu Agency, Middle East Eye\n\n#Yemen #Houthis #SaudiArabia #Riyadh #RedSea #MiddleEast #Geopolitics #DawnOfYemen #IlmSanat",
+      "tur": "haber",
+      "kaynaklar": [
+        {
+          "ad": "Anadolu Agency",
+          "baslik": "Houthis claim attacks on Saudi oil pipeline, Riyadh financial district, Jeddah Port",
+          "link": "https://www.aa.com.tr/en/middle-east/houthis-claim-attacks-on-saudi-oil-pipeline-riyadh-financial-district-jeddah-port/4157143"
+        },
+        {
+          "ad": "Anadolu Agency",
+          "baslik": "Saudi-led coalition says Houthi drone intercepted over Riyadh",
+          "link": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-houthi-drone-intercepted-over-riyadh/4157161"
+        },
+        {
+          "ad": "Middle East Eye",
+          "baslik": "Drone fired by Houthis towards Riyadh intercepted, Saudi-led coalition says",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/drone-fired-houthis-towards-riyadh-intercepted-saudi-led-coalition-says"
+        }
+      ]
+    },
+    "sonuc": "📸 Instagram: https://www.instagram.com/reel/Dg4bE9RNT5J/\n\n🎵 TikTok taslağı: yüklendi, TikTok işliyor (bazen 20–30 dk sürüyor; sonra gelen kutuna düşer) — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
+    "tiktokTamam": true
+  },
+  "2026-12-13_1100_tablo": {
+    "zaman": "2026-12-13T10:00:00.000Z",
+    "tur": "tablo",
+    "durum": "paylasildi",
+    "guncelleme": "2026-12-13T10:03:38.645Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-13_1100_tablo/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=17vdEHWMr0ZCrlLkx-hPAERy76p_PjzS7&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-13_1100_tablo/kapak_kucuk.jpg",
+    "aciklama": "Fromentin's Arab Falconer: Memory on Canvas\n\nEugène Fromentin (La Rochelle, 1820 – Saint-Maurice, 1876) painted The Arab Falconer in 1864, oil on canvas. Trained first in law, he turned to painting and travelled to Algeria three times between 1846 and 1853. Those journeys shaped both his art and his writing, notably the travel books Un été dans le Sahara and Une année dans le Sahel.\n\nFalconry and horsemanship recur throughout his Algerian scenes. Yet works like this were completed for French audiences, years after the journeys, during France's colonial rule of Algeria. They combine careful first-hand observation with selection, memory and a European gaze — a tension at the heart of Orientalist painting.\n\nThe work is in the collection of The Metropolitan Museum of Art, New York.\n\nSource: The Metropolitan Museum of Art\n\n#Fromentin #Orientalism #OrientalistArt #ArtHistory #Algeria #Falconry #19thCenturyArt #MetMuseum #FrenchPainting #IlmSanat",
+    "baslik": "Fromentin's Arab Falconer: Memory on Canvas",
+    "plan": {
+      "baslik": "Fromentin's **Arab Falconer**: Memory on **Canvas**",
+      "hook_satirlar": [
+        "Painted in 1864,",
+        "a decade after his last",
+        "journey to **Algeria**"
+      ],
+      "cumleler": [
+        "Eugène Fromentin painted this falconer in 1864, a decade after his last journey through Algeria.",
+        "Born in La Rochelle in 1820, he first studied law before turning to painting.",
+        "Between 1846 and 1853, he travelled to Algeria three times, sketching riders, horses and desert light.",
+        "Those journeys also made him a writer, with travel books on the Sahara and the Sahel.",
+        "Here, a mounted hunter carries a hawk, echoing the falconry Fromentin observed among Algerian horsemen.",
+        "Yet the scene was composed for French viewers, while France ruled Algeria as a colony.",
+        "It is close observation, filtered through memory and a European gaze.",
+        "Fromentin died in 1876; the painting now belongs to The Metropolitan Museum of Art."
+      ],
+      "odaklar": [
+        {
+          "cumle": 0,
+          "odak": "genel"
+        },
+        {
+          "cumle": 2,
+          "odak": "sag_ust"
+        },
+        {
+          "cumle": 4,
+          "odak": "orta"
+        },
+        {
+          "cumle": 5,
+          "odak": "sol_alt"
+        },
+        {
+          "cumle": 6,
+          "odak": "sag_alt"
+        },
+        {
+          "cumle": 7,
+          "odak": "genel"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "damga",
+          "cumle": 1,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "EUGÈNE\nFROMENTIN",
+          "alt": "1820–1876"
+        },
+        {
+          "tur": "kartlar",
+          "cumle": 2,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "ALGERIA",
+              "unvan": "Three journeys, 1846–1853",
+              "cumle": 2
+            },
+            {
+              "ulke": "FROMENTIN",
+              "unvan": "Painter and travel writer",
+              "cumle": 3
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 6,
+          "satirlar": [
+            "Close observation,",
+            "filtered through **memory**"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        }
+      ],
+      "aciklama": "Fromentin's Arab Falconer: Memory on Canvas\n\nEugène Fromentin (La Rochelle, 1820 – Saint-Maurice, 1876) painted The Arab Falconer in 1864, oil on canvas. Trained first in law, he turned to painting and travelled to Algeria three times between 1846 and 1853. Those journeys shaped both his art and his writing, notably the travel books Un été dans le Sahara and Une année dans le Sahel.\n\nFalconry and horsemanship recur throughout his Algerian scenes. Yet works like this were completed for French audiences, years after the journeys, during France's colonial rule of Algeria. They combine careful first-hand observation with selection, memory and a European gaze — a tension at the heart of Orientalist painting.\n\nThe work is in the collection of The Metropolitan Museum of Art, New York.\n\nSource: The Metropolitan Museum of Art\n\n#Fromentin #Orientalism #OrientalistArt #ArtHistory #Algeria #Falconry #19thCenturyArt #MetMuseum #FrenchPainting #IlmSanat",
+      "etiket": "ORIENTALIST ART",
+      "tur": "tablo",
+      "eser": {
+        "baslik": "The Arab Falconer",
+        "ressam": "Eugène Fromentin",
+        "ressamBilgi": "French, La Rochelle 1820–1876 Saint-Maurice",
+        "tarih": "1864",
+        "teknik": "Oil on canvas",
+        "gorsel": "https://images.metmuseum.org/CRDImages/ep/original/DP-23345-001.jpg",
+        "link": "https://www.metmuseum.org/art/collection/search/436419",
+        "kaynak": "The Metropolitan Museum of Art"
+      },
+      "kaynaklar": [
+        {
+          "ad": "The Metropolitan Museum of Art",
+          "baslik": "The Arab Falconer",
+          "link": "https://www.metmuseum.org/art/collection/search/436419"
+        }
+      ]
+    },
+    "sonuc": "📸 Instagram: https://www.instagram.com/reel/Dg4nSvttHQE/\n\n🎵 TikTok taslağı: yüklendi, TikTok işliyor (bazen 20–30 dk sürüyor; sonra gelen kutuna düşer) — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
+    "tiktokTamam": true
+  },
+  "2026-12-13_1400_analiz": {
+    "zaman": "2026-12-13T13:00:00.000Z",
+    "tur": "analiz",
+    "durum": "onay_bekliyor",
+    "guncelleme": "2026-12-13T10:18:40.952Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-13_1400_analiz/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=12KkwE8UBgOqNMLox8TgAXiw-8JKj7R-9&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-13_1400_analiz/kapak_kucuk.jpg",
+    "aciklama": "Lebanon's Arms Monopoly Test and UNIFIL's Deadline\n\nIn an analysis for SETA (9 December 2026), Özlem Acar examines the Dahr el-Baydar file. On 5 October, a vehicle was stopped at the Dahr el-Baydar checkpoint on the road connecting the Bekaa to Beirut, carrying explosives belonging to Hezbollah. The government's decision to refer the case to the Justice Council triggered protests, with Hezbollah supporters closing numerous roads in Beirut. Acar argues the file has brought the question of who controls decisions of war and peace back to the table through the judiciary, and that the government's resolve signals an erosion of Hezbollah's de facto immunity.\n\nIn a separate SETA analysis, Sohaib Jawhar notes that the operational mandate of the United Nations Interim Force in Lebanon (UNIFIL) expires on 31 December 2026, a critical juncture in managing the Lebanese–Israeli conflict, while residents in the south call for its extension. Jawhar concludes that the future of southern Lebanon will not be determined solely by the composition or mandate of any international force, pointing to the limits of international decision-making and the weight of a domestic political settlement.\n\nSource: SETA (Özlem Acar; Sohaib Jawhar)\n\n#Lebanon #Hezbollah #UNIFIL #Beirut #MiddleEast #Geopolitics #SouthLebanon #SETA #IlmSanat",
+    "baslik": "Lebanon's Arms Monopoly Test and UNIFIL's Deadline",
+    "plan": {
+      "etiket": "ANALYSIS",
+      "baslik": "Lebanon's **Arms Monopoly** Test and **UNIFIL's** Deadline",
+      "hook_satirlar": [
+        "Lebanon is deciding who holds",
+        "war and peace,",
+        "in a **courtroom**"
+      ],
+      "cumleler": [
+        "Lebanon is now testing who holds the power over war and peace, and the test runs through a courtroom.",
+        "On October 5, a vehicle was stopped at the Dahr el-Baydar checkpoint, on the road linking the Bekaa to Beirut.",
+        "Inside were explosives belonging to Hezbollah.",
+        "The government sent the file to the Justice Council, and Hezbollah supporters blocked roads across Beirut in protest.",
+        "For SETA's Özlem Acar, that resolve shows Hezbollah's de facto immunity is wearing away.",
+        "Meanwhile, UNIFIL's operational mandate expires on December 31, 2026.",
+        "In the south, residents want the force extended.",
+        "But SETA's Sohaib Jawhar argues that no international force, whatever its mandate, will decide the south's future alone.",
+        "The real limits lie in Lebanon's own political settlement."
+      ],
+      "sahneler": [
+        {
+          "cumle": 0,
+          "gorsel_prompt": "19th-century academic oil painting of an empty Ottoman-era courtroom in Beirut at dusk, heavy wooden bench and scales of justice on a table, a single shaft of light through tall arched windows, dark desaturated navy and muted brass tones, dramatic chiaroscuro, cinematic vertical composition, visible brushstrokes, no text",
+          "hareket_prompt": "slow push-in toward the scales of justice, dust motes drifting in the light shaft, gentle light flicker"
+        },
+        {
+          "cumle": 1,
+          "gorsel_prompt": "19th-century academic oil painting of a winding mountain pass road over Mount Lebanon at night, a lone covered wagon halted at a lantern-lit stone checkpoint, silhouetted guards, Bekaa valley in the misty distance, dark navy and muted brass tones, dramatic chiaroscuro, visible brushstrokes, no text",
+          "hareket_prompt": "slow drift along the road toward the checkpoint, lantern light flickering, low mist rolling over the pass"
+        },
+        {
+          "cumle": 3,
+          "gorsel_prompt": "19th-century academic oil painting of a Beirut street at twilight blocked by overturned carts and barricades, silhouetted crowd in the distance, smoke-free hazy air, old stone buildings with shuttered balconies, dark desaturated navy and muted brass tones, dramatic chiaroscuro, cinematic composition, visible brushstrokes, no text",
+          "hareket_prompt": "slow push-in toward the barricade, faint haze drifting, subtle flicker of street lamps"
+        },
+        {
+          "cumle": 5,
+          "gorsel_prompt": "antique copperplate engraving style map of southern Lebanon and the Litani river region, rolling hills and villages, a distant line of pale-helmeted peacekeeper silhouettes on a ridge, dark navy and muted brass tones, dramatic chiaroscuro, visible engraving lines, no text or letters",
+          "hareket_prompt": "slow pan across the map toward the ridge, clouds casting moving shadows, gentle light shift"
+        },
+        {
+          "cumle": 7,
+          "gorsel_prompt": "19th-century academic oil painting of a grand diplomatic hall with a long empty table and a large antique map of the Levant laid upon it, candles and brass instruments, dark desaturated navy and muted brass tones, dramatic chiaroscuro, cinematic composition, visible brushstrokes, no text",
+          "hareket_prompt": "slow overhead drift across the map on the table, candle flames gently flickering"
+        },
+        {
+          "cumle": 8,
+          "gorsel_prompt": "19th-century academic oil painting of Beirut seen from the hills at dawn, old city rooftops and a domed parliament-like building under heavy clouds breaking with light, dark navy and muted brass tones, dramatic chiaroscuro, cinematic vertical composition, visible brushstrokes, no text",
+          "hareket_prompt": "slow pull-back revealing the city, clouds drifting, soft dawn light spreading"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "damga",
+          "cumle": 1,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "DAHR EL-BAYDAR\nCHECKPOINT",
+          "alt": "5 October 2026"
+        },
+        {
+          "tur": "kartlar",
+          "cumle": 2,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "HEZBOLLAH",
+              "unvan": "Explosives seized on Bekaa–Beirut road",
+              "cumle": 2
+            },
+            {
+              "ulke": "LEBANESE GOVERNMENT",
+              "unvan": "Referred file to the Justice Council",
+              "cumle": 3
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "damga",
+          "cumle": 5,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "UNIFIL\nMANDATE ENDS",
+          "alt": "31 December 2026"
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 8,
+          "satirlar": [
+            "No foreign force",
+            "decides the south alone",
+            "the key is **settlement** at home"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        }
+      ],
+      "aciklama": "Lebanon's Arms Monopoly Test and UNIFIL's Deadline\n\nIn an analysis for SETA (9 December 2026), Özlem Acar examines the Dahr el-Baydar file. On 5 October, a vehicle was stopped at the Dahr el-Baydar checkpoint on the road connecting the Bekaa to Beirut, carrying explosives belonging to Hezbollah. The government's decision to refer the case to the Justice Council triggered protests, with Hezbollah supporters closing numerous roads in Beirut. Acar argues the file has brought the question of who controls decisions of war and peace back to the table through the judiciary, and that the government's resolve signals an erosion of Hezbollah's de facto immunity.\n\nIn a separate SETA analysis, Sohaib Jawhar notes that the operational mandate of the United Nations Interim Force in Lebanon (UNIFIL) expires on 31 December 2026, a critical juncture in managing the Lebanese–Israeli conflict, while residents in the south call for its extension. Jawhar concludes that the future of southern Lebanon will not be determined solely by the composition or mandate of any international force, pointing to the limits of international decision-making and the weight of a domestic political settlement.\n\nSource: SETA (Özlem Acar; Sohaib Jawhar)\n\n#Lebanon #Hezbollah #UNIFIL #Beirut #MiddleEast #Geopolitics #SouthLebanon #SETA #IlmSanat",
+      "tur": "analiz",
+      "kaynaklar": [
+        {
+          "ad": "SETA",
+          "baslik": "Lebanon and the Reconfiguration of Security Arrangements: The Limits of International Decision-Making and Domestic Political Settlement",
+          "link": "https://www.setav.org/en/lebanon-and-the-reconfiguration-of-security-arrangements-the-limits-of-international-decision-making-and-domestic-political-settlement"
+        },
+        {
+          "ad": "SETA",
+          "baslik": "Dahr el-Baydar’dan Adalet Konseyine: Lübnan’da Silah Tekeli Sınavı",
+          "link": "https://www.setav.org/dahr-el-baydardan-adalet-konseyine-lubnanda-silah-tekeli-sinavi"
+        }
+      ]
+    }
   }
 }
