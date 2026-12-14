@@ -11963,5 +11963,138 @@
         }
       ]
     }
+  },
+  "2026-12-14_0900_haber": {
+    "zaman": "2026-12-14T08:00:00.000Z",
+    "tur": "haber",
+    "durum": "kacirildi",
+    "guncelleme": "2026-12-14T10:53:54.817Z"
+  },
+  "2026-12-14_1400_analiz": {
+    "zaman": "2026-12-14T13:00:00.000Z",
+    "tur": "analiz",
+    "durum": "paylasildi",
+    "guncelleme": "2026-12-14T13:03:43.390Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-14_1400_analiz/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=18porBLBwg0Sc7lmnbEX62gPsg1Veb1sC&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-14_1400_analiz/kapak_kucuk.jpg",
+    "aciklama": "Israel's new government has a 145-day clock\n\nFollowing the 27 October elections, Gadi Eisenkot's government, Israel's 38th, won a confidence vote on 10 December by 58 to 50. Netanyahu's Likud, the largest party, moved into opposition, while Bezalel Smotrich and Itamar Ben-Gvir lost their cabinet seats. Ra'am's eight MPs voted in favour and the Joint List's eleven abstained, acting as outside enablers without joining the coalition.\n\nUnited Torah Judaism's break with Netanyahu's bloc proved decisive. Its deal with Eisenkot's Yashar party grants it a de facto veto over changes to the religion-state status quo and an additional 1.4 billion shekels annually for yeshivas in 2027 and 2028. At the same time, Defence Minister Avigdor Lieberman of Yisrael Beytenu is one of the strongest opponents of Haredi military exemptions, while Yair Golan of the Democrats takes over National Security.\n\nThe agreement links the 2027–2028 budget to a Basic Law on Service, expected within 90 days. If the budget is not passed within 145 days of the government's formation, the Knesset dissolves automatically. In her analysis, Prof. Dr. Tuğçe Ersoy Ceylan of İzmir Katip Çelebi University argues that the government's success depends on turning a change of power into structural transformation, or the post-Netanyahu era may prove only a postponed crisis.\n\nSource: Anadolu Agency (Analysis by Prof. Dr. Tuğçe Ersoy Ceylan)\n\n#Israel #Eisenkot #Netanyahu #Knesset #Haredi #IsraeliPolitics #MiddleEast #Geopolitics #Analysis #IlmSanat",
+    "baslik": "Israel's new government has a 145-day clock",
+    "plan": {
+      "etiket": "ANALYSIS",
+      "baslik": "Israel's **new government** has a **145-day** clock",
+      "hook_satirlar": [
+        "Israel's new government",
+        "carries its own",
+        "**expiry** date."
+      ],
+      "cumleler": [
+        "Israel's new government carries its own expiry date.",
+        "On December 10, Gadi Eisenkot's coalition won a confidence vote, 58 to 50, sending Benjamin Netanyahu into opposition.",
+        "It needed outside help: Ra'am's eight lawmakers backed it, and the Joint List's eleven abstained.",
+        "The decisive partner was United Torah Judaism, which broke away from Netanyahu's bloc.",
+        "Its price: a de facto veto on religion-state changes, plus 1.4 billion extra shekels a year for yeshivas in 2027 and 2028.",
+        "Yet the new defence minister, Avigdor Lieberman, is among the fiercest opponents of Haredi exemptions from military service.",
+        "The coalition deal blocks the 2027–2028 budget until a conscription law passes.",
+        "If no budget passes within 145 days, the Knesset dissolves automatically.",
+        "Analyst Tuğçe Ersoy Ceylan asks whether this is a new era, or a crisis merely postponed."
+      ],
+      "sahneler": [
+        {
+          "cumle": 0,
+          "gorsel_prompt": "19th-century academic oil painting of a grand parliamentary chamber at dusk, empty curved benches, a large antique hourglass on a dark wooden desk in the foreground, dark desaturated navy and muted brass tones, dramatic chiaroscuro, cinematic composition, visible brushstrokes, no text",
+          "hareket_prompt": "slow push-in toward the hourglass, sand gently trickling, soft candlelight flicker"
+        },
+        {
+          "cumle": 1,
+          "gorsel_prompt": "Academic oil painting of a crowded legislative hall seen from the gallery, anonymous silhouetted figures raising hands in a vote, shafts of light through high windows, dark navy and brass palette, dramatic chiaroscuro, visible brushstrokes, no faces, no text",
+          "hareket_prompt": "slow lateral drift across the hall, dust motes floating in the light beams"
+        },
+        {
+          "cumle": 3,
+          "gorsel_prompt": "19th-century oil painting of a quiet yeshiva study hall, rows of old leather-bound books and wooden lecterns lit by oil lamps, silhouettes of students from behind, dark desaturated navy and muted brass tones, chiaroscuro, visible brushstrokes, no text or letters",
+          "hareket_prompt": "gentle push-in down the aisle, lamp flames flickering softly"
+        },
+        {
+          "cumle": 5,
+          "gorsel_prompt": "Academic oil painting of a military barracks courtyard at dawn, rows of empty boots and folded uniforms on wooden benches, distant silhouette of a sentry, misty light, navy and brass tones, dramatic chiaroscuro, visible brushstrokes, no flags, no text",
+          "hareket_prompt": "slow drift forward, morning mist rolling across the courtyard"
+        },
+        {
+          "cumle": 6,
+          "gorsel_prompt": "Copperplate engraving style still life of a treasury desk, a heavy closed ledger bound with a brass lock and chain, scattered coins, quill and inkwell, dark navy and muted brass tones, chiaroscuro, cinematic composition, no text or numbers",
+          "hareket_prompt": "slow push-in on the locked ledger, faint candlelight flicker"
+        },
+        {
+          "cumle": 8,
+          "gorsel_prompt": "19th-century oil painting of Jerusalem's stone skyline at twilight under heavy storm clouds, a thin break of light on the horizon, dark desaturated navy and brass palette, dramatic chiaroscuro, visible brushstrokes, no text",
+          "hareket_prompt": "slow pull-back, clouds drifting slowly, light shifting on the horizon"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "damga",
+          "cumle": 1,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "CONFIDENCE\nVOTE",
+          "alt": "10 December · 58–50"
+        },
+        {
+          "tur": "kartlar",
+          "cumle": 2,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "RA'AM",
+              "unvan": "8 MPs voted in favour",
+              "cumle": 2
+            },
+            {
+              "ulke": "JOINT LIST",
+              "unvan": "11 MPs abstained",
+              "cumle": 2
+            },
+            {
+              "ulke": "UNITED TORAH JUDAISM",
+              "unvan": "Left Netanyahu's bloc",
+              "cumle": 3
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "damga",
+          "cumle": 4,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "1.4 BN\nSHEKELS",
+          "alt": "Extra per year, 2027–2028"
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 7,
+          "satirlar": [
+            "No budget in **145** days",
+            "means early elections"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        }
+      ],
+      "aciklama": "Israel's new government has a 145-day clock\n\nFollowing the 27 October elections, Gadi Eisenkot's government, Israel's 38th, won a confidence vote on 10 December by 58 to 50. Netanyahu's Likud, the largest party, moved into opposition, while Bezalel Smotrich and Itamar Ben-Gvir lost their cabinet seats. Ra'am's eight MPs voted in favour and the Joint List's eleven abstained, acting as outside enablers without joining the coalition.\n\nUnited Torah Judaism's break with Netanyahu's bloc proved decisive. Its deal with Eisenkot's Yashar party grants it a de facto veto over changes to the religion-state status quo and an additional 1.4 billion shekels annually for yeshivas in 2027 and 2028. At the same time, Defence Minister Avigdor Lieberman of Yisrael Beytenu is one of the strongest opponents of Haredi military exemptions, while Yair Golan of the Democrats takes over National Security.\n\nThe agreement links the 2027–2028 budget to a Basic Law on Service, expected within 90 days. If the budget is not passed within 145 days of the government's formation, the Knesset dissolves automatically. In her analysis, Prof. Dr. Tuğçe Ersoy Ceylan of İzmir Katip Çelebi University argues that the government's success depends on turning a change of power into structural transformation, or the post-Netanyahu era may prove only a postponed crisis.\n\nSource: Anadolu Agency (Analysis by Prof. Dr. Tuğçe Ersoy Ceylan)\n\n#Israel #Eisenkot #Netanyahu #Knesset #Haredi #IsraeliPolitics #MiddleEast #Geopolitics #Analysis #IlmSanat",
+      "tur": "analiz",
+      "kaynaklar": [
+        {
+          "ad": "Anadolu Ajansı Analiz",
+          "baslik": "Netanyahu sonrası İsrail: Yeni hükümet mi, ertelenmiş kriz mi?",
+          "link": "https://www.aa.com.tr/tr/analiz/netanyahu-sonrasi-israil-yeni-hukumet-mi-ertelenmis-kriz-mi/4157951"
+        }
+      ]
+    },
+    "sonuc": "📸 Instagram: https://www.instagram.com/reel/Dg7gr5_B8yf/\n\n🎵 TikTok taslağı: yüklendi, TikTok işliyor (bazen 20–30 dk sürüyor; sonra gelen kutuna düşer) — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
+    "tiktokTamam": true
   }
 }
