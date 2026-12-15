@@ -12096,5 +12096,136 @@
     },
     "sonuc": "📸 Instagram: https://www.instagram.com/reel/Dg7gr5_B8yf/\n\n🎵 TikTok taslağı: yüklendi, TikTok işliyor (bazen 20–30 dk sürüyor; sonra gelen kutuna düşer) — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
     "tiktokTamam": true
+  },
+  "2026-12-15_0900_haber": {
+    "zaman": "2026-12-15T08:00:00.000Z",
+    "tur": "haber",
+    "durum": "paylasildi",
+    "guncelleme": "2026-12-15T08:24:01.187Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-15_0900_haber/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1h6PYKtLefx1zzzNagfW24RmOcdMSI_AT&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-15_0900_haber/kapak_kucuk.jpg",
+    "aciklama": "Israel's new government strikes Bekaa Valley\n\nThe Israeli military says it struck underground facilities used by Hezbollah in Lebanon's eastern Bekaa Valley, including a site it claimed was previously used to manufacture missiles. The army stated the strikes were meant to prevent Hezbollah from restoring its weapons production capabilities. According to Israel's Maariv daily, it was the first strike in Lebanon approved by Prime Minister Gadi Eisenkot and Defence Minister Avigdor Lieberman.\n\nNo evacuation warnings were issued, and Lebanon's National News Agency reported several strikes in the east with no immediate casualties. Israel last struck the valley on 26 November near Ain al-Tineh. Since the 26 June ceasefire, Israeli attacks have largely focused on southern Lebanon, where troops occupy a self-declared zone about 10km deep. Hezbollah has refused to surrender its weapons.\n\nAccording to Lebanese authorities, Israel's offensive since 2 March has killed more than 4,300 people, wounded 12,400 and displaced over one million.\n\nSource: Al Jazeera, TRT World, Anadolu Agency\n\n#Lebanon #Israel #Hezbollah #BekaaValley #MiddleEast #Ceasefire #Geopolitics #News #IlmSanat",
+    "baslik": "Israel's new government strikes Bekaa Valley",
+    "plan": {
+      "etiket": "KEY DEVELOPMENT",
+      "baslik": "Israel's **new government** strikes **Bekaa Valley**",
+      "hook_satirlar": [
+        "Israel's new government",
+        "authorises its first",
+        "**strike** on Lebanon"
+      ],
+      "cumleler": [
+        "Israel's new government has authorised its first strike on Lebanon.",
+        "The army hit what it called underground Hezbollah facilities in the eastern Bekaa Valley.",
+        "Israel's Maariv daily reported that Prime Minister Gadi Eisenkot and Defence Minister Avigdor Lieberman approved the attack.",
+        "The military said it aimed to stop Hezbollah from restoring its missile production.",
+        "No evacuation warnings were issued, and no casualties were immediately reported.",
+        "Israeli attacks have continued despite a ceasefire reached on June 26.",
+        "Lebanese authorities say Israel's offensive since March has killed more than 4,300 people."
+      ],
+      "sahneler": [
+        {
+          "cumle": 0,
+          "gorsel_prompt": "19th-century academic oil painting of a mountainous Levantine border at dusk, distant glow of fire on the horizon, dark desaturated navy sky with muted brass highlights, dramatic chiaroscuro, cinematic wide composition, visible brushstrokes, no text",
+          "hareket_prompt": "Slow push-in toward the distant glow, faint smoke drifting, gentle light flicker on the horizon"
+        },
+        {
+          "cumle": 1,
+          "gorsel_prompt": "Antique copperplate engraving style map of the Bekaa Valley between two mountain ranges, aged paper toned in navy and brass, fine hatching, a small ember-like glow marking the valley floor, no letters or labels",
+          "hareket_prompt": "Slow drift across the map from west to east, subtle candlelight flicker over the paper"
+        },
+        {
+          "cumle": 2,
+          "gorsel_prompt": "19th-century oil painting of a dim government chamber at night, empty leather chairs around a long table with a spread map and brass lamp, silhouetted figures seen from behind without faces, deep navy shadows and warm brass light, dramatic chiaroscuro, visible brushstrokes",
+          "hareket_prompt": "Slow push-in toward the lamp-lit map on the table, soft flicker of lamplight"
+        },
+        {
+          "cumle": 3,
+          "gorsel_prompt": "Academic oil painting of a rocky hillside with a dark tunnel entrance half hidden in shadow, scattered stones and dust in the air, muted navy and brass palette, dramatic side lighting, cinematic composition, visible brushstrokes, no people",
+          "hareket_prompt": "Gentle push-in toward the tunnel mouth, dust slowly drifting through the light"
+        },
+        {
+          "cumle": 4,
+          "gorsel_prompt": "19th-century oil painting of a quiet Lebanese village of stone houses at night beneath a cloudy sky, a faint distant flash beyond the hills, desaturated navy tones with brass window glows, dramatic chiaroscuro, visible brushstrokes",
+          "hareket_prompt": "Slow lateral drift over the rooftops, clouds moving gently, distant light softly pulsing"
+        },
+        {
+          "cumle": 6,
+          "gorsel_prompt": "Melancholic academic oil painting of a long winding road through hills with silhouetted travellers carrying bundles seen from far behind, grey smoke on the horizon, muted navy and brass palette, dramatic chiaroscuro, cinematic wide composition, visible brushstrokes",
+          "hareket_prompt": "Very slow pull-back revealing the road, mist and smoke drifting gently"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "damga",
+          "cumle": 1,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "BEKAA VALLEY\nSTRUCK",
+          "alt": "15 December 2026"
+        },
+        {
+          "tur": "kartlar",
+          "cumle": 2,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "GADI EISENKOT",
+              "unvan": "Israeli Prime Minister",
+              "cumle": 2
+            },
+            {
+              "ulke": "AVIGDOR LIEBERMAN",
+              "unvan": "Defence Minister",
+              "cumle": 2
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "damga",
+          "cumle": 5,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "CEASEFIRE\nIN PLACE",
+          "alt": "Since 26 June"
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 6,
+          "satirlar": [
+            "Since 2 March:",
+            "**4,300+** killed",
+            "1 million+ displaced"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        }
+      ],
+      "aciklama": "Israel's new government strikes Bekaa Valley\n\nThe Israeli military says it struck underground facilities used by Hezbollah in Lebanon's eastern Bekaa Valley, including a site it claimed was previously used to manufacture missiles. The army stated the strikes were meant to prevent Hezbollah from restoring its weapons production capabilities. According to Israel's Maariv daily, it was the first strike in Lebanon approved by Prime Minister Gadi Eisenkot and Defence Minister Avigdor Lieberman.\n\nNo evacuation warnings were issued, and Lebanon's National News Agency reported several strikes in the east with no immediate casualties. Israel last struck the valley on 26 November near Ain al-Tineh. Since the 26 June ceasefire, Israeli attacks have largely focused on southern Lebanon, where troops occupy a self-declared zone about 10km deep. Hezbollah has refused to surrender its weapons.\n\nAccording to Lebanese authorities, Israel's offensive since 2 March has killed more than 4,300 people, wounded 12,400 and displaced over one million.\n\nSource: Al Jazeera, TRT World, Anadolu Agency\n\n#Lebanon #Israel #Hezbollah #BekaaValley #MiddleEast #Ceasefire #Geopolitics #News #IlmSanat",
+      "tur": "haber",
+      "kaynaklar": [
+        {
+          "ad": "Al Jazeera",
+          "baslik": "Israel strikes Lebanon in first attack under new Eisenkot government",
+          "link": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government"
+        },
+        {
+          "ad": "TRT World",
+          "baslik": "TRT World - Israel claims striking alleged Hezbollah weapons facilities in Lebanon’s Beqaa Valley",
+          "link": "https://www.trtworld.com/article/aff7be184f1d"
+        },
+        {
+          "ad": "Anadolu Agency",
+          "baslik": "Israel strikes Lebanon’s Bekaa Valley, claims Hezbollah facilities were targeted",
+          "link": "https://www.aa.com.tr/en/middle-east/israel-strikes-lebanon-s-bekaa-valley-claims-hezbollah-facilities-were-targeted/4159247"
+        }
+      ]
+    },
+    "sonuc": "📸 Instagram: https://www.instagram.com/reel/Dg9lfdUBnEq/\n\n🎵 TikTok taslağı: yüklendi, TikTok işliyor (bazen 20–30 dk sürüyor; sonra gelen kutuna düşer) — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
+    "tiktokTamam": true
   }
 }
