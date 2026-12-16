@@ -12227,5 +12227,149 @@
     },
     "sonuc": "📸 Instagram: https://www.instagram.com/reel/Dg9lfdUBnEq/\n\n🎵 TikTok taslağı: yüklendi, TikTok işliyor (bazen 20–30 dk sürüyor; sonra gelen kutuna düşer) — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
     "tiktokTamam": true
+  },
+  "2026-12-16_0900_haber": {
+    "zaman": "2026-12-16T08:00:00.000Z",
+    "tur": "haber",
+    "durum": "kacirildi",
+    "guncelleme": "2026-12-16T14:55:14.295Z"
+  },
+  "2026-12-16_1400_analiz": {
+    "zaman": "2026-12-16T13:00:00.000Z",
+    "tur": "analiz",
+    "durum": "kacirildi",
+    "guncelleme": "2026-12-16T14:55:14.750Z"
+  },
+  "2026-12-16_1800_haber": {
+    "zaman": "2026-12-16T17:00:00.000Z",
+    "tur": "haber",
+    "durum": "paylasildi",
+    "guncelleme": "2026-12-16T17:03:58.867Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-16_1800_haber/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1QtPMtkZueo-YoMeNX_kzak991mVp87ra&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-16_1800_haber/kapak_kucuk.jpg",
+    "aciklama": "Iran Moves to Break the US Blockade\n\nMohsen Rezaei, secretary of Iran's Supreme National Security Council, said on Tuesday that orders have been issued to the armed forces to break and neutralise the US naval blockade of Iran's southern ports, with steps to follow on a \"predetermined timeline\". A day earlier he warned that Iranian forces would strike US vessels that approach Iranian ships within a certain distance.\n\nWashington first imposed the blockade in April, lifted it in June under an interim understanding, and reimposed it on July 14. US Central Command says 170 commercial vessels have been redirected since July. According to the IMF, Iran's seaborne oil exports fell from 1.8 million barrels per day before the war to about 300,000 between May and August, while inflation has exceeded 80 percent for seven consecutive months.\n\nAnalysts such as Mehran Kamrava (Georgetown University in Qatar) and Rob Geist Pinfold (King's College London) say Iran lacks the firepower to break the blockade militarily, and is more likely to pursue sub-threshold attacks aimed at making the blockade economically and politically unsustainable for Washington.\n\nSource: Al Jazeera, Anadolu Agency, Middle East Eye\n\n#Iran #UnitedStates #NavalBlockade #StraitOfHormuz #PersianGulf #MiddleEast #Geopolitics #OilMarkets #IlmSanat",
+    "baslik": "Iran Moves to Break the US Blockade",
+    "plan": {
+      "etiket": "ESCALATION",
+      "baslik": "Iran Moves to **Break** the **US Blockade**",
+      "hook_satirlar": [
+        "Iran says it has begun",
+        "moving to **break**",
+        "the US naval blockade"
+      ],
+      "cumleler": [
+        "Iran says it has begun moving to break the US naval blockade.",
+        "Security chief Mohsen Rezaei says the armed forces have their orders, on a predetermined timeline.",
+        "He warned Iran will strike US warships that come too close to its vessels.",
+        "Washington reimposed the blockade on July 14.",
+        "Since then, Iran's seaborne oil exports have collapsed from 1.8 million barrels a day to about 300,000.",
+        "Analysts say Iran lacks the firepower to win by force, so it may try to make the blockade too costly to sustain."
+      ],
+      "sahneler": [
+        {
+          "cumle": 0,
+          "gorsel_prompt": "19th-century academic oil painting of a narrow strait at dusk, silhouettes of distant warships on a dark sea, rocky coastline, dark desaturated navy and muted brass tones, dramatic chiaroscuro, cinematic composition, visible brushstrokes, no text",
+          "hareket_prompt": "Slow push-in toward the warship silhouettes, light mist drifting over the water"
+        },
+        {
+          "cumle": 1,
+          "gorsel_prompt": "Dim war council chamber in 19th-century oil painting style, a long table with an unrolled antique sea chart, brass compass and candlelight, empty chairs, figures only as shadowy silhouettes, navy and brass palette, strong chiaroscuro, visible brushstrokes, no text",
+          "hareket_prompt": "Gentle drift across the table, candle flames flickering softly"
+        },
+        {
+          "cumle": 2,
+          "gorsel_prompt": "Copperplate engraving style scene of small fast coastal boats facing a large ironclad warship on a stormy sea, dramatic clouds, dark navy and muted brass tones, cinematic composition, no faces, no flags, no text",
+          "hareket_prompt": "Slow lateral drift with clouds moving gently and subtle wave motion"
+        },
+        {
+          "cumle": 3,
+          "gorsel_prompt": "Antique map of the Persian Gulf and Strait of Hormuz rendered as an aged engraving, a line of warship silhouettes blocking the coast, brass and navy tones, worn parchment texture, dramatic lighting, no letters or labels",
+          "hareket_prompt": "Slow push-in over the map toward the strait, faint light flicker"
+        },
+        {
+          "cumle": 4,
+          "gorsel_prompt": "19th-century oil painting of an idle oil port at night, motionless tankers moored beside empty storage tanks and silent cranes, dark navy sky, muted brass highlights, heavy chiaroscuro, visible brushstrokes, no text",
+          "hareket_prompt": "Very slow pull-back revealing the still harbour, light fog rolling in"
+        },
+        {
+          "cumle": 5,
+          "gorsel_prompt": "Symbolic academic oil painting of a lone warship on a vast dark ocean under a heavy overcast sky, a thin brass glow on the horizon, sense of strain and endurance, navy and brass palette, dramatic chiaroscuro, visible brushstrokes, no text",
+          "hareket_prompt": "Slow push-in on the ship, clouds drifting gently overhead"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "kartlar",
+          "cumle": 1,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "IRAN",
+              "unvan": "Mohsen Rezaei, Supreme National Security Council secretary",
+              "cumle": 1
+            },
+            {
+              "ulke": "USA",
+              "unvan": "Naval blockade of Iran's southern ports",
+              "cumle": 2
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "damga",
+          "cumle": 3,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "BLOCKADE\nREIMPOSED",
+          "alt": "14 July 2026"
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 4,
+          "satirlar": [
+            "Oil exports by sea:",
+            "1.8M → **300K** bpd"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 5,
+          "satirlar": [
+            "Not victory by force",
+            "but raising the **cost**"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        }
+      ],
+      "aciklama": "Iran Moves to Break the US Blockade\n\nMohsen Rezaei, secretary of Iran's Supreme National Security Council, said on Tuesday that orders have been issued to the armed forces to break and neutralise the US naval blockade of Iran's southern ports, with steps to follow on a \"predetermined timeline\". A day earlier he warned that Iranian forces would strike US vessels that approach Iranian ships within a certain distance.\n\nWashington first imposed the blockade in April, lifted it in June under an interim understanding, and reimposed it on July 14. US Central Command says 170 commercial vessels have been redirected since July. According to the IMF, Iran's seaborne oil exports fell from 1.8 million barrels per day before the war to about 300,000 between May and August, while inflation has exceeded 80 percent for seven consecutive months.\n\nAnalysts such as Mehran Kamrava (Georgetown University in Qatar) and Rob Geist Pinfold (King's College London) say Iran lacks the firepower to break the blockade militarily, and is more likely to pursue sub-threshold attacks aimed at making the blockade economically and politically unsustainable for Washington.\n\nSource: Al Jazeera, Anadolu Agency, Middle East Eye\n\n#Iran #UnitedStates #NavalBlockade #StraitOfHormuz #PersianGulf #MiddleEast #Geopolitics #OilMarkets #IlmSanat",
+      "tur": "haber",
+      "kaynaklar": [
+        {
+          "ad": "Al Jazeera",
+          "baslik": "Iran says it has begun to break the US naval blockade: What are its options?",
+          "link": "https://www.aljazeera.com/news/2026/12/16/iran-says-it-has-begun-to-break-the-us-naval-blockade-what-are-its-options"
+        },
+        {
+          "ad": "Anadolu Agency",
+          "baslik": "Iran threatens offensive operations if US continues naval blockade",
+          "link": "https://www.aa.com.tr/en/middle-east/iran-threatens-offensive-operations-if-us-continues-naval-blockade/4161322"
+        },
+        {
+          "ad": "Middle East Eye",
+          "baslik": "Iran taking concrete steps to break US blockade, top security official says",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-taking-concrete-steps-break-us-blockade-top-security-official-says"
+        }
+      ]
+    },
+    "sonuc": "📸 Instagram: https://www.instagram.com/reel/DhBFxvUzgQd/\n\n🎵 TikTok taslağı: yüklendi, TikTok işliyor (bazen 20–30 dk sürüyor; sonra gelen kutuna düşer) — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
+    "tiktokTamam": true
   }
 }

@@ -1,8 +1,8 @@
 {
   "durdu": false,
-  "saglikTarihi": "2026-12-15",
+  "saglikTarihi": "2026-12-16",
   "epostaAlarmlari": {
-    "suresi_gecti_2026-12-13_1400_analiz": "2026-12-14",
-    "kacirildi_2026-12-14_0900_haber": "2026-12-14"
+    "kacirildi_2026-12-16_0900_haber": "2026-12-16",
+    "kacirildi_2026-12-16_1400_analiz": "2026-12-16"
   }
 }
