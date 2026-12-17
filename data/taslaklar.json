@@ -12502,5 +12502,146 @@
     },
     "sonuc": "📸 Instagram: https://www.instagram.com/reel/DhCz_pPoK-c/\n\n🎵 TikTok taslağı: yüklendi, TikTok işliyor (bazen 20–30 dk sürüyor; sonra gelen kutuna düşer) — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
     "tiktokTamam": true
+  },
+  "2026-12-17_1400_analiz": {
+    "zaman": "2026-12-17T13:00:00.000Z",
+    "tur": "analiz",
+    "durum": "kacirildi",
+    "guncelleme": "2026-12-17T15:31:39.689Z"
+  },
+  "2026-12-17_1800_haber": {
+    "zaman": "2026-12-17T17:00:00.000Z",
+    "tur": "haber",
+    "durum": "paylasildi",
+    "guncelleme": "2026-12-17T17:03:35.829Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-17_1800_haber/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=16TMpsp7f04TMyKR1Yt5hEMqgJqmLFbbA&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-17_1800_haber/kapak_kucuk.jpg",
+    "aciklama": "Three tankers ablaze east of Hormuz\n\nIranian authorities say three oil tankers caught fire in waters east of the Strait of Hormuz on Thursday. According to state broadcaster IRIB, Iran's army said one tanker entered a prohibited area with its identification and positioning systems switched off despite prior warnings, struck a mine, caught fire and could no longer move.\n\nThe IRGC Navy, in a statement carried by Fars News Agency, said two further tankers hit mines and burst into flames after switching off their Automatic Identification Systems and navigating unauthorised routes under the cover of US fighter jets. It added that the vessels had transferred crude oil between ships. Neither statement identified the tankers, their owners or any casualties. A day earlier, the IRGC had reported four tankers hit by explosions east and west of the strait.\n\nSeparately, the UK Maritime Trade Operations said a tanker master reported his vessel was struck on its starboard side by an unknown projectile at 0911 GMT on Thursday, with no environmental impact. It is not clear whether this was one of the vessels cited by Iran. The incidents come amid a US naval blockade of Iranian ports and continuing tensions over a key route for global oil and gas.\n\nSource: Anadolu Agency, Middle East Eye\n\n#StraitOfHormuz #Iran #IRGC #OilTankers #UKMTO #MaritimeSecurity #PersianGulf #Geopolitics #IlmSanat",
+    "baslik": "Three tankers ablaze east of Hormuz",
+    "plan": {
+      "etiket": "ESCALATION",
+      "baslik": "**Three tankers** ablaze east of **Hormuz**",
+      "hook_satirlar": [
+        "Iran says three oil tankers",
+        "caught **fire** east of Hormuz",
+        "in one day"
+      ],
+      "cumleler": [
+        "Iran says three oil tankers caught fire east of Hormuz in one day.",
+        "Its army said one hit a mine in a prohibited zone, tracking systems off.",
+        "The Revolutionary Guard Navy claimed two more struck mines and burst into flames.",
+        "It said they sailed unauthorised routes under US fighter jet cover.",
+        "Britain's UKMTO separately logged a tanker hit by an unknown projectile.",
+        "Whether it is one of Iran's three remains unclear.",
+        "All under a US naval blockade of Iranian ports."
+      ],
+      "sahneler": [
+        {
+          "cumle": 0,
+          "gorsel_prompt": "19th-century academic oil painting of three distant oil tankers burning on a dark sea at dusk, columns of smoke rising against a navy sky, muted brass firelight reflected on the water, dramatic chiaroscuro, cinematic wide composition, visible brushstrokes, no text",
+          "hareket_prompt": "Slow push-in toward the burning ships, flames flicker gently, smoke drifts slowly upward"
+        },
+        {
+          "cumle": 1,
+          "gorsel_prompt": "Copperplate-engraving style antique sea chart of the Strait of Hormuz, a lone tanker silhouette in a shaded restricted zone east of the strait, a spherical naval mine floating below the waterline, dark navy and muted brass tones, dramatic shadows, no letters or text",
+          "hareket_prompt": "Gentle drift across the chart toward the tanker, faint light flicker over the paper"
+        },
+        {
+          "cumle": 2,
+          "gorsel_prompt": "Academic oil painting of two tankers engulfed in flames on a night sea, orange fire against desaturated navy darkness, heavy smoke, dramatic chiaroscuro, visible brushstrokes, cinematic composition, no people, no text",
+          "hareket_prompt": "Slow lateral drift, firelight flickering on the waves, smoke rolling slowly"
+        },
+        {
+          "cumle": 3,
+          "gorsel_prompt": "19th-century oil painting of dark fighter jet silhouettes high above a moonlit sea, tiny tanker silhouettes sailing below without lights, navy and muted brass palette, dramatic clouds, chiaroscuro, visible brushstrokes, no markings or text",
+          "hareket_prompt": "Slow tilt down from the clouds to the ships, clouds drifting gently"
+        },
+        {
+          "cumle": 4,
+          "gorsel_prompt": "Academic oil painting of a tanker's starboard hull close-up at sea, a dark scorched impact mark, calm water, grey morning mist, muted navy and brass tones, dramatic side lighting, visible brushstrokes, no text",
+          "hareket_prompt": "Slow push-in on the hull, mist drifting across the water"
+        },
+        {
+          "cumle": 6,
+          "gorsel_prompt": "19th-century oil painting of grey warships forming a line across the mouth of a harbour at twilight, a distant Persian Gulf coastline with port cranes in silhouette, dark navy and muted brass tones, dramatic chiaroscuro, cinematic composition, no flags, no text",
+          "hareket_prompt": "Very slow pull-back revealing the line of ships, light fading, gentle sea mist"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "kartlar",
+          "cumle": 1,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "IRAN ARMY",
+              "unvan": "One tanker hit a mine",
+              "cumle": 1
+            },
+            {
+              "ulke": "IRGC NAVY",
+              "unvan": "Two tankers struck mines",
+              "cumle": 2
+            },
+            {
+              "ulke": "UKMTO",
+              "unvan": "Tanker hit by unknown projectile",
+              "cumle": 4
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "damga",
+          "cumle": 3,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "IRGC\nCLAIM",
+          "alt": "AIS off, US jet cover"
+        },
+        {
+          "tur": "damga",
+          "cumle": 5,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "LINK\nUNCONFIRMED",
+          "alt": "UKMTO report, 0911 GMT Thursday"
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 6,
+          "satirlar": [
+            "A US naval **blockade**",
+            "on Iran's ports"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        }
+      ],
+      "aciklama": "Three tankers ablaze east of Hormuz\n\nIranian authorities say three oil tankers caught fire in waters east of the Strait of Hormuz on Thursday. According to state broadcaster IRIB, Iran's army said one tanker entered a prohibited area with its identification and positioning systems switched off despite prior warnings, struck a mine, caught fire and could no longer move.\n\nThe IRGC Navy, in a statement carried by Fars News Agency, said two further tankers hit mines and burst into flames after switching off their Automatic Identification Systems and navigating unauthorised routes under the cover of US fighter jets. It added that the vessels had transferred crude oil between ships. Neither statement identified the tankers, their owners or any casualties. A day earlier, the IRGC had reported four tankers hit by explosions east and west of the strait.\n\nSeparately, the UK Maritime Trade Operations said a tanker master reported his vessel was struck on its starboard side by an unknown projectile at 0911 GMT on Thursday, with no environmental impact. It is not clear whether this was one of the vessels cited by Iran. The incidents come amid a US naval blockade of Iranian ports and continuing tensions over a key route for global oil and gas.\n\nSource: Anadolu Agency, Middle East Eye\n\n#StraitOfHormuz #Iran #IRGC #OilTankers #UKMTO #MaritimeSecurity #PersianGulf #Geopolitics #IlmSanat",
+      "tur": "haber",
+      "kaynaklar": [
+        {
+          "ad": "Anadolu Agency",
+          "baslik": "Iran says 2 oil tankers explode, catch fire east of Hormuz",
+          "link": "https://www.aa.com.tr/en/middle-east/iran-says-2-oil-tankers-explode-catch-fire-east-of-strait-of-hormuz-/4162633"
+        },
+        {
+          "ad": "Middle East Eye",
+          "baslik": "Two oil tankers hit mines near Strait of Hormuz, Iran says",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/two-oil-tankers-hit-mines-near-strait-hormuz-iran-says"
+        },
+        {
+          "ad": "Anadolu Agency",
+          "baslik": "Tanker catches fire after striking mine in Hormuz, Iran says",
+          "link": "https://www.aa.com.tr/en/middle-east/tanker-catches-fire-after-striking-naval-mine-in-strait-of-hormuz-iranian-army-says-/4162586"
+        }
+      ]
+    },
+    "sonuc": "📸 Instagram: https://www.instagram.com/reel/DhDqiXAiQZe/\n\n🎵 TikTok taslağı: yüklendi, TikTok işliyor (bazen 20–30 dk sürüyor; sonra gelen kutuna düşer) — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
+    "tiktokTamam": true
   }
 }
