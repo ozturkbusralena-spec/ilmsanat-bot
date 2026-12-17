@@ -12371,5 +12371,136 @@
     },
     "sonuc": "📸 Instagram: https://www.instagram.com/reel/DhBFxvUzgQd/\n\n🎵 TikTok taslağı: yüklendi, TikTok işliyor (bazen 20–30 dk sürüyor; sonra gelen kutuna düşer) — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
     "tiktokTamam": true
+  },
+  "2026-12-17_0900_haber": {
+    "zaman": "2026-12-17T08:00:00.000Z",
+    "tur": "haber",
+    "durum": "paylasildi",
+    "guncelleme": "2026-12-17T09:06:58.421Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-17_0900_haber/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1WLWG2eoKTu3nsl2SgNkkF2IW6N7O3khZ&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-17_0900_haber/kapak_kucuk.jpg",
+    "aciklama": "Israeli Shell Kills Four Nepalese UN Peacekeepers\n\nFour Nepalese soldiers serving with the UN Disengagement Observer Force (UNDOF) were killed and at least 11 others wounded on Wednesday when Israeli artillery fire struck a UN facility near Mount Hermon (Jabal al-Sheikh) in southern Syria. The Israeli military said the shell hit the compound \"inadvertently\" during operations, and Prime Minister Gadi Eisenkot expressed deep regret and ordered an army probe. UN Secretary-General Antonio Guterres voiced profound sorrow.\n\nNepalese Foreign Minister Shishir Khanal called for an independent and impartial investigation, saying those responsible must be held accountable under international law. Prime Minister Balendra Shah called the attack unacceptable. Saudi Arabia condemned the strike and Israeli violations of Syrian sovereignty.\n\nUNDOF was created under the 1974 Disengagement Agreement to monitor the separation zone between Israeli and Syrian forces. Since the fall of Bashar al-Assad in December 2024, Israel has seized the UN-monitored buffer zone and the Syrian side of Mount Hermon. The deaths came as the UN Security Council prepared to vote on extending UNDOF's mandate for six months.\n\nSource: Anadolu Agency, Al Jazeera\n\n#Nepal #UNDOF #Syria #Israel #GolanHeights #Peacekeepers #UnitedNations #MiddleEast #Geopolitics #IlmSanat",
+    "baslik": "Israeli Shell Kills Four Nepalese UN Peacekeepers",
+    "plan": {
+      "etiket": "KEY DEVELOPMENT",
+      "baslik": "Israeli Shell Kills **Four Nepalese** **UN Peacekeepers**",
+      "hook_satirlar": [
+        "An Israeli shell has killed",
+        "four UN **peacekeepers**",
+        "from Nepal in southern Syria"
+      ],
+      "cumleler": [
+        "An Israeli shell has killed four UN peacekeepers from Nepal in southern Syria.",
+        "The artillery round struck a UN post near Mount Hermon, wounding at least eleven more.",
+        "Israel's military says the strike was inadvertent.",
+        "Nepal's foreign minister demands an independent, impartial probe and accountability.",
+        "The victims served with UNDOF, created in 1974 to monitor the Golan ceasefire.",
+        "Since Assad's fall, Israeli forces have seized the buffer zone it monitors.",
+        "Now the Security Council must decide whether the mission continues another six months."
+      ],
+      "sahneler": [
+        {
+          "cumle": 0,
+          "gorsel_prompt": "19th-century academic oil painting of a lonely hilltop outpost with pale walls and a watchtower on a rocky Levantine ridge at dusk, a thin column of smoke rising, dark desaturated navy sky with muted brass light, dramatic chiaroscuro, cinematic vertical composition, visible brushstrokes, no people's faces, no text",
+          "hareket_prompt": "Slow push-in toward the outpost, smoke drifting gently upward, faint flicker of warm light on the walls"
+        },
+        {
+          "cumle": 1,
+          "gorsel_prompt": "Academic oil painting of snow-capped Mount Hermon towering over a small fortified compound in the valley below, cold mist in the foothills, navy and muted brass palette, dramatic chiaroscuro, visible brushstrokes, cinematic vertical framing, no text",
+          "hareket_prompt": "Gentle upward tilt from the compound to the mountain summit, mist slowly drifting across the slopes"
+        },
+        {
+          "cumle": 2,
+          "gorsel_prompt": "Dark 19th-century oil painting of a silhouetted artillery piece on a ridge under a stormy night sky, a faint glow on the horizon, desaturated navy and muted brass tones, heavy chiaroscuro, visible brushstrokes, no figures' faces, no text",
+          "hareket_prompt": "Slow lateral drift past the cannon silhouette, clouds moving slowly, soft flicker of distant light"
+        },
+        {
+          "cumle": 3,
+          "gorsel_prompt": "Academic oil painting of a solemn candlelit government chamber with a long wooden table, scattered papers and an empty chair, tall windows overlooking distant Himalayan peaks, navy and brass tones, dramatic chiaroscuro, visible brushstrokes, no faces, no text",
+          "hareket_prompt": "Slow push-in along the table toward the window, candle flames flickering softly"
+        },
+        {
+          "cumle": 4,
+          "gorsel_prompt": "Antique copperplate engraving style map of the Golan Heights and southern Syria with a narrow shaded separation strip between two territories, mountains and rivers in fine linework, aged paper in muted navy and brass tints, no letters or text",
+          "hareket_prompt": "Slow drift across the map following the shaded strip, subtle light sweep over the paper"
+        },
+        {
+          "cumle": 6,
+          "gorsel_prompt": "19th-century oil painting of a grand assembly hall with a great circular table under a domed ceiling, empty seats lit by a shaft of pale light, desaturated navy and muted brass palette, dramatic chiaroscuro, visible brushstrokes, cinematic vertical composition, no people's faces, no text",
+          "hareket_prompt": "Very slow push-in toward the center of the round table, dust motes drifting in the light beam"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "kartlar",
+          "cumle": 2,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "ISRAEL",
+              "unvan": "Says shell hit 'inadvertently'",
+              "cumle": 2
+            },
+            {
+              "ulke": "NEPAL",
+              "unvan": "Demands independent probe",
+              "cumle": 3
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "damga",
+          "cumle": 4,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "UNDOF\nSINCE 1974",
+          "alt": "Monitoring the Golan ceasefire"
+        },
+        {
+          "tur": "damga",
+          "cumle": 5,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "BUFFER ZONE\nSEIZED",
+          "alt": "After Assad's fall, Dec 2024"
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 6,
+          "satirlar": [
+            "Mandate vote:",
+            "**six more months**",
+            "or the end of UNDOF?"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        }
+      ],
+      "aciklama": "Israeli Shell Kills Four Nepalese UN Peacekeepers\n\nFour Nepalese soldiers serving with the UN Disengagement Observer Force (UNDOF) were killed and at least 11 others wounded on Wednesday when Israeli artillery fire struck a UN facility near Mount Hermon (Jabal al-Sheikh) in southern Syria. The Israeli military said the shell hit the compound \"inadvertently\" during operations, and Prime Minister Gadi Eisenkot expressed deep regret and ordered an army probe. UN Secretary-General Antonio Guterres voiced profound sorrow.\n\nNepalese Foreign Minister Shishir Khanal called for an independent and impartial investigation, saying those responsible must be held accountable under international law. Prime Minister Balendra Shah called the attack unacceptable. Saudi Arabia condemned the strike and Israeli violations of Syrian sovereignty.\n\nUNDOF was created under the 1974 Disengagement Agreement to monitor the separation zone between Israeli and Syrian forces. Since the fall of Bashar al-Assad in December 2024, Israel has seized the UN-monitored buffer zone and the Syrian side of Mount Hermon. The deaths came as the UN Security Council prepared to vote on extending UNDOF's mandate for six months.\n\nSource: Anadolu Agency, Al Jazeera\n\n#Nepal #UNDOF #Syria #Israel #GolanHeights #Peacekeepers #UnitedNations #MiddleEast #Geopolitics #IlmSanat",
+      "tur": "haber",
+      "kaynaklar": [
+        {
+          "ad": "Anadolu Agency",
+          "baslik": "Nepal calls for independent, impartial probe into Israeli attack that killed 4 Nepalese UN peacekeepers in Syria",
+          "link": "https://www.aa.com.tr/en/asia-pacific/nepal-calls-for-independent-impartial-probe-into-israeli-attack-that-killed-4-nepalese-un-peacekeepers-in-syria/4162313"
+        },
+        {
+          "ad": "Al Jazeera",
+          "baslik": "Nepal demands probe after Israeli attack kills UN peacekeepers in Syria",
+          "link": "https://www.aljazeera.com/news/2026/12/17/nepal-demands-probe-after-israeli-attack-kills-un-peacekeepers-in-syria"
+        },
+        {
+          "ad": "Anadolu Agency",
+          "baslik": "Saudi Arabia condemns deadly Israeli attack on UNDOF facility in southern Syria",
+          "link": "https://www.aa.com.tr/en/middle-east/saudi-arabia-condemns-deadly-israeli-attack-on-undof-facility-in-southern-syria-/4162293"
+        }
+      ]
+    },
+    "sonuc": "📸 Instagram: https://www.instagram.com/reel/DhCz_pPoK-c/\n\n🎵 TikTok taslağı: yüklendi, TikTok işliyor (bazen 20–30 dk sürüyor; sonra gelen kutuna düşer) — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
+    "tiktokTamam": true
   }
 }
