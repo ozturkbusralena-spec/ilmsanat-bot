@@ -12643,5 +12643,122 @@
     },
     "sonuc": "📸 Instagram: https://www.instagram.com/reel/DhDqiXAiQZe/\n\n🎵 TikTok taslağı: yüklendi, TikTok işliyor (bazen 20–30 dk sürüyor; sonra gelen kutuna düşer) — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
     "tiktokTamam": true
+  },
+  "2026-12-18_0900_haber": {
+    "zaman": "2026-12-18T08:00:00.000Z",
+    "tur": "haber",
+    "durum": "paylasildi",
+    "guncelleme": "2026-12-18T08:53:49.700Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-18_0900_haber/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1ROaMGqicK4ex16ds4lCa7N87LvvjxA2h&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-18_0900_haber/kapak_kucuk.jpg",
+    "aciklama": "Somalia rejects UAE envoy in Somaliland\n\nSomalia on Thursday condemned the United Arab Emirates' appointment of a representative in Hargeisa, the capital of the breakaway region of Somaliland. According to Mogadishu, the appointment was made without the approval of the federal government.\n\nThe Somali Foreign Ministry issued a statement after Somaliland's presidency announced the appointment. The ministry described the decision as \"null and void\" and called on Abu Dhabi to reverse it immediately.\n\nSource: Middle East Monitor\n\n#Somalia #Somaliland #UAE #Hargeisa #HornOfAfrica #Diplomacy #Geopolitics #WorldNews #IlmSanat",
+    "baslik": "Somalia rejects UAE envoy in Somaliland",
+    "plan": {
+      "etiket": "KEY DEVELOPMENT",
+      "baslik": "Somalia rejects **UAE envoy** in **Somaliland**",
+      "hook_satirlar": [
+        "Somalia tells the UAE",
+        "to **undo** a move",
+        "in its breakaway north"
+      ],
+      "cumleler": [
+        "Somalia has told the United Arab Emirates to undo a diplomatic move in its breakaway north.",
+        "On Thursday, Mogadishu condemned Abu Dhabi's appointment of a representative in Hargeisa.",
+        "Hargeisa is the capital of Somaliland, a region that has broken away from Somalia.",
+        "The appointment was made without the approval of Somalia's federal government.",
+        "Somalia's Foreign Ministry responded after Somaliland's presidency announced the move.",
+        "In its statement, the ministry declared the decision null and void.",
+        "It urged the Emirates to reverse it immediately."
+      ],
+      "sahneler": [
+        {
+          "cumle": 0,
+          "gorsel_prompt": "Antique copperplate engraving style map of the Horn of Africa and the Gulf of Aden, northern Somali coast highlighted by a faint brass glow, dark desaturated navy sea, muted brass tones, dramatic chiaroscuro, cinematic composition, visible brushstrokes, no text or letters",
+          "hareket_prompt": "Slow push-in toward the northern Somali coast, soft light flicker across the map surface"
+        },
+        {
+          "cumle": 1,
+          "gorsel_prompt": "19th-century academic oil painting of a solemn government chamber in a coastal African capital at dusk, long wooden table with sealed documents and an inkwell, arched windows facing the Indian Ocean, dark navy shadows, muted brass lamplight, dramatic chiaroscuro, visible brushstrokes, no people's faces, no text",
+          "hareket_prompt": "Gentle drift along the table toward the sealed documents, lamplight flickering softly"
+        },
+        {
+          "cumle": 2,
+          "gorsel_prompt": "19th-century academic oil painting of a highland town on a dry plateau at twilight, low whitewashed buildings, distant arid hills, a lone road leading into the town, dark desaturated navy sky, muted brass horizon light, dramatic chiaroscuro, cinematic wide composition, visible brushstrokes, no text",
+          "hareket_prompt": "Slow aerial-style drift over the town, thin clouds moving across the sky"
+        },
+        {
+          "cumle": 3,
+          "gorsel_prompt": "Symbolic oil painting of an empty ornate chair before a desk bearing an unsigned document and a wax seal left unpressed, dim candlelight, dark navy and muted brass tones, dramatic chiaroscuro, visible brushstrokes, no text or letters",
+          "hareket_prompt": "Slow push-in on the unsigned document, candle flame flickering gently"
+        },
+        {
+          "cumle": 4,
+          "gorsel_prompt": "19th-century academic oil painting of a diplomatic courier silhouette walking through a colonnaded ministry corridor carrying a leather dispatch case, shafts of light through tall windows, dark desaturated navy shadows, muted brass highlights, dramatic chiaroscuro, visible brushstrokes, face not visible, no text",
+          "hareket_prompt": "Slow lateral drift following the corridor, dust motes drifting in the light shafts"
+        },
+        {
+          "cumle": 6,
+          "gorsel_prompt": "Copperplate engraving style seascape of a Gulf port skyline at night seen across dark water, distant towers and moored dhows, navy desaturated palette with muted brass reflections, dramatic chiaroscuro, cinematic composition, visible brushstrokes, no text or letters",
+          "hareket_prompt": "Gentle push-in across the water, light mist rolling over the surface"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "kartlar",
+          "cumle": 1,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "UAE",
+              "unvan": "Appointed representative in Hargeisa",
+              "cumle": 1
+            },
+            {
+              "ulke": "SOMALILAND",
+              "unvan": "Breakaway region, capital Hargeisa",
+              "cumle": 2
+            },
+            {
+              "ulke": "SOMALIA",
+              "unvan": "Federal government gave no approval",
+              "cumle": 3
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "damga",
+          "cumle": 5,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "NULL AND\nVOID",
+          "alt": "Somali Foreign Ministry"
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 6,
+          "satirlar": [
+            "Somalia to the UAE:",
+            "reverse it **immediately**"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        }
+      ],
+      "aciklama": "Somalia rejects UAE envoy in Somaliland\n\nSomalia on Thursday condemned the United Arab Emirates' appointment of a representative in Hargeisa, the capital of the breakaway region of Somaliland. According to Mogadishu, the appointment was made without the approval of the federal government.\n\nThe Somali Foreign Ministry issued a statement after Somaliland's presidency announced the appointment. The ministry described the decision as \"null and void\" and called on Abu Dhabi to reverse it immediately.\n\nSource: Middle East Monitor\n\n#Somalia #Somaliland #UAE #Hargeisa #HornOfAfrica #Diplomacy #Geopolitics #WorldNews #IlmSanat",
+      "tur": "haber",
+      "kaynaklar": [
+        {
+          "ad": "Middle East Monitor",
+          "baslik": "Somalia urges UAE to reverse appointment of representative in breakaway Somaliland",
+          "link": "https://www.middleeastmonitor.com/20261218-somalia-urges-uae-to-reverse-appointment-of-representative-in-breakaway-somaliland/"
+        }
+      ]
+    },
+    "sonuc": "📸 Instagram: https://www.instagram.com/reel/DhFXSVdRKa6/\n\n🎵 TikTok taslağı: yüklendi, TikTok işliyor (bazen 20–30 dk sürüyor; sonra gelen kutuna düşer) — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
+    "tiktokTamam": true
   }
 }
