@@ -12760,5 +12760,146 @@
     },
     "sonuc": "📸 Instagram: https://www.instagram.com/reel/DhFXSVdRKa6/\n\n🎵 TikTok taslağı: yüklendi, TikTok işliyor (bazen 20–30 dk sürüyor; sonra gelen kutuna düşer) — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
     "tiktokTamam": true
+  },
+  "2026-12-18_1400_analiz": {
+    "zaman": "2026-12-18T13:00:00.000Z",
+    "tur": "analiz",
+    "durum": "kacirildi",
+    "guncelleme": "2026-12-18T15:19:05.067Z"
+  },
+  "2026-12-18_1800_haber": {
+    "zaman": "2026-12-18T17:00:00.000Z",
+    "tur": "haber",
+    "durum": "paylasildi",
+    "guncelleme": "2026-12-18T17:01:14.106Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-18_1800_haber/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1TtJ0-GnwHh_SPda2oF45Ak_uJMgQJfzJ&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-18_1800_haber/kapak_kucuk.jpg",
+    "aciklama": "Iraq Retakes Jurf al-Sakhar From Kataib Hezbollah\n\nOn 18 December 2026, Iraqi Prime Minister Ali al-Zaidi visited Jurf al-Sakhar, now officially Jurf al-Nasr, about 60km southwest of Baghdad in Babil province, after federal police completed their deployment. The Iran-backed Kataib Hezbollah had controlled the district since helping drive out ISIL in 2014. Al-Zaidi declared there was no longer any place for armed factions in Iraq and that all fighters would fall under the Popular Mobilisation Forces, which take orders from him as commander in chief.\n\nThe move followed leaked intelligence reports, backed by satellite imagery, pointing to organised oil theft and smuggling in the area since 2021. On 14 November al-Zaidi dismissed nine security and oil officials in Babil. Earlier this week he dissolved the PMF's Al-Jazira Operations Command and the 45th, 46th and 47th brigades, giving them 72 hours to vacate their headquarters. Kataib Hezbollah denied the accusations. Security analyst Talha Abdulrazaq warned the fighters may simply change insignia while keeping the same command structures.\n\nThe district, predominantly Sunni before 2014, has stayed closed since its recapture. Around 6,000 displaced families are expected to begin returning on 2 January.\n\nSource: Al Jazeera, Anadolu Agency, TRT World\n\n#Iraq #JurfAlSakhar #KataibHezbollah #PopularMobilisationForces #Baghdad #MiddleEast #Geopolitics #Babil #IlmSanat",
+    "baslik": "Iraq Retakes Jurf al-Sakhar From Kataib Hezbollah",
+    "plan": {
+      "etiket": "KEY DEVELOPMENT",
+      "baslik": "Iraq Retakes **Jurf al-Sakhar** From **Kataib Hezbollah**",
+      "hook_satirlar": [
+        "After twelve years,",
+        "Iraq's state has **retaken**",
+        "Jurf al-Sakhar"
+      ],
+      "cumleler": [
+        "After twelve years, Iraq's state has retaken Jurf al-Sakhar from Kataib Hezbollah.",
+        "Prime Minister Ali al-Zaidi toured the town, declaring there is no place left for armed factions.",
+        "The crackdown followed leaked intelligence on organised oil smuggling there since 2021.",
+        "Al-Zaidi dissolved three Kataib Hezbollah brigades and gave them 72 hours to leave.",
+        "Their fighters are being folded into other Popular Mobilisation Forces units.",
+        "One analyst calls it window dressing: same command structures, new insignia.",
+        "Still, around 6,000 displaced families may begin returning home on January 2."
+      ],
+      "sahneler": [
+        {
+          "cumle": 0,
+          "gorsel_prompt": "19th-century academic oil painting of a fortified Mesopotamian town on the Euphrates at dusk, palm groves and mud-brick walls, columns of armoured vehicles rendered as dark silhouettes approaching along a dusty road, dark desaturated navy and muted brass tones, dramatic chiaroscuro, cinematic wide composition, visible brushstrokes, no text",
+          "hareket_prompt": "slow push-in toward the town walls, dust drifting across the road, faint light flicker on the horizon"
+        },
+        {
+          "cumle": 1,
+          "gorsel_prompt": "academic oil painting of a crowd of small anonymous figures seen from behind gathered in a dusty town square, a distant figure in silhouette raising a hand, low mud-brick buildings, navy and brass palette, dramatic chiaroscuro, visible brushstrokes, no faces, no text, no flags with writing",
+          "hareket_prompt": "gentle lateral drift across the crowd, soft dust haze rising, warm light flickering"
+        },
+        {
+          "cumle": 2,
+          "gorsel_prompt": "copperplate engraving style scene of oil storage tanks and pipelines at night in a riverside desert landscape, tanker trucks as shadowy shapes, smoke trails under a moonlit sky, dark navy and muted brass tones, dramatic chiaroscuro, cinematic composition, no text",
+          "hareket_prompt": "slow push-in on the tanks, drifting smoke, subtle moonlight flicker"
+        },
+        {
+          "cumle": 3,
+          "gorsel_prompt": "19th-century oil painting of an abandoned military headquarters compound with empty barracks and sandbag walls, a lone hourglass on a wooden table in the foreground, dark navy and brass palette, strong chiaroscuro, visible brushstrokes, no text",
+          "hareket_prompt": "slow push-in toward the hourglass, sand trickling softly, dust motes in a shaft of light"
+        },
+        {
+          "cumle": 5,
+          "gorsel_prompt": "academic oil painting of rows of military uniforms hanging on racks in a dim armoury, blank shoulder patches being replaced, stacked crates of equipment, dark navy and muted brass tones, dramatic chiaroscuro, visible brushstrokes, no text or insignia lettering",
+          "hareket_prompt": "slow drift along the rows of uniforms, faint lamp flicker, soft shadows shifting"
+        },
+        {
+          "cumle": 6,
+          "gorsel_prompt": "19th-century oil painting of families as small silhouettes walking along a reopened road toward a quiet riverside town at dawn, palm trees and fields, dark navy sky warming to muted brass light, dramatic chiaroscuro, cinematic composition, visible brushstrokes, no faces, no text",
+          "hareket_prompt": "slow push-in along the road toward the town, morning mist lifting, clouds drifting gently"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "kartlar",
+          "cumle": 1,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "IRAQ",
+              "unvan": "PM Ali al-Zaidi, commander in chief",
+              "cumle": 1
+            },
+            {
+              "ulke": "KATAIB HEZBOLLAH",
+              "unvan": "Iran-backed group, held town 12 years",
+              "cumle": 3
+            },
+            {
+              "ulke": "PMF",
+              "unvan": "State-affiliated umbrella force",
+              "cumle": 4
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "damga",
+          "cumle": 3,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "72-HOUR\nULTIMATUM",
+          "alt": "Brigades 45, 46 and 47 dissolved"
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 5,
+          "satirlar": [
+            "Officially **disbanded**",
+            "but under the same command"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "damga",
+          "cumle": 6,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "RETURN\nBEGINS",
+          "alt": "2 January · ~6,000 families"
+        }
+      ],
+      "aciklama": "Iraq Retakes Jurf al-Sakhar From Kataib Hezbollah\n\nOn 18 December 2026, Iraqi Prime Minister Ali al-Zaidi visited Jurf al-Sakhar, now officially Jurf al-Nasr, about 60km southwest of Baghdad in Babil province, after federal police completed their deployment. The Iran-backed Kataib Hezbollah had controlled the district since helping drive out ISIL in 2014. Al-Zaidi declared there was no longer any place for armed factions in Iraq and that all fighters would fall under the Popular Mobilisation Forces, which take orders from him as commander in chief.\n\nThe move followed leaked intelligence reports, backed by satellite imagery, pointing to organised oil theft and smuggling in the area since 2021. On 14 November al-Zaidi dismissed nine security and oil officials in Babil. Earlier this week he dissolved the PMF's Al-Jazira Operations Command and the 45th, 46th and 47th brigades, giving them 72 hours to vacate their headquarters. Kataib Hezbollah denied the accusations. Security analyst Talha Abdulrazaq warned the fighters may simply change insignia while keeping the same command structures.\n\nThe district, predominantly Sunni before 2014, has stayed closed since its recapture. Around 6,000 displaced families are expected to begin returning on 2 January.\n\nSource: Al Jazeera, Anadolu Agency, TRT World\n\n#Iraq #JurfAlSakhar #KataibHezbollah #PopularMobilisationForces #Baghdad #MiddleEast #Geopolitics #Babil #IlmSanat",
+      "tur": "haber",
+      "kaynaklar": [
+        {
+          "ad": "Al Jazeera",
+          "baslik": "‘No armed factions’ says Iraqi PM in former Kataib Hezbollah stronghold",
+          "link": "https://www.aljazeera.com/news/2026/12/18/iraqi-pm-to-visit-former-kataib-hezbollah-stronghold-jurf-al-sakhar"
+        },
+        {
+          "ad": "Anadolu Agency",
+          "baslik": "Iraqi premier visits Jurf al-Nasr area as federal police take over security",
+          "link": "https://www.aa.com.tr/en/middle-east/iraqi-premier-visits-jurf-al-nasr-area-as-federal-police-take-over-security/4163973"
+        },
+        {
+          "ad": "TRT World",
+          "baslik": "TRT World - Temperature rises as Iraqi forces close in on Iran-backed militia stronghold",
+          "link": "https://www.trtworld.com/article/d68e31811c5d"
+        }
+      ]
+    },
+    "sonuc": "📸 Instagram: https://www.instagram.com/reel/DhGPVTZCj6v/\n\n🎵 TikTok taslağı: gelen kutuna gönderildi — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
+    "tiktokTamam": true
   }
 }
