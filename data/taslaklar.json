@@ -13151,8 +13151,8 @@
   "2026-12-19_1400_analiz": {
     "zaman": "2026-12-19T13:00:00.000Z",
     "tur": "analiz",
-    "durum": "onay_bekliyor",
-    "guncelleme": "2026-12-19T10:10:40.560Z",
+    "durum": "paylasildi",
+    "guncelleme": "2026-12-19T13:54:22.418Z",
     "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-19_1400_analiz/video.mp4",
     "driveUrl": "https://drive.usercontent.google.com/download?id=1a30M5O5led5TRf_HHziKG3ctgsgPfxKA&export=download&confirm=t",
     "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-19_1400_analiz/kapak_kucuk.jpg",
@@ -13286,6 +13286,8 @@
           "link": "https://www.aa.com.tr/tr/analiz/netanyahu-gitti-ancak-isgal-devam-ediyor/4160978"
         }
       ]
-    }
+    },
+    "sonuc": "📸 Instagram: https://www.instagram.com/reel/DhIetkRPuJB/\n\n🎵 TikTok taslağı: gelen kutuna gönderildi — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
+    "tiktokTamam": true
   }
 }
