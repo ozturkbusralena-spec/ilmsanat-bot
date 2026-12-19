@@ -13289,5 +13289,135 @@
     },
     "sonuc": "📸 Instagram: https://www.instagram.com/reel/DhIetkRPuJB/\n\n🎵 TikTok taslağı: gelen kutuna gönderildi — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
     "tiktokTamam": true
+  },
+  "2026-12-19_1800_haber": {
+    "zaman": "2026-12-19T17:00:00.000Z",
+    "tur": "haber",
+    "durum": "paylasildi",
+    "guncelleme": "2026-12-19T18:12:30.500Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-19_1800_haber/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=14BkuU0JQozb3zVdWQ_Rn4LnSN42SMzmC&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-19_1800_haber/kapak_kucuk.jpg",
+    "aciklama": "Four tankers hit in the Strait of Hormuz\n\nIran's Islamic Revolutionary Guard Corps (IRGC) Navy said on Saturday that two oil tankers caught fire after striking naval mines while using \"unauthorized routes\" in the Strait of Hormuz. The incidents reportedly took place north of Ghanam Island and in the eastern part of the strait, both off Oman's Musandam Peninsula. In a later statement carried by state broadcaster IRIB, it said two more tankers were hit by explosions during ship-to-ship crude transfers, bringing the total to four.\n\nThe IRGC Navy did not identify the vessels, their flags or ownership, the cause of the later explosions, or any casualties. It said the whole maritime area under Iranian sovereignty was under surveillance and warned that its response would extend beyond geographical boundaries: \"No flag is a shield for breaking the law, and no military escort is a license for unauthorized passage.\"\n\nTensions have escalated since the US and Israel launched a war against Iran on Feb. 28. Washington imposed a naval blockade on Iranian ports in April. The strait reopened in June after a US-Iran understanding but was closed again on July 8 when US attacks resumed, and the blockade was reinstated.\n\nSource: Anadolu Agency, Middle East Monitor\n\n#StraitOfHormuz #Iran #IRGC #OilTankers #Oman #PersianGulf #Shipping #Geopolitics #MiddleEast #IlmSanat",
+    "baslik": "Four tankers hit in the Strait of Hormuz",
+    "plan": {
+      "etiket": "ESCALATION",
+      "baslik": "**Four tankers** hit in the **Strait of Hormuz**",
+      "hook_satirlar": [
+        "Four oil tankers",
+        "hit by explosions",
+        "in **Hormuz**"
+      ],
+      "cumleler": [
+        "Four oil tankers have been hit by explosions in the Strait of Hormuz since early Saturday, Iran says.",
+        "The IRGC Navy said two of them struck naval mines on what it called unauthorized routes.",
+        "Both were left burning off Oman's Musandam Peninsula.",
+        "Two more were hit during ship-to-ship crude transfers.",
+        "Iran named no vessels and gave no casualty figures.",
+        "It warned that no flag or military escort would shield violators.",
+        "Shipping here has been disrupted since the US and Israel went to war with Iran in February."
+      ],
+      "sahneler": [
+        {
+          "cumle": 0,
+          "gorsel_prompt": "19th-century academic oil painting of a narrow strait at dusk, several large tanker silhouettes on dark navy water, distant orange glow of fire on the horizon, rugged mountainous coastline, dramatic chiaroscuro, desaturated navy and muted brass tones, visible brushstrokes, cinematic wide composition, no text",
+          "hareket_prompt": "slow push-in toward the distant glow, faint smoke drifting across the horizon, gentle water shimmer"
+        },
+        {
+          "cumle": 1,
+          "gorsel_prompt": "Copperplate engraving style scene of a spherical naval mine floating just beneath dark sea water, a massive ship hull looming above in shadow, dramatic chiaroscuro, muted navy and brass palette, fine hatching lines, cinematic low angle, no text",
+          "hareket_prompt": "slow upward drift from the mine toward the hull, subtle water ripples and light flicker"
+        },
+        {
+          "cumle": 2,
+          "gorsel_prompt": "19th-century oil painting of two tankers ablaze at night near steep rocky cliffs of a peninsula, thick smoke rising into a dark sky, firelight reflecting on navy water, dramatic chiaroscuro, desaturated tones with muted brass highlights, visible brushstrokes, no people, no text",
+          "hareket_prompt": "gentle lateral drift along the cliffs, flickering firelight, smoke slowly rising"
+        },
+        {
+          "cumle": 3,
+          "gorsel_prompt": "Academic oil painting of two tankers moored side by side at sea with heavy hoses between them, overcast twilight, a sudden muted orange flash on the far hull, dark navy water, dramatic chiaroscuro, muted brass tones, visible brushstrokes, no text",
+          "hareket_prompt": "slow push-in on the hoses between the ships, soft light flicker, mist over the water"
+        },
+        {
+          "cumle": 5,
+          "gorsel_prompt": "Silhouette of a patrol vessel on watch in dark waters, searchlight beam cutting through sea mist, distant tankers on the horizon, 19th-century oil painting style, dramatic chiaroscuro, desaturated navy and muted brass palette, visible brushstrokes, no flags, no text",
+          "hareket_prompt": "slow drift following the searchlight beam, mist rolling gently across the water"
+        },
+        {
+          "cumle": 6,
+          "gorsel_prompt": "Antique engraved map of the Strait of Hormuz and the Gulf of Oman, aged parchment, sea lanes drawn as fine lines, small ship silhouettes, muted brass and navy tones, candlelit chiaroscuro, no lettering or text",
+          "hareket_prompt": "slow push-in on the narrow strait, gentle candlelight flicker across the parchment"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "kartlar",
+          "cumle": 1,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "IRAN",
+              "unvan": "IRGC Navy: tankers hit naval mines",
+              "cumle": 1
+            },
+            {
+              "ulke": "OMAN",
+              "unvan": "Fires off Musandam Peninsula",
+              "cumle": 2
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "damga",
+          "cumle": 3,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "4 TANKERS\nHIT",
+          "alt": "Since early Saturday"
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 5,
+          "satirlar": [
+            "No flag is a **shield**",
+            "No escort a licence"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "damga",
+          "cumle": 6,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "WAR SINCE\nFEB. 28",
+          "alt": "Strait closed again July 8"
+        }
+      ],
+      "aciklama": "Four tankers hit in the Strait of Hormuz\n\nIran's Islamic Revolutionary Guard Corps (IRGC) Navy said on Saturday that two oil tankers caught fire after striking naval mines while using \"unauthorized routes\" in the Strait of Hormuz. The incidents reportedly took place north of Ghanam Island and in the eastern part of the strait, both off Oman's Musandam Peninsula. In a later statement carried by state broadcaster IRIB, it said two more tankers were hit by explosions during ship-to-ship crude transfers, bringing the total to four.\n\nThe IRGC Navy did not identify the vessels, their flags or ownership, the cause of the later explosions, or any casualties. It said the whole maritime area under Iranian sovereignty was under surveillance and warned that its response would extend beyond geographical boundaries: \"No flag is a shield for breaking the law, and no military escort is a license for unauthorized passage.\"\n\nTensions have escalated since the US and Israel launched a war against Iran on Feb. 28. Washington imposed a naval blockade on Iranian ports in April. The strait reopened in June after a US-Iran understanding but was closed again on July 8 when US attacks resumed, and the blockade was reinstated.\n\nSource: Anadolu Agency, Middle East Monitor\n\n#StraitOfHormuz #Iran #IRGC #OilTankers #Oman #PersianGulf #Shipping #Geopolitics #MiddleEast #IlmSanat",
+      "tur": "haber",
+      "kaynaklar": [
+        {
+          "ad": "Anadolu Agency",
+          "baslik": "2 more oil tankers rocked by explosions in eastern Strait of Hormuz: Iran",
+          "link": "https://www.aa.com.tr/en/middle-east/2-more-oil-tankers-rocked-by-explosions-in-eastern-strait-of-hormuz-iran/4164737"
+        },
+        {
+          "ad": "Middle East Monitor",
+          "baslik": "Iran says 2 oil tankers catch fire after hitting naval mines in Strait of Hormuz",
+          "link": "https://www.middleeastmonitor.com/20261219-iran-says-2-oil-tankers-catch-fire-after-hitting-naval-mines-in-strait-of-hormuz-2/"
+        },
+        {
+          "ad": "Anadolu Agency",
+          "baslik": "Iran says 2 oil tankers catch fire after hitting naval mines in Strait of Hormuz",
+          "link": "https://www.aa.com.tr/en/middle-east/iran-says-2-oil-tankers-catch-fire-after-hitting-naval-mines-in-strait-of-hormuz/4164434"
+        }
+      ]
+    },
+    "sonuc": "📸 Instagram: https://www.instagram.com/reel/DhI8T4IBXQU/\n\n🎵 TikTok taslağı: gelen kutuna gönderildi — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
+    "tiktokTamam": true
   }
 }
