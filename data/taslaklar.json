@@ -12901,5 +12901,391 @@
     },
     "sonuc": "📸 Instagram: https://www.instagram.com/reel/DhGPVTZCj6v/\n\n🎵 TikTok taslağı: gelen kutuna gönderildi — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
     "tiktokTamam": true
+  },
+  "2026-12-19_0900_haber": {
+    "zaman": "2026-12-19T08:00:00.000Z",
+    "tur": "haber",
+    "durum": "paylasildi",
+    "guncelleme": "2026-12-19T08:31:37.250Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-19_0900_haber/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1fH3MlFpVkGjRizjMFPv-dY1E6IJovYnj&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-19_0900_haber/kapak_kucuk.jpg",
+    "aciklama": "US Clears $6 Billion in Arms for Israel\n\nThe White House on Friday approved the sale of $6 billion in offensive weapons to Israel, bypassing congressional approval, according to Senator Jeanne Shaheen, a New Hampshire Democrat and Ranking Member of the Senate Foreign Relations Committee. The New York Times reported that the State Department formally notified Congress of transfers worth nearly $7 billion, including $1 billion in interceptor missiles.\n\nShaheen welcomed signals from Israel's new government after Benjamin Netanyahu was voted out, but said delivering tens of thousands of pounds of offensive bombs is premature. She criticised the administration for waiting until the end of the congressional session to override her longstanding holds and urged it to reverse course. The State Department called US commitment to Israel's security ironclad, saying the arms will replenish stockpiles.\n\nThe decision comes days before Prime Minister Gadi Eisenkot visits President Donald Trump at Mar-a-Lago. According to TRT World, Israeli strikes have killed at least 1,735 Palestinians in Gaza since the US-brokered ceasefire of October 2025.\n\nSource: TRT World, Middle East Eye, Anadolu Agency\n\n#Israel #Gaza #USPolitics #ArmsSale #Congress #StateDepartment #Ceasefire #MiddleEast #Geopolitics #IlmSanat",
+    "baslik": "US Clears $6 Billion in Arms for Israel",
+    "plan": {
+      "etiket": "KEY DEVELOPMENT",
+      "baslik": "US Clears **$6 Billion** in Arms for **Israel**",
+      "hook_satirlar": [
+        "Washington clears",
+        "**$6 billion** in offensive",
+        "weapons for Israel"
+      ],
+      "cumleler": [
+        "Washington has cleared six billion dollars in offensive weapons for Israel.",
+        "A senator says the sale bypassed Congress.",
+        "Jeanne Shaheen, the top Democrat on Senate Foreign Relations, called the bombs premature.",
+        "She accused officials of waiting until the session's end to override her holds.",
+        "The State Department says the arms will replenish Israeli stockpiles.",
+        "The deal lands days before Prime Minister Gadi Eisenkot meets Trump at Mar-a-Lago.",
+        "Since the October 2025 ceasefire, Israeli strikes have killed at least 1,735 Palestinians."
+      ],
+      "sahneler": [
+        {
+          "cumle": 0,
+          "gorsel_prompt": "19th-century academic oil painting of a vast dim arsenal warehouse with rows of heavy iron bomb casings stacked on wooden pallets, shafts of pale light through high windows, dark desaturated navy and muted brass tones, dramatic chiaroscuro, cinematic composition, visible brushstrokes, no text",
+          "hareket_prompt": "Slow push-in along the rows of casings, dust drifting through light shafts"
+        },
+        {
+          "cumle": 1,
+          "gorsel_prompt": "Copperplate engraving style oil painting of a neoclassical domed capitol building at dusk, empty marble steps, gas lamps glowing, storm clouds overhead, dark navy and muted brass palette, dramatic chiaroscuro, visible brushstrokes, no text or flags",
+          "hareket_prompt": "Gentle drift upward toward the dome, clouds moving slowly, lamps flickering"
+        },
+        {
+          "cumle": 2,
+          "gorsel_prompt": "19th-century oil painting of a wood-panelled committee chamber, long table with a single empty leather chair, scattered papers and a brass inkwell, candlelight, silhouette of a figure at a tall window seen from behind, navy and brass tones, chiaroscuro, visible brushstrokes, no text",
+          "hareket_prompt": "Slow push-in toward the empty chair, candle flames flickering softly"
+        },
+        {
+          "cumle": 3,
+          "gorsel_prompt": "Academic oil painting close-up of a wax-sealed document being torn open beside a brass hourglass nearly run out, dark desk, dim lamp light, desaturated navy and brass palette, dramatic chiaroscuro, visible brushstrokes, no letters or writing",
+          "hareket_prompt": "Very slow push-in on the hourglass, sand trickling, light flickering"
+        },
+        {
+          "cumle": 5,
+          "gorsel_prompt": "19th-century oil painting of a grand Mediterranean-style seaside estate with palm trees at twilight, lit arched windows, calm ocean, two distant silhouettes walking toward the entrance, navy and muted brass tones, cinematic composition, visible brushstrokes, no text",
+          "hareket_prompt": "Slow lateral drift across the estate, palms swaying gently, sea mist rolling"
+        },
+        {
+          "cumle": 6,
+          "gorsel_prompt": "Antique engraved-style oil painting of a ruined coastal city under heavy smoke, broken concrete silhouettes against a dim horizon, no people, desaturated navy and muted brass palette, dramatic chiaroscuro, visible brushstrokes, no text",
+          "hareket_prompt": "Slow pull-back over the ruins, smoke drifting slowly across the sky"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "damga",
+          "cumle": 1,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "$6 BILLION\nARMS SALE",
+          "alt": "Bypassing Congress"
+        },
+        {
+          "tur": "kartlar",
+          "cumle": 2,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "JEANNE SHAHEEN",
+              "unvan": "Ranking Member, Senate Foreign Relations",
+              "cumle": 2
+            },
+            {
+              "ulke": "STATE DEPARTMENT",
+              "unvan": "Arms to replenish stockpiles",
+              "cumle": 4
+            },
+            {
+              "ulke": "GADI EISENKOT",
+              "unvan": "Israeli PM, visiting Mar-a-Lago",
+              "cumle": 5
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 6,
+          "satirlar": [
+            "At least **1,735** killed",
+            "since the October 2025 ceasefire"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        }
+      ],
+      "aciklama": "US Clears $6 Billion in Arms for Israel\n\nThe White House on Friday approved the sale of $6 billion in offensive weapons to Israel, bypassing congressional approval, according to Senator Jeanne Shaheen, a New Hampshire Democrat and Ranking Member of the Senate Foreign Relations Committee. The New York Times reported that the State Department formally notified Congress of transfers worth nearly $7 billion, including $1 billion in interceptor missiles.\n\nShaheen welcomed signals from Israel's new government after Benjamin Netanyahu was voted out, but said delivering tens of thousands of pounds of offensive bombs is premature. She criticised the administration for waiting until the end of the congressional session to override her longstanding holds and urged it to reverse course. The State Department called US commitment to Israel's security ironclad, saying the arms will replenish stockpiles.\n\nThe decision comes days before Prime Minister Gadi Eisenkot visits President Donald Trump at Mar-a-Lago. According to TRT World, Israeli strikes have killed at least 1,735 Palestinians in Gaza since the US-brokered ceasefire of October 2025.\n\nSource: TRT World, Middle East Eye, Anadolu Agency\n\n#Israel #Gaza #USPolitics #ArmsSale #Congress #StateDepartment #Ceasefire #MiddleEast #Geopolitics #IlmSanat",
+      "tur": "haber",
+      "kaynaklar": [
+        {
+          "ad": "TRT World",
+          "baslik": "TRT World - US approves $6 billion in arms sales to Israel",
+          "link": "https://www.trtworld.com/article/b6610a2d8ba9"
+        },
+        {
+          "ad": "Middle East Eye",
+          "baslik": "US senator condemns State Department's 'disregard' for Israel arms sale concerns",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/us-senator-condemns-state-departments-disregard-israel-arms-sale"
+        },
+        {
+          "ad": "Anadolu Agency",
+          "baslik": "US senator condemns State Department's approval of $6B arms sale to Israel",
+          "link": "https://www.aa.com.tr/en/asia-pacific/us-senator-condemns-state-departments-approval-of-6b-arms-sale-to-israel/4164356"
+        }
+      ]
+    },
+    "sonuc": "📸 Instagram: https://www.instagram.com/reel/DhH504QPum7/\n\n🎵 TikTok taslağı: gelen kutuna gönderildi — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
+    "tiktokTamam": true
+  },
+  "2026-12-19_1100_tablo": {
+    "zaman": "2026-12-19T10:00:00.000Z",
+    "tur": "tablo",
+    "durum": "paylasildi",
+    "guncelleme": "2026-12-19T10:01:56.518Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-19_1100_tablo/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1jVVY2AdWHtZaa_i93mg1rj_C9MZ1XBKJ&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-19_1100_tablo/kapak_kucuk.jpg",
+    "aciklama": "Schreyer's Arab Horsemen at Full Gallop\n\n\"Battle Scene: Arabs Making a Detour\" is an oil on canvas by the German painter Adolf Schreyer (Frankfurt 1828 – Kronberg 1899). The title suggests combat, yet the composition centres on movement: mounted riders and straining horses caught in the middle of a manoeuvre.\n\nSchreyer trained in Frankfurt at the Städel Institute. In the 1850s he followed Austrian troops and sketched cavalry in the field. His travels to Algeria and North Africa supplied the theme that defined his career: Arab horsemen in dramatic motion. Such works sold widely, particularly to collectors in the United States.\n\nLike much Orientalist painting, the scene reflects European expectations of the 'East', with its emphasis on speed, danger and spectacle. It is not a record of a documented event. Viewed this way, it is both a showcase of skill in painting horses and a document of how nineteenth-century Europe imagined North Africa. The work is in the collection of The Metropolitan Museum of Art, New York.\n\nSource: The Metropolitan Museum of Art\n\n#Orientalism #OrientalistArt #AdolfSchreyer #ArtHistory #19thCenturyArt #MetMuseum #OilPainting #GermanArt #HorsesInArt #IlmSanat",
+    "baslik": "Schreyer's Arab Horsemen at Full Gallop",
+    "plan": {
+      "baslik": "Schreyer's **Arab Horsemen** at **Full Gallop**",
+      "hook_satirlar": [
+        "Adolf Schreyer made a career",
+        "painting **horses** in motion."
+      ],
+      "cumleler": [
+        "Adolf Schreyer made a career painting horses in motion, and this canvas shows why.",
+        "The title promises a battle, yet the drama lies in a manoeuvre: riders veering away at speed.",
+        "Schreyer was born in Frankfurt in 1828 and trained at the Städel Institute.",
+        "In the 1850s he followed Austrian troops, sketching cavalry in the field.",
+        "Travels to Algeria and North Africa gave him the subject that defined his work.",
+        "His Arab riders sold widely, yet they offer a European vision of speed and danger, not a record of real events.",
+        "He died in Kronberg in 1899; the painting now belongs to the Metropolitan Museum of Art."
+      ],
+      "odaklar": [
+        {
+          "cumle": 0,
+          "odak": "genel"
+        },
+        {
+          "cumle": 1,
+          "odak": "orta"
+        },
+        {
+          "cumle": 2,
+          "odak": "sol_ust"
+        },
+        {
+          "cumle": 3,
+          "odak": "sol_alt"
+        },
+        {
+          "cumle": 4,
+          "odak": "sag_ust"
+        },
+        {
+          "cumle": 5,
+          "odak": "sag_alt"
+        },
+        {
+          "cumle": 6,
+          "odak": "genel"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "damga",
+          "cumle": 2,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "ADOLF\nSCHREYER",
+          "alt": "1828–1899"
+        },
+        {
+          "tur": "kartlar",
+          "cumle": 3,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "AUSTRIA",
+              "unvan": "Sketched cavalry with its troops, 1850s",
+              "cumle": 3
+            },
+            {
+              "ulke": "ALGERIA",
+              "unvan": "North African travels shaped his themes",
+              "cumle": 4
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 5,
+          "satirlar": [
+            "A European **vision**",
+            "of speed and danger"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        }
+      ],
+      "aciklama": "Schreyer's Arab Horsemen at Full Gallop\n\n\"Battle Scene: Arabs Making a Detour\" is an oil on canvas by the German painter Adolf Schreyer (Frankfurt 1828 – Kronberg 1899). The title suggests combat, yet the composition centres on movement: mounted riders and straining horses caught in the middle of a manoeuvre.\n\nSchreyer trained in Frankfurt at the Städel Institute. In the 1850s he followed Austrian troops and sketched cavalry in the field. His travels to Algeria and North Africa supplied the theme that defined his career: Arab horsemen in dramatic motion. Such works sold widely, particularly to collectors in the United States.\n\nLike much Orientalist painting, the scene reflects European expectations of the 'East', with its emphasis on speed, danger and spectacle. It is not a record of a documented event. Viewed this way, it is both a showcase of skill in painting horses and a document of how nineteenth-century Europe imagined North Africa. The work is in the collection of The Metropolitan Museum of Art, New York.\n\nSource: The Metropolitan Museum of Art\n\n#Orientalism #OrientalistArt #AdolfSchreyer #ArtHistory #19thCenturyArt #MetMuseum #OilPainting #GermanArt #HorsesInArt #IlmSanat",
+      "etiket": "ORIENTALIST ART",
+      "tur": "tablo",
+      "eser": {
+        "baslik": "Battle Scene: Arabs Making a Detour",
+        "ressam": "Adolf Schreyer",
+        "ressamBilgi": "German, Frankfurt 1828–1899 Kronberg",
+        "tarih": "",
+        "teknik": "Oil on canvas",
+        "gorsel": "https://images.metmuseum.org/CRDImages/ep/original/ep94.24.2.bw.R.jpg",
+        "link": "https://www.metmuseum.org/art/collection/search/437642",
+        "kaynak": "The Metropolitan Museum of Art"
+      },
+      "kaynaklar": [
+        {
+          "ad": "The Metropolitan Museum of Art",
+          "baslik": "Battle Scene: Arabs Making a Detour",
+          "link": "https://www.metmuseum.org/art/collection/search/437642"
+        }
+      ]
+    },
+    "sonuc": "📸 Instagram: https://www.instagram.com/reel/DhIEKFQuCq6/\n\n🎵 TikTok taslağı: gelen kutuna gönderildi — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
+    "tiktokTamam": true
+  },
+  "2026-12-19_1400_analiz": {
+    "zaman": "2026-12-19T13:00:00.000Z",
+    "tur": "analiz",
+    "durum": "onay_bekliyor",
+    "guncelleme": "2026-12-19T10:10:40.560Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-19_1400_analiz/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1a30M5O5led5TRf_HHziKG3ctgsgPfxKA&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-19_1400_analiz/kapak_kucuk.jpg",
+    "aciklama": "Netanyahu Gone, the Occupation Remains\n\nIn December 2026, a government led by former chief of staff Gadi Eisenkot won a Knesset confidence vote, closing nearly two decades of the Netanyahu era. In an analysis for Anadolu Agency, Assoc. Prof. Mehmet Rakipoğlu (Mardin Artuklu University) describes a fragile minority coalition reliant on the Joint Arab List, and expects tactical changes: reopening embassies in Dublin and Madrid, hosting EU foreign policy chief Kaja Kallas, closer alignment with Donald Trump on Iran, and a possible security deal with Syria's President Ahmed al-Sharaa. He also recalls that Eisenkot was the architect of the 2006 Dahiya Doctrine and does not consider a two-state solution possible today, concluding that the strategic framework of occupation is unlikely to change.\n\nIn a second Anadolu Agency analysis, Raed Mohammed Mahmood Amer, head of the Palestinian Prisoners' Society, cites UN figures: by June 2026 around 82% of structures in Gaza were damaged, and more than 1,600 settler attacks were documented in the West Bank between January and August 2026, roughly seven a day. He argues the new government should be judged by its actions, not its words, and that a change of prime minister is not enough while the occupation continues.\n\nSource: Anadolu Agency (Mehmet Rakipoğlu; Raed Mohammed Mahmood Amer)\n\n#Israel #Palestine #Eisenkot #Netanyahu #WestBank #Gaza #Geopolitics #MiddleEast #Analysis #IlmSanat",
+    "baslik": "Netanyahu Gone, the Occupation Remains",
+    "plan": {
+      "etiket": "ANALYSIS",
+      "baslik": "**Netanyahu Gone**, the **Occupation** Remains",
+      "hook_satirlar": [
+        "Netanyahu is gone,",
+        "but the **occupation**",
+        "is not."
+      ],
+      "cumleler": [
+        "Netanyahu is gone, but two analysts argue Israel's occupation is not.",
+        "In December 2026, Gadi Eisenkot's government won a Knesset confidence vote.",
+        "It is a fragile minority coalition, backed by the Joint Arab List.",
+        "Mehmet Rakipoğlu expects tactical shifts: reopened embassies, warmer ties with Trump, perhaps a Syria security deal.",
+        "Yet Eisenkot authored the Dahiya Doctrine, and sees no two-state solution today.",
+        "The UN recorded over 1,600 settler attacks in the West Bank between January and August 2026.",
+        "Raed Amer argues a new prime minister is not enough; the occupation itself must end."
+      ],
+      "sahneler": [
+        {
+          "cumle": 0,
+          "gorsel_prompt": "19th-century academic oil painting, an empty ornate ministerial chair in a dim stone hall, a single shaft of light falling across it, beyond a tall window a walled hillside city at dusk, dark desaturated navy and muted brass tones, dramatic chiaroscuro, cinematic vertical composition, visible brushstrokes, no text",
+          "hareket_prompt": "slow push-in toward the empty chair, dust motes drifting in the light beam, faint flicker of candlelight"
+        },
+        {
+          "cumle": 1,
+          "gorsel_prompt": "19th-century academic oil painting, a grand parliamentary chamber seen from the gallery, rows of benches with anonymous dark silhouettes, brass chandeliers glowing, deep navy shadows, dramatic chiaroscuro, cinematic composition, visible brushstrokes, no faces, no text",
+          "hareket_prompt": "gentle downward drift across the chamber, chandelier light softly flickering"
+        },
+        {
+          "cumle": 3,
+          "gorsel_prompt": "antique copperplate engraving style map of the Eastern Mediterranean and the Levant, coastlines, mountains and rivers, compass rose, brass and navy tinted, aged paper texture, dramatic vignette lighting, cinematic, no letters or labels",
+          "hareket_prompt": "slow drift across the map from west to east, subtle light sweeping over the aged paper"
+        },
+        {
+          "cumle": 4,
+          "gorsel_prompt": "19th-century academic oil painting, a dense hillside city of pale stone buildings under heavy storm clouds, distant smoke columns rising over rooftops, dark desaturated navy and muted brass tones, dramatic chiaroscuro, visible brushstrokes, no people, no text",
+          "hareket_prompt": "slow push-in, storm clouds rolling gently, smoke drifting upward"
+        },
+        {
+          "cumle": 5,
+          "gorsel_prompt": "19th-century academic oil painting, terraced olive groves on rocky West Bank hills at twilight, a small stone village below, a fortified hilltop settlement silhouetted above, muted brass light on the horizon, navy shadows, dramatic chiaroscuro, visible brushstrokes, no figures, no text",
+          "hareket_prompt": "slow lateral drift across the olive terraces, light mist moving through the valley"
+        },
+        {
+          "cumle": 6,
+          "gorsel_prompt": "19th-century academic oil painting, a heavy iron gate in an old stone wall, partly open, warm brass light spilling through from beyond onto a dusty road, dark navy surroundings, dramatic chiaroscuro, cinematic composition, visible brushstrokes, no text",
+          "hareket_prompt": "slow push-in toward the gate, light gently intensifying, faint dust in the air"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "damga",
+          "cumle": 1,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "CONFIDENCE\nVOTE",
+          "alt": "December 2026"
+        },
+        {
+          "tur": "kartlar",
+          "cumle": 3,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "EUROPE",
+              "unvan": "Dublin and Madrid embassies to reopen",
+              "cumle": 3
+            },
+            {
+              "ulke": "USA",
+              "unvan": "Closer alignment with Trump on Iran",
+              "cumle": 3
+            },
+            {
+              "ulke": "SYRIA",
+              "unvan": "Al-Sharaa awaits a security deal",
+              "cumle": 3
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "damga",
+          "cumle": 4,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "DAHIYA\nDOCTRINE",
+          "alt": "Architect: Eisenkot, 2006"
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 5,
+          "satirlar": [
+            "**1,600+** settler attacks",
+            "Jan–Aug 2026",
+            "about 7 a day"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 6,
+          "satirlar": [
+            "New prime minister.",
+            "Same **occupation**?"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        }
+      ],
+      "aciklama": "Netanyahu Gone, the Occupation Remains\n\nIn December 2026, a government led by former chief of staff Gadi Eisenkot won a Knesset confidence vote, closing nearly two decades of the Netanyahu era. In an analysis for Anadolu Agency, Assoc. Prof. Mehmet Rakipoğlu (Mardin Artuklu University) describes a fragile minority coalition reliant on the Joint Arab List, and expects tactical changes: reopening embassies in Dublin and Madrid, hosting EU foreign policy chief Kaja Kallas, closer alignment with Donald Trump on Iran, and a possible security deal with Syria's President Ahmed al-Sharaa. He also recalls that Eisenkot was the architect of the 2006 Dahiya Doctrine and does not consider a two-state solution possible today, concluding that the strategic framework of occupation is unlikely to change.\n\nIn a second Anadolu Agency analysis, Raed Mohammed Mahmood Amer, head of the Palestinian Prisoners' Society, cites UN figures: by June 2026 around 82% of structures in Gaza were damaged, and more than 1,600 settler attacks were documented in the West Bank between January and August 2026, roughly seven a day. He argues the new government should be judged by its actions, not its words, and that a change of prime minister is not enough while the occupation continues.\n\nSource: Anadolu Agency (Mehmet Rakipoğlu; Raed Mohammed Mahmood Amer)\n\n#Israel #Palestine #Eisenkot #Netanyahu #WestBank #Gaza #Geopolitics #MiddleEast #Analysis #IlmSanat",
+      "tur": "analiz",
+      "kaynaklar": [
+        {
+          "ad": "Anadolu Ajansı Analiz",
+          "baslik": "İsrail dış politikasının yeni maskesi: Taktiksel revizyon, stratejik süreklilik",
+          "link": "https://www.aa.com.tr/tr/analiz/israil-dis-politikasinin-yeni-maskesi-taktiksel-revizyon-stratejik-sureklilik/4159409"
+        },
+        {
+          "ad": "Anadolu Ajansı Analiz",
+          "baslik": "Netanyahu gitti, ancak işgal devam ediyor",
+          "link": "https://www.aa.com.tr/tr/analiz/netanyahu-gitti-ancak-isgal-devam-ediyor/4160978"
+        }
+      ]
+    }
   }
 }
