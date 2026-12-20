@@ -13671,8 +13671,8 @@
   "2026-12-20_1400_analiz": {
     "zaman": "2026-12-20T13:00:00.000Z",
     "tur": "analiz",
-    "durum": "onay_bekliyor",
-    "guncelleme": "2026-12-20T10:10:10.544Z",
+    "durum": "paylasildi",
+    "guncelleme": "2026-12-20T14:49:13.810Z",
     "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-20_1400_analiz/video.mp4",
     "driveUrl": "https://drive.usercontent.google.com/download?id=1CR73-OOgkj07cyPn8RfJo4fGWKGN97lL&export=download&confirm=t",
     "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-20_1400_analiz/kapak_kucuk.jpg",
@@ -13798,6 +13798,138 @@
           "link": "https://www.setav.org/kuresel-krizlere-care-olarak-bolgesel-sahiplenme-kavrami"
         }
       ]
-    }
+    },
+    "sonuc": "📸 Instagram: https://www.instagram.com/reel/DhLJypuTYT1/\n\n🎵 TikTok taslağı: gelen kutuna gönderildi — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
+    "tiktokTamam": true
+  },
+  "2026-12-20_1800_haber": {
+    "zaman": "2026-12-20T17:00:00.000Z",
+    "tur": "haber",
+    "durum": "paylasildi",
+    "guncelleme": "2026-12-20T17:01:04.167Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-20_1800_haber/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1x3nonEplFad-w0VZncl6db095O8l_-Ie&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-20_1800_haber/kapak_kucuk.jpg",
+    "aciklama": "Hezbollah Rallies at Lebanon's Government Door\n\nOn 20 December 2026, Hezbollah supporters gathered in Riad al-Solh Square outside the Grand Serail, the seat of Lebanon's government in central Beirut. A security source told AFP that around 75,000 people attended, many brought by bus from southern and eastern Lebanon. It was the first time since protests began in early December that the group mobilised directly outside the government headquarters.\n\nThe dispute centres on a truck of explosives seized on 5 October, which Hezbollah acknowledged as its own and said was intended for use against Israeli forces in southern Lebanon. The government referred the case to the Judicial Council, which handles offences against state security, and President Joseph Aoun signed the referral decree on 8 December. Hezbollah also rejects efforts to disarm it under a US-mediated framework with Israel and demands the lifting of a March ban on its military and security activities.\n\nIn a televised address, Secretary-General Naim Qassem condemned the government's diplomacy with Washington, saying betting on America was a losing proposition, while pledging to use legitimate means and avoid strife. Weeks of protests have included road blockades and a blocked landfill, and violence has wounded more than 150 soldiers and security personnel. Prime Minister Nawaf Salam has offered dialogue but said the government will not reverse its decisions.\n\nSource: Al Jazeera, Anadolu Agency, Middle East Monitor\n\n#Lebanon #Hezbollah #Beirut #NawafSalam #NaimQassem #MiddleEast #Geopolitics #LebanonProtests #IlmSanat",
+    "baslik": "Hezbollah Rallies at Lebanon's Government Door",
+    "plan": {
+      "etiket": "KEY DEVELOPMENT",
+      "baslik": "Hezbollah Rallies at **Lebanon's Government** Door",
+      "hook_satirlar": [
+        "Hezbollah takes its fight",
+        "to the government's",
+        "**front door**"
+      ],
+      "cumleler": [
+        "Hezbollah has taken its fight with Lebanon's government to the government's front door.",
+        "Some 75,000 supporters filled Beirut's Riad al-Solh Square on Sunday, a security source said.",
+        "At stake: explosives seized on October 5, which Hezbollah says were meant for use against Israel.",
+        "The government sent the case to the Judicial Council, the court for state-security crimes.",
+        "Leader Naim Qassem condemned the push to disarm the group and warned against betting on America.",
+        "Prime Minister Nawaf Salam says he will not back down."
+      ],
+      "sahneler": [
+        {
+          "cumle": 0,
+          "gorsel_prompt": "19th-century academic oil painting of an Ottoman-era stone government palace with arched windows at dusk, a vast silhouetted crowd gathering before its gates, dark desaturated navy and muted brass tones, dramatic chiaroscuro, cinematic wide composition, visible brushstrokes, no text",
+          "hareket_prompt": "slow push-in toward the palace facade, faint mist drifting across the crowd, gentle flicker of lamplight"
+        },
+        {
+          "cumle": 1,
+          "gorsel_prompt": "Elevated view of a crowded city square at night, thousands of anonymous silhouettes facing a large glowing screen, surrounding stone buildings, academic oil painting style, navy and brass palette, strong chiaroscuro, visible brushstrokes, no faces, no text",
+          "hareket_prompt": "slow aerial drift across the square, soft flicker of the glowing screen light on the crowd"
+        },
+        {
+          "cumle": 2,
+          "gorsel_prompt": "A lone cargo truck halted on a winding mountain road at night, wooden crates in its open back, lantern light from a checkpoint, copperplate engraving mixed with dark oil painting tones, navy and muted brass, dramatic shadows, no text",
+          "hareket_prompt": "slow push-in toward the crates, lantern light flickering, low mist rolling across the road"
+        },
+        {
+          "cumle": 3,
+          "gorsel_prompt": "Grand empty courtroom with tall columns, a raised judge's bench and a sealed dossier with a wax seal on a table, 19th-century academic oil painting, dark navy and brass tones, shaft of light from a high window, visible brushstrokes, no text",
+          "hareket_prompt": "slow dolly forward toward the bench, dust motes drifting in the shaft of light"
+        },
+        {
+          "cumle": 4,
+          "gorsel_prompt": "Antique engraved map of Lebanon and the eastern Mediterranean coast on aged parchment, a brass compass and an unlit oil lamp resting on it, dark desaturated navy and brass palette, chiaroscuro lighting, no letters or text",
+          "hareket_prompt": "slow drift across the map from the coast inland, subtle candlelight flicker"
+        },
+        {
+          "cumle": 5,
+          "gorsel_prompt": "Silhouette of a statesman standing at a tall arched window of a stone palace, looking over a city with distant smoke and street lights, academic oil painting, navy and muted brass, dramatic backlight, visible brushstrokes, face not visible, no text",
+          "hareket_prompt": "slow push-in over the shoulder toward the window, clouds drifting slowly over the city"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "damga",
+          "cumle": 1,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "~75,000\nIN BEIRUT",
+          "alt": "20 Dec 2026"
+        },
+        {
+          "tur": "damga",
+          "cumle": 2,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "EXPLOSIVES\nSEIZED",
+          "alt": "5 Oct 2026"
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 3,
+          "satirlar": [
+            "Case referred to",
+            "the **Judicial Council**",
+            "Decree signed 8 Dec"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "kartlar",
+          "cumle": 4,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "HEZBOLLAH",
+              "unvan": "Naim Qassem, Secretary-General",
+              "cumle": 4
+            },
+            {
+              "ulke": "LEBANON",
+              "unvan": "Nawaf Salam, Prime Minister",
+              "cumle": 5
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        }
+      ],
+      "aciklama": "Hezbollah Rallies at Lebanon's Government Door\n\nOn 20 December 2026, Hezbollah supporters gathered in Riad al-Solh Square outside the Grand Serail, the seat of Lebanon's government in central Beirut. A security source told AFP that around 75,000 people attended, many brought by bus from southern and eastern Lebanon. It was the first time since protests began in early December that the group mobilised directly outside the government headquarters.\n\nThe dispute centres on a truck of explosives seized on 5 October, which Hezbollah acknowledged as its own and said was intended for use against Israeli forces in southern Lebanon. The government referred the case to the Judicial Council, which handles offences against state security, and President Joseph Aoun signed the referral decree on 8 December. Hezbollah also rejects efforts to disarm it under a US-mediated framework with Israel and demands the lifting of a March ban on its military and security activities.\n\nIn a televised address, Secretary-General Naim Qassem condemned the government's diplomacy with Washington, saying betting on America was a losing proposition, while pledging to use legitimate means and avoid strife. Weeks of protests have included road blockades and a blocked landfill, and violence has wounded more than 150 soldiers and security personnel. Prime Minister Nawaf Salam has offered dialogue but said the government will not reverse its decisions.\n\nSource: Al Jazeera, Anadolu Agency, Middle East Monitor\n\n#Lebanon #Hezbollah #Beirut #NawafSalam #NaimQassem #MiddleEast #Geopolitics #LebanonProtests #IlmSanat",
+      "tur": "haber",
+      "kaynaklar": [
+        {
+          "ad": "Al Jazeera",
+          "baslik": "Hezbollah rallies near government HQ as Lebanon power struggle intensifies",
+          "link": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies"
+        },
+        {
+          "ad": "Middle East Monitor",
+          "baslik": "Thousands of Hezbollah supporters protest outside government HQ in Beirut",
+          "link": "https://www.middleeastmonitor.com/20261220-thousands-of-hezbollah-supporters-protest-outside-government-hq-in-beirut/"
+        },
+        {
+          "ad": "Anadolu Agency",
+          "baslik": "Thousands of Hezbollah supporters protest outside government HQ in Beirut",
+          "link": "https://www.aa.com.tr/en/middle-east/thousands-of-hezbollah-supporters-protest-outside-government-hq-in-beirut-/4165153"
+        }
+      ]
+    },
+    "sonuc": "📸 Instagram: https://www.instagram.com/reel/DhLY6z7vQ_F/\n\n🎵 TikTok taslağı: gelen kutuna gönderildi — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
+    "tiktokTamam": true
   }
 }
