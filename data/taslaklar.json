@@ -13419,5 +13419,385 @@
     },
     "sonuc": "📸 Instagram: https://www.instagram.com/reel/DhI8T4IBXQU/\n\n🎵 TikTok taslağı: gelen kutuna gönderildi — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
     "tiktokTamam": true
+  },
+  "2026-12-20_0900_haber": {
+    "zaman": "2026-12-20T08:00:00.000Z",
+    "tur": "haber",
+    "durum": "paylasildi",
+    "guncelleme": "2026-12-20T08:53:51.286Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-20_0900_haber/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1RJCs1W6bQeCaZ-krmWTsHu3RmLa1CiJ2&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-20_0900_haber/kapak_kucuk.jpg",
+    "aciklama": "Tel Aviv burns as Netanyahu targets new government\n\nThousands of Israelis rallied in Tel Aviv on Saturday, 20 December 2026, blocking the Ayalon Highway, lighting bonfires and throwing stones at police in the largest protest yet against Prime Minister Gadi Eisenkot's government. Police said 43 officers were injured and 45 people arrested; officers used water cannon, stun grenades and mounted units. Arrests were also reported in Jerusalem, Eilat and Herzliya.\n\nThe protests were called by Benjamin Netanyahu, who lost power after the October 27 elections and now leads the opposition. He calls the new government illegitimate because it won its December 10 confidence vote with support from Arab lawmakers, including Mansour Abbas's Ra'am, which is not part of the coalition. Eisenkot, a former army chief and Yashar party leader, has called for calm.\n\nSome protesters chanted \"Death to Arabs\" and attacked Arab citizens, who make up 20 percent of Israel's population. National Security Minister Yair Golan said lynching innocent Arab citizens is not protest, and accused Netanyahu of fuelling hatred and chaos.\n\nSource: Al Jazeera, Anadolu Agency, Middle East Eye\n\n#Israel #TelAviv #Netanyahu #Eisenkot #Protests #Knesset #MiddleEast #Geopolitics #News #IlmSanat",
+    "baslik": "Tel Aviv burns as Netanyahu targets new government",
+    "plan": {
+      "etiket": "ESCALATION",
+      "baslik": "**Tel Aviv burns** as Netanyahu targets **new government**",
+      "hook_satirlar": [
+        "Ten days into Israel's new government,",
+        "Tel Aviv's highway",
+        "is on **fire**"
+      ],
+      "cumleler": [
+        "Ten days into Israel's new government, Tel Aviv's main highway is on fire.",
+        "Thousands blocked the Ayalon Highway on Saturday, lighting bonfires and throwing stones.",
+        "Police say 43 officers were hurt and 45 people arrested.",
+        "The rally was called by Benjamin Netanyahu, now opposition leader.",
+        "He rejects Gadi Eisenkot's government because Arab lawmakers backed its December 10 confidence vote.",
+        "Some protesters chanted \"Death to Arabs\" and attacked Arab citizens.",
+        "Security minister Yair Golan warned: lynching is not protest."
+      ],
+      "sahneler": [
+        {
+          "cumle": 0,
+          "gorsel_prompt": "19th-century academic oil painting of a wide urban highway at night lit by scattered bonfires, modern city towers silhouetted behind thick smoke, dark desaturated navy and muted brass tones, dramatic chiaroscuro, cinematic composition, visible brushstrokes, no text",
+          "hareket_prompt": "slow push-in toward the fires, smoke drifting gently, flickering firelight"
+        },
+        {
+          "cumle": 1,
+          "gorsel_prompt": "academic oil painting of a dense crowd of anonymous silhouettes filling a multi-lane highway, bonfires and drifting smoke, figures seen from behind, navy and muted brass palette, dramatic chiaroscuro, visible brushstrokes, no faces, no text",
+          "hareket_prompt": "slow lateral drift across the crowd, embers rising, light flicker"
+        },
+        {
+          "cumle": 2,
+          "gorsel_prompt": "19th-century oil painting of mounted police silhouettes and a water cannon vehicle facing a smoky street, mist and spray glowing in lamplight, dark navy and brass tones, chiaroscuro, cinematic composition, visible brushstrokes, no faces, no text",
+          "hareket_prompt": "gentle push-in, mist and water spray drifting slowly"
+        },
+        {
+          "cumle": 3,
+          "gorsel_prompt": "academic oil painting of an empty podium before a glowing screen in a dim hall, a lone shadowed silhouette, dramatic chiaroscuro, desaturated navy and muted brass, visible brushstrokes, no recognisable face, no text",
+          "hareket_prompt": "slow push-in on the podium, soft flicker of screen light"
+        },
+        {
+          "cumle": 4,
+          "gorsel_prompt": "19th-century oil painting of a semicircular parliament chamber with rows of empty seats under a dim chandelier, dramatic chiaroscuro, dark navy and muted brass tones, cinematic composition, visible brushstrokes, no text",
+          "hareket_prompt": "slow drift across the chamber, faint dust in the light beams"
+        },
+        {
+          "cumle": 6,
+          "gorsel_prompt": "academic oil painting of a quiet city street at dawn after unrest, smouldering embers and a lone streetlamp, haze over buildings, navy and muted brass palette, chiaroscuro, visible brushstrokes, no text",
+          "hareket_prompt": "slow pull-back, smoke thinning, gentle morning light rising"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "damga",
+          "cumle": 2,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "43 OFFICERS\nINJURED",
+          "alt": "45 arrested · 20 Dec 2026"
+        },
+        {
+          "tur": "kartlar",
+          "cumle": 3,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "NETANYAHU",
+              "unvan": "Opposition leader, ousted PM",
+              "cumle": 3
+            },
+            {
+              "ulke": "EISENKOT",
+              "unvan": "PM since December 10",
+              "cumle": 4
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 6,
+          "satirlar": [
+            "Lynching is",
+            "**not** protest"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        }
+      ],
+      "aciklama": "Tel Aviv burns as Netanyahu targets new government\n\nThousands of Israelis rallied in Tel Aviv on Saturday, 20 December 2026, blocking the Ayalon Highway, lighting bonfires and throwing stones at police in the largest protest yet against Prime Minister Gadi Eisenkot's government. Police said 43 officers were injured and 45 people arrested; officers used water cannon, stun grenades and mounted units. Arrests were also reported in Jerusalem, Eilat and Herzliya.\n\nThe protests were called by Benjamin Netanyahu, who lost power after the October 27 elections and now leads the opposition. He calls the new government illegitimate because it won its December 10 confidence vote with support from Arab lawmakers, including Mansour Abbas's Ra'am, which is not part of the coalition. Eisenkot, a former army chief and Yashar party leader, has called for calm.\n\nSome protesters chanted \"Death to Arabs\" and attacked Arab citizens, who make up 20 percent of Israel's population. National Security Minister Yair Golan said lynching innocent Arab citizens is not protest, and accused Netanyahu of fuelling hatred and chaos.\n\nSource: Al Jazeera, Anadolu Agency, Middle East Eye\n\n#Israel #TelAviv #Netanyahu #Eisenkot #Protests #Knesset #MiddleEast #Geopolitics #News #IlmSanat",
+      "tur": "haber",
+      "kaynaklar": [
+        {
+          "ad": "Al Jazeera",
+          "baslik": "Dozens injured at Israel’s biggest protest yet against new government",
+          "link": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government"
+        },
+        {
+          "ad": "Anadolu Agency",
+          "baslik": "45 arrested, 43 police officers injured as anti-gov't protests turn violent in Tel Aviv",
+          "link": "https://www.aa.com.tr/en/middle-east/45-arrested-43-police-officers-injured-as-anti-govt-protests-turn-violent-in-tel-aviv/4164917"
+        },
+        {
+          "ad": "Middle East Eye",
+          "baslik": "Israeli protests turn violent as Netanyahu vows to bring down Eisenkot’s government",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-protests-turn-violent-netanyahu-vows-bring-down-eisenkots"
+        }
+      ]
+    },
+    "sonuc": "📸 Instagram: https://www.instagram.com/reel/DhKhKMzgUgW/\n\n🎵 TikTok taslağı: gelen kutuna gönderildi — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
+    "tiktokTamam": true
+  },
+  "2026-12-20_1100_tablo": {
+    "zaman": "2026-12-20T10:00:00.000Z",
+    "tur": "tablo",
+    "durum": "paylasildi",
+    "guncelleme": "2026-12-20T10:01:23.359Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-20_1100_tablo/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1fiJto-mUe5RUuwW8JUqDOzbR4jjc1cZ6&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-20_1100_tablo/kapak_kucuk.jpg",
+    "aciklama": "Gérôme's Bashi-Bazouk: Silk, Staging and Myth\n\nJean-Léon Gérôme (Vesoul 1824 – Paris 1904) painted Bashi-Bazouk around 1868–69. The title refers to the bashi-bazouks, irregular troops who served the Ottoman army. Rather than a portrait made in the field, the work is most likely a studio piece: a model posed in Paris wearing textiles and costume elements the artist had collected on his journeys.\n\nA pupil of Paul Delaroche, Gérôme travelled repeatedly to Egypt and the Near East and became one of the most influential teachers at the École des Beaux-Arts. His meticulous, polished finish lends his Eastern subjects an air of documentary truth, yet his compositions were assembled and staged. Scholars of Orientalism read such works both as feats of technical virtuosity and as European constructions of the East, shaped by the expectations of Parisian audiences.\n\nThe painting is in the collection of The Metropolitan Museum of Art, New York.\n\nSource: The Metropolitan Museum of Art\n\n#Orientalism #JeanLeonGerome #BashiBazouk #OttomanHistory #ArtHistory #MetMuseum #19thCenturyArt #AcademicArt #OilPainting #IlmSanat",
+    "baslik": "Gérôme's Bashi-Bazouk: Silk, Staging and Myth",
+    "plan": {
+      "baslik": "Gérôme's **Bashi-Bazouk**: Silk, **Staging** and Myth",
+      "hook_satirlar": [
+        "An Ottoman soldier's name,",
+        "a Paris studio,",
+        "and dazzling **silk**."
+      ],
+      "cumleler": [
+        "One canvas joins an Ottoman soldier's name, a Paris studio and dazzling silk.",
+        "This is Bashi-Bazouk, painted by Jean-Léon Gérôme around 1868 to 1869.",
+        "Bashi-bazouks were irregular troops serving the Ottoman army.",
+        "Yet this sitter most likely posed in Paris, dressed in textiles the artist brought home from his travels.",
+        "Look at the headdress: every fold and stripe is rendered with near-photographic polish.",
+        "Born in Vesoul in 1824, Gérôme trained under Paul Delaroche and journeyed repeatedly to Egypt and the Near East.",
+        "He became an influential teacher at the École des Beaux-Arts.",
+        "His precision feels documentary, but his scenes were carefully staged.",
+        "Today the painting belongs to the Metropolitan Museum of Art."
+      ],
+      "odaklar": [
+        {
+          "cumle": 0,
+          "odak": "genel"
+        },
+        {
+          "cumle": 2,
+          "odak": "orta"
+        },
+        {
+          "cumle": 4,
+          "odak": "sol_ust"
+        },
+        {
+          "cumle": 5,
+          "odak": "sag_ust"
+        },
+        {
+          "cumle": 7,
+          "odak": "sol_alt"
+        },
+        {
+          "cumle": 8,
+          "odak": "genel"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "kartlar",
+          "cumle": 1,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "GÉRÔME",
+              "unvan": "French academic painter",
+              "cumle": 1
+            },
+            {
+              "ulke": "BASHI-BAZOUKS",
+              "unvan": "Irregular Ottoman troops",
+              "cumle": 2
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "damga",
+          "cumle": 5,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "JEAN-LÉON\nGÉRÔME",
+          "alt": "Vesoul 1824 – Paris 1904"
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 7,
+          "satirlar": [
+            "Looks like a **document**",
+            "but carefully staged"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "damga",
+          "cumle": 8,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "THE MET\nNEW YORK",
+          "alt": "Oil on canvas, ca. 1868–69"
+        }
+      ],
+      "aciklama": "Gérôme's Bashi-Bazouk: Silk, Staging and Myth\n\nJean-Léon Gérôme (Vesoul 1824 – Paris 1904) painted Bashi-Bazouk around 1868–69. The title refers to the bashi-bazouks, irregular troops who served the Ottoman army. Rather than a portrait made in the field, the work is most likely a studio piece: a model posed in Paris wearing textiles and costume elements the artist had collected on his journeys.\n\nA pupil of Paul Delaroche, Gérôme travelled repeatedly to Egypt and the Near East and became one of the most influential teachers at the École des Beaux-Arts. His meticulous, polished finish lends his Eastern subjects an air of documentary truth, yet his compositions were assembled and staged. Scholars of Orientalism read such works both as feats of technical virtuosity and as European constructions of the East, shaped by the expectations of Parisian audiences.\n\nThe painting is in the collection of The Metropolitan Museum of Art, New York.\n\nSource: The Metropolitan Museum of Art\n\n#Orientalism #JeanLeonGerome #BashiBazouk #OttomanHistory #ArtHistory #MetMuseum #19thCenturyArt #AcademicArt #OilPainting #IlmSanat",
+      "etiket": "ORIENTALIST ART",
+      "tur": "tablo",
+      "eser": {
+        "baslik": "Bashi-Bazouk",
+        "ressam": "Jean-Léon Gérôme",
+        "ressamBilgi": "French, Vesoul 1824–1904 Paris",
+        "tarih": "ca. 1868–69",
+        "teknik": "Oil on canvas",
+        "gorsel": "https://images.metmuseum.org/CRDImages/ep/original/DP331532.jpg",
+        "link": "https://www.metmuseum.org/art/collection/search/651837",
+        "kaynak": "The Metropolitan Museum of Art"
+      },
+      "kaynaklar": [
+        {
+          "ad": "The Metropolitan Museum of Art",
+          "baslik": "Bashi-Bazouk",
+          "link": "https://www.metmuseum.org/art/collection/search/651837"
+        }
+      ]
+    },
+    "sonuc": "📸 Instagram: https://www.instagram.com/reel/DhKo2y0zMrC/\n\n🎵 TikTok taslağı: gelen kutuna gönderildi — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
+    "tiktokTamam": true
+  },
+  "2026-12-20_1400_analiz": {
+    "zaman": "2026-12-20T13:00:00.000Z",
+    "tur": "analiz",
+    "durum": "onay_bekliyor",
+    "guncelleme": "2026-12-20T10:10:10.544Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-20_1400_analiz/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1CR73-OOgkj07cyPn8RfJo4fGWKGN97lL&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-20_1400_analiz/kapak_kucuk.jpg",
+    "aciklama": "Middle East: A Shared Word, No Shared Order\n\nIn an opinion piece for SETA dated 15 December 2026, Murat Yeşiltaş argues that debate on the Middle East's security architecture now revolves around one phrase, \"regional ownership\", repeated by ministers, intelligence chiefs, academics and think tanks alike. The driver, he writes, is that the order supplied, or imposed, by outside powers for many years is no longer working. A security order built from within, however, depends on regional cooperation, trust and shared responsibility.\n\nWriting a day later, Kadir Üstün describes a United States trying to adjust its traditional role as order-builder while unsure how to do so, and cautions that a shift from unipolarity to multipolarity will not by itself resolve rising global uncertainty. The concept was examined in detail with international experts at the two-day Istanbul Regional Security Forum, organised by the SETA Foundation with support from the Directorate of Communications.\n\nAs one sign of regional initiative, streets in Islamabad were decorated with Turkish, Pakistani and Saudi flags to highlight cooperation under the Mecca Joint Defence Agreement.\n\nSource: SETA (Murat Yeşiltaş; Kadir Üstün), Anadolu Agency\n\n#MiddleEast #RegionalOwnership #Geopolitics #SecurityArchitecture #Turkiye #Pakistan #SaudiArabia #SETA #ForeignPolicy #IlmSanat",
+    "baslik": "Middle East: A Shared Word, No Shared Order",
+    "plan": {
+      "etiket": "ANALYSIS",
+      "baslik": "Middle East: A **Shared Word**, No **Shared Order**",
+      "hook_satirlar": [
+        "The Middle East shares",
+        "a word for security,",
+        "but not an **order**"
+      ],
+      "cumleler": [
+        "The Middle East now shares a word for security, but not an order.",
+        "The word is regional ownership.",
+        "Ministers, spy chiefs and think tanks repeat it at every forum.",
+        "SETA's Murat Yeşiltaş says the order outside powers imposed for years has stopped working.",
+        "Kadir Üstün sees Washington unsure how to realign its order-building role.",
+        "Multipolarity alone, he warns, will not cure global uncertainty.",
+        "In Islamabad, Turkish, Pakistani and Saudi flags marked cooperation under the Mecca Joint Defence Agreement.",
+        "Yet an order built from within needs trust, cooperation and shared responsibility."
+      ],
+      "sahneler": [
+        {
+          "cumle": 0,
+          "gorsel_prompt": "19th-century academic oil painting, merchant sailing ships and steamers lying at anchor in a narrow strait at dusk, arid mountains on the horizon, dark desaturated navy and muted brass tones, dramatic chiaroscuro, cinematic vertical composition, visible brushstrokes, no text",
+          "hareket_prompt": "slow push-in across the anchored ships, faint mist drifting over the water, soft flicker of evening light"
+        },
+        {
+          "cumle": 1,
+          "gorsel_prompt": "antique copperplate engraving style map of the Middle East on aged parchment, brass compass and dividers resting on it, candlelight, navy and muted brass palette, dramatic chiaroscuro, no letters or text",
+          "hareket_prompt": "gentle top-down drift across the map, candle flame flickering softly"
+        },
+        {
+          "cumle": 3,
+          "gorsel_prompt": "19th-century oil painting of a grand empty council hall with a long table and vacant chairs, distant foreign warships seen through tall arched windows, dark navy shadows and brass highlights, chiaroscuro, visible brushstrokes, no people's faces, no text",
+          "hareket_prompt": "slow dolly forward along the table toward the windows, dust motes drifting in the light"
+        },
+        {
+          "cumle": 4,
+          "gorsel_prompt": "academic oil painting of a large ornate ship's wheel on a darkened deck under stormy clouds, uncertain horizon, desaturated navy and muted brass tones, dramatic chiaroscuro, cinematic composition, no text",
+          "hareket_prompt": "slow orbit around the wheel, clouds rolling gently overhead"
+        },
+        {
+          "cumle": 6,
+          "gorsel_prompt": "19th-century oil painting of a wide city avenue at twilight hung with rows of plain coloured banners without symbols or text, silhouetted pedestrians far away, navy and brass palette, chiaroscuro, visible brushstrokes",
+          "hareket_prompt": "slow push-in down the avenue, banners stirring softly in a light breeze"
+        },
+        {
+          "cumle": 7,
+          "gorsel_prompt": "symbolic academic oil painting of several hands of silhouetted figures laying stones together to build an arch in a desert at dawn, faces unseen, muted brass light against dark navy sky, dramatic chiaroscuro, no text",
+          "hareket_prompt": "slow pull-back revealing the arch, warm dawn light gradually brightening"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "buyuk",
+          "cumle": 1,
+          "satirlar": [
+            "REGIONAL",
+            "**OWNERSHIP**"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "kartlar",
+          "cumle": 3,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "MURAT YEŞİLTAŞ",
+              "unvan": "SETA — imposed outside order no longer works",
+              "cumle": 3
+            },
+            {
+              "ulke": "KADİR ÜSTÜN",
+              "unvan": "SETA — US unsure how to realign its role",
+              "cumle": 4
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "damga",
+          "cumle": 6,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "MECCA JOINT\nDEFENCE AGREEMENT",
+          "alt": "Türkiye · Pakistan · Saudi Arabia"
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 7,
+          "satirlar": [
+            "An order built from within",
+            "needs **trust**"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        }
+      ],
+      "aciklama": "Middle East: A Shared Word, No Shared Order\n\nIn an opinion piece for SETA dated 15 December 2026, Murat Yeşiltaş argues that debate on the Middle East's security architecture now revolves around one phrase, \"regional ownership\", repeated by ministers, intelligence chiefs, academics and think tanks alike. The driver, he writes, is that the order supplied, or imposed, by outside powers for many years is no longer working. A security order built from within, however, depends on regional cooperation, trust and shared responsibility.\n\nWriting a day later, Kadir Üstün describes a United States trying to adjust its traditional role as order-builder while unsure how to do so, and cautions that a shift from unipolarity to multipolarity will not by itself resolve rising global uncertainty. The concept was examined in detail with international experts at the two-day Istanbul Regional Security Forum, organised by the SETA Foundation with support from the Directorate of Communications.\n\nAs one sign of regional initiative, streets in Islamabad were decorated with Turkish, Pakistani and Saudi flags to highlight cooperation under the Mecca Joint Defence Agreement.\n\nSource: SETA (Murat Yeşiltaş; Kadir Üstün), Anadolu Agency\n\n#MiddleEast #RegionalOwnership #Geopolitics #SecurityArchitecture #Turkiye #Pakistan #SaudiArabia #SETA #ForeignPolicy #IlmSanat",
+      "tur": "analiz",
+      "kaynaklar": [
+        {
+          "ad": "SETA",
+          "baslik": "Middle East Has a Shared Word, Not a Shared Order",
+          "link": "https://www.setav.org/en/middle-east-has-a-shared-word-not-a-shared-order"
+        },
+        {
+          "ad": "SETA",
+          "baslik": "The Concept of “Regional Ownership” as a Remedy for Global Crises",
+          "link": "https://www.setav.org/en/the-concept-of-regional-ownership-as-a-remedy-for-global-crises"
+        },
+        {
+          "ad": "SETA",
+          "baslik": "Küresel Krizlere Çare Olarak ’Bölgesel Sahiplenme’ Kavramı",
+          "link": "https://www.setav.org/kuresel-krizlere-care-olarak-bolgesel-sahiplenme-kavrami"
+        }
+      ]
+    }
   }
 }
