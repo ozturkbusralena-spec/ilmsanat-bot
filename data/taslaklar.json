@@ -14054,5 +14054,144 @@
     },
     "sonuc": "📸 Instagram: https://www.instagram.com/reel/DhM_7e6u-Ol/\n\n🎵 TikTok taslağı: gelen kutuna gönderildi — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
     "tiktokTamam": true
+  },
+  "2026-12-21_1400_analiz": {
+    "zaman": "2026-12-21T13:00:00.000Z",
+    "tur": "analiz",
+    "durum": "kacirildi",
+    "guncelleme": "2026-12-21T16:54:27.009Z"
+  },
+  "2026-12-21_1800_haber": {
+    "zaman": "2026-12-21T17:00:00.000Z",
+    "tur": "haber",
+    "durum": "paylasildi",
+    "guncelleme": "2026-12-21T17:09:08.637Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-21_1800_haber/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=15WJ8guUEGgyRh1cDwXlqZ4J9aS4DHwlj&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-21_1800_haber/kapak_kucuk.jpg",
+    "aciklama": "Netanyahu claims cancelled Iran strike, Eisenkot's party denies\n\nFormer Israeli prime minister Benjamin Netanyahu, who lost power to Gadi Eisenkot in a parliamentary vote on December 10, told reporters in the Knesset that he had ordered a large-scale attack on Iran about a dozen days earlier, and that the new government called it off. He accused Eisenkot and new Defence Minister Avigdor Liberman of acting in haste, and urged a strike on Iran with or without US support.\n\nEisenkot's party rejected the allegation, saying all heads of the security establishment could testify that no strike preparations were cancelled, and accused Netanyahu of exploiting state security for personal ends. Liberman said he had checked with US officials and that no attack plan was under way.\n\nThe dispute comes on the eve of Eisenkot's first meeting with President Donald Trump. Eisenkot pledged to prevent Iran from obtaining nuclear or unconventional weapons, while suggesting that Netanyahu's goal of overthrowing Iran's government is unrealistic.\n\nSource: Al Jazeera, TRT World, Middle East Eye\n\n#Israel #Iran #Netanyahu #Eisenkot #Liberman #MiddleEast #Geopolitics #Knesset #WorldNews #IlmSanat",
+    "baslik": "Netanyahu claims cancelled Iran strike, Eisenkot's party denies",
+    "plan": {
+      "etiket": "KEY DEVELOPMENT",
+      "baslik": "Netanyahu claims **cancelled Iran strike**, Eisenkot's party **denies**",
+      "hook_satirlar": [
+        "Israel's ousted leader",
+        "says he ordered a **strike**",
+        "on Iran"
+      ],
+      "cumleler": [
+        "Israel's ousted leader says he ordered a major strike on Iran, then lost power before it happened.",
+        "Benjamin Netanyahu was voted out by parliament on December 10, replaced by Gadi Eisenkot.",
+        "He claims the new government called the attack off.",
+        "Now he says Israel must strike Iran, with or without Washington.",
+        "Eisenkot's party calls the claim a lie, insisting no strike was cancelled.",
+        "Defence Minister Avigdor Liberman says US officials confirmed no attack plan was under way.",
+        "Eisenkot, about to meet Trump, vows Iran will never get nuclear weapons, but calls regime change unrealistic."
+      ],
+      "sahneler": [
+        {
+          "cumle": 0,
+          "gorsel_prompt": "19th-century academic oil painting, a dimly lit war council chamber with a large antique map of Persia spread across a heavy oak table, brass compass and candle, empty high-backed chair, dark desaturated navy and muted brass tones, dramatic chiaroscuro, cinematic composition, visible brushstrokes, no text",
+          "hareket_prompt": "slow push-in toward the map, candle flame flickering gently"
+        },
+        {
+          "cumle": 1,
+          "gorsel_prompt": "19th-century academic oil painting of a grand parliamentary hall at dusk, rows of empty benches, tall windows casting long shafts of light, distant silhouettes of figures leaving, dark navy and muted brass palette, dramatic chiaroscuro, visible brushstrokes, no text",
+          "hareket_prompt": "slow lateral drift across the benches, dust motes floating in the light"
+        },
+        {
+          "cumle": 3,
+          "gorsel_prompt": "copperplate engraving style antique map of the Middle East from the Mediterranean to the Persian Gulf, aged parchment tinted in navy and brass, faint compass rose, dramatic vignette shading, no letters or text",
+          "hareket_prompt": "slow push-in from the Mediterranean toward Persia, subtle shadow drift"
+        },
+        {
+          "cumle": 4,
+          "gorsel_prompt": "19th-century academic oil painting, a sealed military order envelope on a desk beside an extinguished candle with rising smoke, silhouette of a figure at a window, dark desaturated navy and brass tones, strong chiaroscuro, visible brushstrokes, no text",
+          "hareket_prompt": "gentle push-in, thin smoke curling slowly upward"
+        },
+        {
+          "cumle": 5,
+          "gorsel_prompt": "19th-century oil painting of a telegraph office at night, brass telegraph apparatus and coiled wires under a single lamp, ocean beyond a window suggesting distant contact across the sea, dark navy and muted brass palette, chiaroscuro, visible brushstrokes, no text",
+          "hareket_prompt": "slow drift toward the apparatus, lamp light flickering softly"
+        },
+        {
+          "cumle": 6,
+          "gorsel_prompt": "19th-century academic oil painting of a lone silhouette standing on a harbour pier before a steamship at dawn, heavy clouds over a dark sea, navy and muted brass tones, dramatic chiaroscuro, cinematic composition, visible brushstrokes, no text",
+          "hareket_prompt": "slow push-in, clouds drifting and mist rolling over the water"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "kartlar",
+          "cumle": 1,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "NETANYAHU",
+              "unvan": "Former PM, voted out Dec 10",
+              "cumle": 1
+            },
+            {
+              "ulke": "EISENKOT",
+              "unvan": "New Prime Minister, retired general",
+              "cumle": 1
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 3,
+          "satirlar": [
+            "Strike Iran",
+            "with or without **Washington**"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "damga",
+          "cumle": 4,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "CLAIM\nDENIED",
+          "alt": "Eisenkot's party"
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 6,
+          "satirlar": [
+            "No **nuclear** Iran",
+            "Regime change: unrealistic"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        }
+      ],
+      "aciklama": "Netanyahu claims cancelled Iran strike, Eisenkot's party denies\n\nFormer Israeli prime minister Benjamin Netanyahu, who lost power to Gadi Eisenkot in a parliamentary vote on December 10, told reporters in the Knesset that he had ordered a large-scale attack on Iran about a dozen days earlier, and that the new government called it off. He accused Eisenkot and new Defence Minister Avigdor Liberman of acting in haste, and urged a strike on Iran with or without US support.\n\nEisenkot's party rejected the allegation, saying all heads of the security establishment could testify that no strike preparations were cancelled, and accused Netanyahu of exploiting state security for personal ends. Liberman said he had checked with US officials and that no attack plan was under way.\n\nThe dispute comes on the eve of Eisenkot's first meeting with President Donald Trump. Eisenkot pledged to prevent Iran from obtaining nuclear or unconventional weapons, while suggesting that Netanyahu's goal of overthrowing Iran's government is unrealistic.\n\nSource: Al Jazeera, TRT World, Middle East Eye\n\n#Israel #Iran #Netanyahu #Eisenkot #Liberman #MiddleEast #Geopolitics #Knesset #WorldNews #IlmSanat",
+      "tur": "haber",
+      "kaynaklar": [
+        {
+          "ad": "Al Jazeera",
+          "baslik": "Netanyahu says Israel must strike Iran ‘with or without the US’",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/netanyahu-says-israel-must-strike-iran-with-or-without-the"
+        },
+        {
+          "ad": "TRT World",
+          "baslik": "TRT World - &#x27;He lies as naturally as he breathes&#x27;: Eisenkot’s party rejects Netanyahu’s Iran strike claim",
+          "link": "https://www.trtworld.com/article/25447fc20cea"
+        },
+        {
+          "ad": "Middle East Eye",
+          "baslik": "Eisenkot: We will not allow Iran to have nuclear weapon",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-we-will-not-allow-iran-have-nuclear-weapon"
+        }
+      ]
+    },
+    "sonuc": "📸 Instagram: https://www.instagram.com/reel/DhN-owegaqe/\n\n🎵 TikTok taslağı: gelen kutuna gönderildi — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
+    "tiktokTamam": true
   }
 }
