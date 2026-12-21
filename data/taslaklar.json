@@ -13931,5 +13931,128 @@
     },
     "sonuc": "📸 Instagram: https://www.instagram.com/reel/DhLY6z7vQ_F/\n\n🎵 TikTok taslağı: gelen kutuna gönderildi — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
     "tiktokTamam": true
+  },
+  "2026-12-21_0900_haber": {
+    "zaman": "2026-12-21T08:00:00.000Z",
+    "tur": "haber",
+    "durum": "paylasildi",
+    "guncelleme": "2026-12-21T08:01:00.411Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-21_0900_haber/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1gQo2qjL7lxHNS_I6vc3iEq50Y3WYWfEx&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-21_0900_haber/kapak_kucuk.jpg",
+    "aciklama": "Truck blast kills two near Tehran\n\nTwo men linked to Iran's technology industry were killed outside Tehran when a truck exploded next to their vehicle. Iranian officials have described the incident as a 'targeted assassination' and say they are investigating.\n\nIsrael is suspected of being behind the attack, which comes amid the wider US-Israel war on Iran.\n\nSource: Al Jazeera\n\n#Iran #Tehran #Israel #MiddleEast #Assassination #Geopolitics #BreakingNews #WorldNews #IlmSanat",
+    "baslik": "Truck blast kills two near Tehran",
+    "plan": {
+      "etiket": "KEY DEVELOPMENT",
+      "baslik": "**Truck blast** kills two near **Tehran**",
+      "hook_satirlar": [
+        "Two Iranian tech figures",
+        "killed in a **blast**",
+        "outside Tehran"
+      ],
+      "cumleler": [
+        "Two men linked to Iran's technology industry have been killed in an explosion outside Tehran.",
+        "A truck blew up right beside the vehicle carrying them.",
+        "Iranian officials are calling it a targeted assassination.",
+        "They have opened an investigation into who was behind it.",
+        "Suspicion is falling on Israel.",
+        "The attack comes as Iran is locked in a wider war with the United States and Israel.",
+        "It deepens fears over the safety of the country's technical experts."
+      ],
+      "sahneler": [
+        {
+          "cumle": 0,
+          "gorsel_prompt": "19th-century academic oil painting of a desolate highway on the outskirts of a Persian city at dusk, distant domes and mountains of Tehran on the horizon, a plume of dark smoke rising from the road, dark desaturated navy and muted brass tones, dramatic chiaroscuro, cinematic wide composition, visible brushstrokes, no people, no text",
+          "hareket_prompt": "Slow push-in toward the rising smoke, gentle drift of haze across the horizon"
+        },
+        {
+          "cumle": 1,
+          "gorsel_prompt": "Oil painting of a heavy cargo truck silhouette beside a small dark sedan on an empty roadside, glowing embers and drifting smoke between them, night scene lit by a single orange glow, navy and brass palette, strong chiaroscuro, visible brushstrokes, no faces, no blood, no text",
+          "hareket_prompt": "Slow lateral drift past the vehicles, embers flickering softly, smoke curling upward"
+        },
+        {
+          "cumle": 2,
+          "gorsel_prompt": "Copperplate engraving style interior of a dim government chamber in Tehran, long table with sealed documents and an oil lamp, tall arched window with Persian lattice, muted navy and brass tones, dramatic shadows, cinematic composition, no people's faces, no text",
+          "hareket_prompt": "Gentle push-in on the table, lamp light flickering slowly"
+        },
+        {
+          "cumle": 3,
+          "gorsel_prompt": "Academic oil painting of investigators' silhouettes with lanterns examining twisted metal debris on a roadside at night, mist low on the ground, dark navy and muted brass palette, chiaroscuro, visible brushstrokes, figures seen from behind, no text",
+          "hareket_prompt": "Slow drift forward, lantern light flickering, mist moving gently"
+        },
+        {
+          "cumle": 4,
+          "gorsel_prompt": "Antique engraved map of the eastern Mediterranean and Persia, a brass compass and a shadowed line stretching from the Levant coast toward Tehran, aged parchment in navy and brass tones, dramatic side lighting, no legible text or letters",
+          "hareket_prompt": "Slow pan along the map from west to east, soft light shifting across the parchment"
+        },
+        {
+          "cumle": 5,
+          "gorsel_prompt": "19th-century oil painting of a stormy sky over a Persian city skyline at night, distant warships silhouetted on a dark sea and faint flashes on the horizon, navy and muted brass tones, dramatic chiaroscuro, cinematic composition, visible brushstrokes, no text",
+          "hareket_prompt": "Slow push-in, storm clouds drifting, distant light flickering faintly"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "buyuk",
+          "cumle": 1,
+          "satirlar": [
+            "A **truck** exploded",
+            "beside their vehicle"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "damga",
+          "cumle": 2,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "TARGETED\nASSASSINATION",
+          "alt": "Outside Tehran · Dec 2026"
+        },
+        {
+          "tur": "kartlar",
+          "cumle": 3,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "IRAN",
+              "unvan": "Investigating the killings",
+              "cumle": 3
+            },
+            {
+              "ulke": "ISRAEL",
+              "unvan": "Suspected of the attack",
+              "cumle": 4
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 6,
+          "satirlar": [
+            "Iran's experts",
+            "under **threat**"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        }
+      ],
+      "aciklama": "Truck blast kills two near Tehran\n\nTwo men linked to Iran's technology industry were killed outside Tehran when a truck exploded next to their vehicle. Iranian officials have described the incident as a 'targeted assassination' and say they are investigating.\n\nIsrael is suspected of being behind the attack, which comes amid the wider US-Israel war on Iran.\n\nSource: Al Jazeera\n\n#Iran #Tehran #Israel #MiddleEast #Assassination #Geopolitics #BreakingNews #WorldNews #IlmSanat",
+      "tur": "haber",
+      "kaynaklar": [
+        {
+          "ad": "Al Jazeera",
+          "baslik": "Israel suspected in Iranian scientist assassination",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination"
+        }
+      ]
+    },
+    "sonuc": "📸 Instagram: https://www.instagram.com/reel/DhM_7e6u-Ol/\n\n🎵 TikTok taslağı: gelen kutuna gönderildi — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
+    "tiktokTamam": true
   }
 }
