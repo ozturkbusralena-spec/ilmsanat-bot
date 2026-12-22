@@ -14324,5 +14324,131 @@
     },
     "sonuc": "📸 Instagram: https://www.instagram.com/reel/DhQHC6JMugT/\n\n🎵 TikTok taslağı: gelen kutuna gönderildi — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
     "tiktokTamam": true
+  },
+  "2026-12-22_1800_haber": {
+    "zaman": "2026-12-22T17:00:00.000Z",
+    "tur": "haber",
+    "durum": "paylasildi",
+    "guncelleme": "2026-12-22T18:18:37.713Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-22_1800_haber/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=17wBj2KBVy2hmOy8RZJMBd8vVAvncgMqt&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-22_1800_haber/kapak_kucuk.jpg",
+    "aciklama": "Drone strike in Iraq kills three Iranians\n\nA drone strike on Monday left a vehicle on a highway in Iraq's Dhi Qar province a burning wreck, killing four people, three of them Iranian nationals. Iraqi officials told the Associated Press the dead were a Kataib Hezbollah commander and three advisers linked to the Islamic Revolutionary Guard Corps. The driver reportedly survived.\n\nNo one has officially claimed responsibility, and Washington has issued no statement, but US officials told Axios the American military carried out the strike. Iran's Foreign Ministry called it a terrorist attack, and Mohammad Mokhber, an adviser to Supreme Leader Mojtaba Khamenei, told Iraq's ambassador in Tehran that Iran would respond decisively.\n\nIraqi Prime Minister Ali al-Zaidi condemned the attack as a flagrant violation of international law and ordered an investigation. The strike comes as his government pushes Iran-backed groups, including Kataib Hezbollah, to disarm and come under state control.\n\nSource: Anadolu Agency, Al Jazeera, Middle East Eye\n\n#Iraq #Iran #DhiQar #KataibHezbollah #IRGC #MiddleEast #Geopolitics #Baghdad #News #IlmSanat",
+    "baslik": "Drone strike in Iraq kills three Iranians",
+    "plan": {
+      "etiket": "KEY DEVELOPMENT",
+      "baslik": "**Drone strike** in Iraq kills **three Iranians**",
+      "hook_satirlar": [
+        "A drone strike in southern Iraq",
+        "kills three Iranians",
+        "and drags Baghdad into the **crossfire**"
+      ],
+      "cumleler": [
+        "A drone strike in southern Iraq has killed three Iranians and dragged Baghdad back into the crossfire.",
+        "On Monday, a vehicle on a highway in Dhi Qar province was left a burning wreck, and four people died.",
+        "Iraqi officials said the dead included a Kataib Hezbollah commander and three advisers linked to Iran's Revolutionary Guard.",
+        "Washington has made no official statement, but US officials told Axios the American military carried out the strike.",
+        "Tehran calls it terrorism and vows a decisive response.",
+        "Iraq's prime minister ordered an investigation as he pushes Iran-backed groups to disarm."
+      ],
+      "sahneler": [
+        {
+          "cumle": 0,
+          "gorsel_prompt": "19th-century academic oil painting of a lonely desert highway in southern Mesopotamia at dusk, a small silhouette of a drone high in a stormy sky, dark desaturated navy and muted brass tones, dramatic chiaroscuro, cinematic composition, visible brushstrokes, no text",
+          "hareket_prompt": "Slow push-in toward the horizon, clouds drifting slowly, faint light flicker in the sky"
+        },
+        {
+          "cumle": 1,
+          "gorsel_prompt": "Academic oil painting of a burned-out vehicle on an empty desert road at night, embers and smoke rising, no people, palm silhouettes in the distance, dark navy and muted brass tones, dramatic chiaroscuro, visible brushstrokes, no text",
+          "hareket_prompt": "Gentle drift to the right, smoke rising slowly, soft ember glow flickering"
+        },
+        {
+          "cumle": 2,
+          "gorsel_prompt": "Antique copperplate engraving style map of Iraq and western Iran, the Euphrates and Tigris rivers, a glowing brass mark over the southern marshlands, dark navy and brass palette, no letters or text",
+          "hareket_prompt": "Slow push-in toward the southern region of the map, subtle light sweep across the paper"
+        },
+        {
+          "cumle": 3,
+          "gorsel_prompt": "19th-century oil painting of a darkened war room with a long table, a brass lamp casting chiaroscuro over scattered maps, silhouettes of officials in shadow, faces not visible, navy and muted brass tones, visible brushstrokes, no text",
+          "hareket_prompt": "Slow dolly forward along the table, lamplight gently flickering"
+        },
+        {
+          "cumle": 4,
+          "gorsel_prompt": "Academic oil painting of a grand Persian palace courtyard at twilight, tiled domes and arches under heavy storm clouds, solitary silhouette on a balcony, dark navy and muted brass tones, dramatic chiaroscuro, visible brushstrokes, no text",
+          "hareket_prompt": "Slow tilt up toward the domes, storm clouds moving slowly overhead"
+        },
+        {
+          "cumle": 5,
+          "gorsel_prompt": "19th-century oil painting of Baghdad along the Tigris at dawn, government buildings and minarets in mist, a quiet riverbank with stacked old rifles laid down, dark navy and brass tones, chiaroscuro, visible brushstrokes, no text",
+          "hareket_prompt": "Slow pull-back revealing the river, mist drifting across the water"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "damga",
+          "cumle": 1,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "DHI QAR\nDRONE STRIKE",
+          "alt": "4 killed, driver survived"
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 2,
+          "satirlar": [
+            "One Kataib Hezbollah commander",
+            "Three **IRGC**-linked advisers"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "kartlar",
+          "cumle": 3,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "USA",
+              "unvan": "Officials told Axios it carried out the strike",
+              "cumle": 3
+            },
+            {
+              "ulke": "IRAN",
+              "unvan": "Vows a decisive response",
+              "cumle": 4
+            },
+            {
+              "ulke": "IRAQ",
+              "unvan": "PM orders an investigation",
+              "cumle": 5
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        }
+      ],
+      "aciklama": "Drone strike in Iraq kills three Iranians\n\nA drone strike on Monday left a vehicle on a highway in Iraq's Dhi Qar province a burning wreck, killing four people, three of them Iranian nationals. Iraqi officials told the Associated Press the dead were a Kataib Hezbollah commander and three advisers linked to the Islamic Revolutionary Guard Corps. The driver reportedly survived.\n\nNo one has officially claimed responsibility, and Washington has issued no statement, but US officials told Axios the American military carried out the strike. Iran's Foreign Ministry called it a terrorist attack, and Mohammad Mokhber, an adviser to Supreme Leader Mojtaba Khamenei, told Iraq's ambassador in Tehran that Iran would respond decisively.\n\nIraqi Prime Minister Ali al-Zaidi condemned the attack as a flagrant violation of international law and ordered an investigation. The strike comes as his government pushes Iran-backed groups, including Kataib Hezbollah, to disarm and come under state control.\n\nSource: Anadolu Agency, Al Jazeera, Middle East Eye\n\n#Iraq #Iran #DhiQar #KataibHezbollah #IRGC #MiddleEast #Geopolitics #Baghdad #News #IlmSanat",
+      "tur": "haber",
+      "kaynaklar": [
+        {
+          "ad": "Anadolu Agency",
+          "baslik": "Iran vows ‘decisive’ response to deadly attack on its nationals in Iraq",
+          "link": "https://www.aa.com.tr/en/middle-east/iran-vows-decisive-response-to-deadly-attack-on-its-nationals-in-iraq/4167668"
+        },
+        {
+          "ad": "Al Jazeera",
+          "baslik": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
+          "link": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know"
+        },
+        {
+          "ad": "Middle East Eye",
+          "baslik": "Iran says attack that killed Iranians in Iraq will not go unanswered",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-attack-killed-iranians-iraq-will-not-go-unanswered"
+        }
+      ]
+    },
+    "sonuc": "📸 Instagram: https://www.instagram.com/reel/DhQrWY7PDkf/\n\n🎵 TikTok taslağı: gelen kutuna gönderildi — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
+    "tiktokTamam": true
   }
 }
