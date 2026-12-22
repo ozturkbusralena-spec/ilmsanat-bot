@@ -14193,5 +14193,136 @@
     },
     "sonuc": "📸 Instagram: https://www.instagram.com/reel/DhN-owegaqe/\n\n🎵 TikTok taslağı: gelen kutuna gönderildi — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
     "tiktokTamam": true
+  },
+  "2026-12-22_0900_haber": {
+    "zaman": "2026-12-22T08:00:00.000Z",
+    "tur": "haber",
+    "durum": "kacirildi",
+    "guncelleme": "2026-12-22T11:24:27.951Z"
+  },
+  "2026-12-22_1400_analiz": {
+    "zaman": "2026-12-22T13:00:00.000Z",
+    "tur": "analiz",
+    "durum": "paylasildi",
+    "guncelleme": "2026-12-22T13:01:20.674Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-22_1400_analiz/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1fOGIHkWMXg3C0GJJAKcoO1QF7VV7HC9b&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-22_1400_analiz/kapak_kucuk.jpg",
+    "aciklama": "Hormuz and the Colonial Past Behind It\n\nAn analysis published in Anadolu Agency's Analysis section, titled \"Remembering the colonial past in Hormuz\", argues that the Strait of Hormuz should not be read only through present-day tensions.\n\nThe piece invites readers to place the strait within its longer history of outside powers seeking control over its waters and trade, and to consider how that colonial memory continues to shape regional perceptions today.\n\nThe question, in this reading, is not only who controls Hormuz now, but who has claimed it before.\n\nSource: Anadolu Agency (AA Analiz)\n\n#Hormuz #StraitOfHormuz #Colonialism #Geopolitics #PersianGulf #MiddleEast #History #Analysis #AnadoluAgency #IlmSanat",
+    "baslik": "Hormuz and the Colonial Past Behind It",
+    "plan": {
+      "etiket": "ANALYSIS",
+      "baslik": "Hormuz and the **Colonial Past** Behind It",
+      "hook_satirlar": [
+        "Hormuz is not just",
+        "a shipping lane.",
+        "It is a **memory** of empire."
+      ],
+      "cumleler": [
+        "Hormuz is not just a shipping lane; it is a memory of empire.",
+        "An analysis published by Anadolu Agency asks readers to view the strait through its colonial past.",
+        "Its core argument is simple: the story of Hormuz did not begin with today's headlines.",
+        "For centuries, these narrow waters have drawn outside powers seeking control over trade.",
+        "That history, the piece suggests, still shapes how the region reads foreign pressure.",
+        "Remembering it changes the question.",
+        "It is not only who controls Hormuz now, but who has claimed it before.",
+        "To understand the strait, read two maps: the present one, and the colonial one beneath it."
+      ],
+      "sahneler": [
+        {
+          "cumle": 0,
+          "gorsel_prompt": "19th-century academic oil painting of a narrow strait at dusk, rocky arid coastlines on both sides, tall sailing ships silhouetted on dark water, dark desaturated navy and muted brass tones, dramatic chiaroscuro, cinematic vertical composition, visible brushstrokes, no text",
+          "hareket_prompt": "slow push-in toward the ships, faint mist drifting across the water, soft flicker of evening light"
+        },
+        {
+          "cumle": 1,
+          "gorsel_prompt": "antique copperplate engraving style map of a gulf and narrow strait spread on a wooden desk, brass compass and quill beside it, candlelight, dark navy and muted brass palette, dramatic chiaroscuro, no letters or text visible",
+          "hareket_prompt": "gentle overhead drift across the map, candle flame flickering softly"
+        },
+        {
+          "cumle": 3,
+          "gorsel_prompt": "19th-century oil painting of a coastal stone fortress overlooking a harbour, armed sailing warships anchored offshore, merchant dhows near the shore, stormy sky, dark navy and brass tones, chiaroscuro, visible brushstrokes, no text, no flags",
+          "hareket_prompt": "slow lateral drift along the fortress walls, clouds moving slowly overhead"
+        },
+        {
+          "cumle": 4,
+          "gorsel_prompt": "academic oil painting of silhouetted figures on a harbour quay watching distant foreign warships on the horizon, long shadows, muted brass sunset light over dark navy sea, cinematic composition, faces not visible, no text",
+          "hareket_prompt": "slow push-in past the silhouettes toward the horizon, light haze over the sea"
+        },
+        {
+          "cumle": 5,
+          "gorsel_prompt": "symbolic oil painting of an old weathered ship's anchor and rusted chain on a rocky shore beside calm dark water, dramatic chiaroscuro, dark navy and muted brass tones, visible brushstrokes, no text",
+          "hareket_prompt": "very slow push-in on the anchor, gentle mist rolling over the rocks"
+        },
+        {
+          "cumle": 7,
+          "gorsel_prompt": "two antique maps layered on top of each other on a dark table, one faded and yellowed beneath a newer one, showing a narrow strait coastline, brass magnifying glass, candlelit chiaroscuro, navy and brass palette, no letters or text",
+          "hareket_prompt": "slow pull-back revealing both maps, candlelight gently flickering"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "kartlar",
+          "cumle": 1,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "ANADOLU AGENCY",
+              "unvan": "Publisher of the analysis",
+              "cumle": 1
+            },
+            {
+              "ulke": "STRAIT OF HORMUZ",
+              "unvan": "Read through its colonial past",
+              "cumle": 3
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 2,
+          "satirlar": [
+            "Today's tensions",
+            "did not begin **today**"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "damga",
+          "cumle": 4,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "COLONIAL\nMEMORY",
+          "alt": "Still shaping the region"
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 7,
+          "satirlar": [
+            "Two maps:",
+            "the present one",
+            "and the **colonial** one beneath"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        }
+      ],
+      "aciklama": "Hormuz and the Colonial Past Behind It\n\nAn analysis published in Anadolu Agency's Analysis section, titled \"Remembering the colonial past in Hormuz\", argues that the Strait of Hormuz should not be read only through present-day tensions.\n\nThe piece invites readers to place the strait within its longer history of outside powers seeking control over its waters and trade, and to consider how that colonial memory continues to shape regional perceptions today.\n\nThe question, in this reading, is not only who controls Hormuz now, but who has claimed it before.\n\nSource: Anadolu Agency (AA Analiz)\n\n#Hormuz #StraitOfHormuz #Colonialism #Geopolitics #PersianGulf #MiddleEast #History #Analysis #AnadoluAgency #IlmSanat",
+      "tur": "analiz",
+      "kaynaklar": [
+        {
+          "ad": "Anadolu Ajansı Analiz",
+          "baslik": "Hürmüz'de kolonyal geçmişi hatırlamak",
+          "link": "https://www.aa.com.tr/tr/analiz/hurmuzde-kolonyal-gecmisi-hatirlamak/4165794"
+        }
+      ]
+    },
+    "sonuc": "📸 Instagram: https://www.instagram.com/reel/DhQHC6JMugT/\n\n🎵 TikTok taslağı: gelen kutuna gönderildi — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
+    "tiktokTamam": true
   }
 }
