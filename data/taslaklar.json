@@ -14456,5 +14456,141 @@
     "tur": "haber",
     "durum": "kacirildi",
     "guncelleme": "2026-12-23T09:49:29.922Z"
+  },
+  "2026-12-23_1400_analiz": {
+    "zaman": "2026-12-23T13:00:00.000Z",
+    "tur": "analiz",
+    "durum": "kacirildi",
+    "guncelleme": "2026-12-23T16:54:19.692Z"
+  },
+  "2026-12-23_1800_haber": {
+    "zaman": "2026-12-23T17:00:00.000Z",
+    "tur": "haber",
+    "durum": "paylasildi",
+    "guncelleme": "2026-12-23T17:07:03.441Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-23_1800_haber/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1PcOlju2PR8dBCXqX2DK9AljgKQ46qz2F&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-23_1800_haber/kapak_kucuk.jpg",
+    "aciklama": "Seven ships hit mines near Hormuz\n\nIran's army says six oil tankers struck sea mines and caught fire in waters east of the Strait of Hormuz and west of the Gulf of Oman since Tuesday night. According to a statement carried by Fars News Agency, three of them had switched off their identification and positioning systems and disregarded Iran's passage requirements. Earlier on Wednesday, the Islamic Revolutionary Guard Corps said two tankers had exploded after hitting naval mines.\n\nLater, the IRGC navy said a 'non-compliant' vessel carrying natural gas struck a mine at the eastern end of the strait, near the entrance to the Gulf of Oman, at 2:27 pm local time. The statement, carried by Tasnim, gave no name, nationality, casualty figures or damage assessment, and urged shipowners to take its warnings seriously.\n\nIran restricted maritime traffic through Hormuz after war broke out with the US and Israel in February. The waterway reopened in June under a Washington-Tehran understanding, then closed again on July 8 after US attacks resumed. Washington imposed a naval blockade on Iranian ports in April and reinstated it in July.\n\nSource: Anadolu Agency, Middle East Eye\n\n#StraitOfHormuz #Iran #IRGC #GulfOfOman #OilTankers #NavalMines #MiddleEast #Geopolitics #ShippingSecurity #IlmSanat",
+    "baslik": "Seven ships hit mines near Hormuz",
+    "plan": {
+      "etiket": "ESCALATION",
+      "baslik": "**Seven ships** hit mines near **Hormuz**",
+      "hook_satirlar": [
+        "Iran says seven ships",
+        "hit **mines** and burned",
+        "near Hormuz since Tuesday"
+      ],
+      "cumleler": [
+        "Iran says seven ships have hit mines and burned near Hormuz since Tuesday night.",
+        "Six were oil tankers, struck between the strait and the Gulf of Oman.",
+        "Tehran claims three had switched off tracking and ignored its passage rules.",
+        "Then a gas carrier hit a mine at the strait's eastern entrance.",
+        "The Revolutionary Guard navy called it non-compliant, revealing no name or casualties.",
+        "Iran restricted the strait after war with the US and Israel began in February.",
+        "It closed again on July 8, as US strikes resumed and Washington's blockade returned."
+      ],
+      "sahneler": [
+        {
+          "cumle": 0,
+          "gorsel_prompt": "19th-century academic oil painting of a narrow strait at dusk, distant oil tankers burning on dark water, plumes of smoke against a navy sky, muted brass highlights from the flames, dramatic chiaroscuro, cinematic wide composition, visible brushstrokes, no text",
+          "hareket_prompt": "Slow push-in toward the burning ships, smoke drifting gently, soft flicker of firelight on the water"
+        },
+        {
+          "cumle": 1,
+          "gorsel_prompt": "Antique copperplate engraving style map of the Strait of Hormuz and Gulf of Oman, coastlines in muted brass ink on dark navy paper, small ship silhouettes scattered at the eastern mouth, dramatic vignette lighting, no letters or labels",
+          "hareket_prompt": "Gentle drift across the map from west to east, subtle light sweep over the coastline"
+        },
+        {
+          "cumle": 2,
+          "gorsel_prompt": "Academic oil painting of a large tanker sailing in darkness with all lights extinguished, silhouetted against a faint moonlit sea, navy and brass palette, deep chiaroscuro, visible brushstrokes, no text",
+          "hareket_prompt": "Slow lateral drift alongside the dark tanker, faint mist rolling over the water"
+        },
+        {
+          "cumle": 3,
+          "gorsel_prompt": "19th-century oil painting of a spherical naval mine floating just beneath calm dark water, a gas carrier silhouette approaching in the hazy distance, muted brass and navy tones, dramatic low light, visible brushstrokes, no text",
+          "hareket_prompt": "Slow push-in toward the mine, gentle ripples, haze shifting in the background"
+        },
+        {
+          "cumle": 5,
+          "gorsel_prompt": "Academic oil painting of a coastal fortress overlooking a strait, patrol boats silhouetted below, stormy navy sky with brass-tinted clouds, chiaroscuro, cinematic composition, visible brushstrokes, no flags or text",
+          "hareket_prompt": "Slow upward tilt from the boats to the fortress, clouds drifting slowly"
+        },
+        {
+          "cumle": 6,
+          "gorsel_prompt": "19th-century oil painting of a line of warship silhouettes blockading a harbour entrance at twilight, still dark water, muted brass glow on the horizon, dramatic chiaroscuro, visible brushstrokes, no flags or text",
+          "hareket_prompt": "Slow pull-back revealing the line of ships, light mist drifting across the water"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "damga",
+          "cumle": 1,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "6 OIL\nTANKERS",
+          "alt": "Since Tuesday night"
+        },
+        {
+          "tur": "kartlar",
+          "cumle": 2,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "IRANIAN ARMY",
+              "unvan": "Reports six tankers hit mines",
+              "cumle": 2
+            },
+            {
+              "ulke": "IRGC NAVY",
+              "unvan": "Reports gas carrier hit, 2:27 pm",
+              "cumle": 4
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "damga",
+          "cumle": 3,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "GAS CARRIER\nHIT",
+          "alt": "Eastern entrance, Gulf of Oman"
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 6,
+          "satirlar": [
+            "Strait **closed** again",
+            "since July 8"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        }
+      ],
+      "aciklama": "Seven ships hit mines near Hormuz\n\nIran's army says six oil tankers struck sea mines and caught fire in waters east of the Strait of Hormuz and west of the Gulf of Oman since Tuesday night. According to a statement carried by Fars News Agency, three of them had switched off their identification and positioning systems and disregarded Iran's passage requirements. Earlier on Wednesday, the Islamic Revolutionary Guard Corps said two tankers had exploded after hitting naval mines.\n\nLater, the IRGC navy said a 'non-compliant' vessel carrying natural gas struck a mine at the eastern end of the strait, near the entrance to the Gulf of Oman, at 2:27 pm local time. The statement, carried by Tasnim, gave no name, nationality, casualty figures or damage assessment, and urged shipowners to take its warnings seriously.\n\nIran restricted maritime traffic through Hormuz after war broke out with the US and Israel in February. The waterway reopened in June under a Washington-Tehran understanding, then closed again on July 8 after US attacks resumed. Washington imposed a naval blockade on Iranian ports in April and reinstated it in July.\n\nSource: Anadolu Agency, Middle East Eye\n\n#StraitOfHormuz #Iran #IRGC #GulfOfOman #OilTankers #NavalMines #MiddleEast #Geopolitics #ShippingSecurity #IlmSanat",
+      "tur": "haber",
+      "kaynaklar": [
+        {
+          "ad": "Anadolu Agency",
+          "baslik": "Iran says 3 more oil tankers catch fire after striking sea mines near Strait of Hormuz",
+          "link": "https://www.aa.com.tr/en/middle-east/iran-says-3-more-oil-tankers-catch-fire-after-striking-sea-mines-near-strait-of-hormuz/4168617"
+        },
+        {
+          "ad": "Middle East Eye",
+          "baslik": "Iran’s navy says another vessel hits mine, catches fire near Hormuz",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-navy-says-another-vessel-hits-mine-catches-fire-near-hormuz"
+        },
+        {
+          "ad": "Anadolu Agency",
+          "baslik": "Iran says natural gas carrier catches fire after hitting sea mine in Hormuz",
+          "link": "https://www.aa.com.tr/en/middle-east/iran-says-natural-gas-carrier-catches-fire-after-hitting-sea-mine-in-hormuz/4168863"
+        }
+      ]
+    },
+    "sonuc": "📸 Instagram: https://www.instagram.com/reel/DhTH9S_s3ka/\n\n🎵 TikTok taslağı: gelen kutuna gönderildi — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
+    "tiktokTamam": true
   }
 }
