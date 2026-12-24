@@ -14723,5 +14723,141 @@
     },
     "sonuc": "📸 Instagram: https://www.instagram.com/reel/DhUxrArA8z0/\n\n🎵 TikTok taslağı: gelen kutuna gönderildi — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
     "tiktokTamam": true
+  },
+  "2026-12-24_1400_analiz": {
+    "zaman": "2026-12-24T13:00:00.000Z",
+    "tur": "analiz",
+    "durum": "kacirildi",
+    "guncelleme": "2026-12-24T15:46:31.852Z"
+  },
+  "2026-12-24_1800_haber": {
+    "zaman": "2026-12-24T17:00:00.000Z",
+    "tur": "haber",
+    "durum": "paylasildi",
+    "guncelleme": "2026-12-24T17:01:14.907Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-24_1800_haber/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1WYIXdMGKYUd6j0e6ndOd3hCu1QmH8SVv&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-24_1800_haber/kapak_kucuk.jpg",
+    "aciklama": "Tanker attacks off Oman: Indian crew missing\n\nIndia's Foreign Ministry says an attack on the Nicaraguan-flagged oil tanker MT Al Tarf near the Omani town of Shinas injured three Indian nationals and left two missing. The vessel carried 13 Indian crew; eight were brought to safety and three are being treated in Omani hospitals. The ministry condemned the attack and called continued strikes on commercial vessels and seafarers a matter of grave concern.\n\nThe UK Maritime Trade Operations (UKMTO) reported two attacks involving tankers off Oman on Thursday. In one, a tanker at anchor was struck by an unknown projectile, causing multiple casualties; UKMTO did not give numbers, identify the projectile or name those responsible, and reported no environmental impact. It advised vessels to transit with caution.\n\nMaritime traffic in the region has been disrupted since the US-Israeli war on Iran began on 28 February. Tehran has restricted navigation through the Strait of Hormuz, while Washington maintains a naval blockade on Iranian ports.\n\nSource: Middle East Eye, Anadolu Agency\n\n#Oman #India #Tanker #StraitOfHormuz #MaritimeSecurity #Iran #MiddleEast #Shipping #Geopolitics #IlmSanat",
+    "baslik": "Tanker attacks off Oman: Indian crew missing",
+    "plan": {
+      "etiket": "KEY DEVELOPMENT",
+      "baslik": "**Tanker attacks** off Oman: **Indian crew missing**",
+      "hook_satirlar": [
+        "Two tankers struck off Oman",
+        "in one day —",
+        "two Indian sailors **missing**"
+      ],
+      "cumleler": [
+        "Two tankers were struck off Oman in a single day, and two Indian sailors are still missing.",
+        "India says the Nicaraguan-flagged MT Al Tarf was attacked near the Omani town of Shinas.",
+        "Of its thirteen Indian crew, eight were rescued, three are in Omani hospitals, and two remain missing.",
+        "British maritime monitors said a tanker at anchor was hit by an unknown projectile, causing multiple casualties.",
+        "Neither the weapon nor the attacker was named.",
+        "New Delhi called the continued attacks on merchant ships and seafarers a grave concern.",
+        "Shipping here has been disrupted since the US-Israeli war on Iran began on February 28."
+      ],
+      "sahneler": [
+        {
+          "cumle": 0,
+          "gorsel_prompt": "19th-century academic oil painting of an oil tanker silhouette at anchor on a dark sea at dusk, distant plume of smoke rising, rugged Omani coastline behind, dark desaturated navy and muted brass tones, dramatic chiaroscuro, cinematic composition, visible brushstrokes, no text",
+          "hareket_prompt": "slow push-in toward the tanker, smoke drifting gently, faint light flicker on the water"
+        },
+        {
+          "cumle": 1,
+          "gorsel_prompt": "antique copperplate engraving style map of the Gulf of Oman and northern Oman coast near the Strait of Hormuz, small ship symbol near the coast, aged paper texture, navy and brass tones, dramatic lighting, no letters or text",
+          "hareket_prompt": "slow drift across the map from the strait down toward the coastline"
+        },
+        {
+          "cumle": 2,
+          "gorsel_prompt": "19th-century oil painting of a small rescue boat with lantern-lit silhouettes of sailors on choppy night water beside a looming tanker hull, dark navy and muted brass palette, chiaroscuro, visible brushstrokes, no faces in detail, no text",
+          "hareket_prompt": "gentle rocking drift, lantern light flickering, light mist over the waves"
+        },
+        {
+          "cumle": 3,
+          "gorsel_prompt": "academic oil painting of an anchored tanker deck at night with a glowing impact and drifting smoke, empty ship rails and pipes, ominous sky, dark desaturated navy and brass tones, dramatic chiaroscuro, cinematic, no people, no text",
+          "hareket_prompt": "slow push-in, smoke curling slowly upward, embers flickering softly"
+        },
+        {
+          "cumle": 5,
+          "gorsel_prompt": "19th-century oil painting of a ministry hall interior with tall windows, a large desk with nautical charts and a brass compass, evening light, dark navy and muted brass tones, chiaroscuro, visible brushstrokes, no people, no text",
+          "hareket_prompt": "slow drift across the desk toward the window, soft light flicker"
+        },
+        {
+          "cumle": 6,
+          "gorsel_prompt": "cinematic oil painting of a line of merchant ships and naval vessel silhouettes waiting at the mouth of a narrow strait under storm clouds, dark navy and muted brass palette, dramatic chiaroscuro, visible brushstrokes, no flags, no text",
+          "hareket_prompt": "slow pull-back revealing the strait, clouds drifting slowly overhead"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "kartlar",
+          "cumle": 1,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "INDIA",
+              "unvan": "13 crew aboard MT Al Tarf",
+              "cumle": 1
+            },
+            {
+              "ulke": "OMAN",
+              "unvan": "Attack near Shinas",
+              "cumle": 1
+            },
+            {
+              "ulke": "UKMTO",
+              "unvan": "Reported two tanker attacks",
+              "cumle": 3
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "damga",
+          "cumle": 2,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "2 CREW\nMISSING",
+          "alt": "8 rescued · 3 in hospital"
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 4,
+          "satirlar": [
+            "Unknown projectile",
+            "**No attacker** named"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "damga",
+          "cumle": 6,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "WAR ON IRAN\nBEGAN",
+          "alt": "28 February"
+        }
+      ],
+      "aciklama": "Tanker attacks off Oman: Indian crew missing\n\nIndia's Foreign Ministry says an attack on the Nicaraguan-flagged oil tanker MT Al Tarf near the Omani town of Shinas injured three Indian nationals and left two missing. The vessel carried 13 Indian crew; eight were brought to safety and three are being treated in Omani hospitals. The ministry condemned the attack and called continued strikes on commercial vessels and seafarers a matter of grave concern.\n\nThe UK Maritime Trade Operations (UKMTO) reported two attacks involving tankers off Oman on Thursday. In one, a tanker at anchor was struck by an unknown projectile, causing multiple casualties; UKMTO did not give numbers, identify the projectile or name those responsible, and reported no environmental impact. It advised vessels to transit with caution.\n\nMaritime traffic in the region has been disrupted since the US-Israeli war on Iran began on 28 February. Tehran has restricted navigation through the Strait of Hormuz, while Washington maintains a naval blockade on Iranian ports.\n\nSource: Middle East Eye, Anadolu Agency\n\n#Oman #India #Tanker #StraitOfHormuz #MaritimeSecurity #Iran #MiddleEast #Shipping #Geopolitics #IlmSanat",
+      "tur": "haber",
+      "kaynaklar": [
+        {
+          "ad": "Middle East Eye",
+          "baslik": "Three Indian crew members injured, two missing in tanker attack off Oman",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/three-indian-crew-members-injured-two-missing-tanker-attack-oman"
+        },
+        {
+          "ad": "Anadolu Agency",
+          "baslik": "UK agency reports deaths, injuries after tanker attacked off Oman",
+          "link": "https://www.aa.com.tr/en/middle-east/uk-agency-reports-deaths-injuries-after-tanker-attacked-off-oman/4169875"
+        }
+      ]
+    },
+    "sonuc": "📸 Instagram: https://www.instagram.com/reel/DhVsGRAtlQp/\n\n🎵 TikTok taslağı: gelen kutuna gönderildi — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
+    "tiktokTamam": true
   }
 }
