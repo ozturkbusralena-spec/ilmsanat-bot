@@ -14592,5 +14592,136 @@
     },
     "sonuc": "📸 Instagram: https://www.instagram.com/reel/DhTH9S_s3ka/\n\n🎵 TikTok taslağı: gelen kutuna gönderildi — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
     "tiktokTamam": true
+  },
+  "2026-12-24_0900_haber": {
+    "zaman": "2026-12-24T08:00:00.000Z",
+    "tur": "haber",
+    "durum": "paylasildi",
+    "guncelleme": "2026-12-24T08:30:32.495Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-24_0900_haber/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1TgVvN9N9Jul38VK3Iyi1w3UPtsXJCjWl&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-24_0900_haber/kapak_kucuk.jpg",
+    "aciklama": "Qatar accuses Iran of striking LNG tanker\n\nQatar's Ministry of Foreign Affairs has condemned in the strongest terms what it described as Iran's targeting of the liquefied natural gas carrier Al Shamal while it was sailing in the Gulf. The vessel is jointly owned by Qatar Gas Transport Company (Nakilat), which said the ship was hit by an unidentified object, that no crew members were injured, and that it was assessing the damage and any potential environmental impact.\n\nIn a statement dated 23 December 2026, Doha called the attack a hostile act and a flagrant violation of international law and the UN Charter, warning it posed a serious threat to maritime security, international trade and global energy supplies. The ministry said repeated attacks amounted to a dangerous escalation, urged Iran to immediately cease hostile acts against neighbouring states, and affirmed that Qatar reserves the right to take all necessary measures in line with international law.\n\nPalestine's Ministry of Foreign Affairs and Expatriates also condemned the attack and expressed full solidarity with Qatar.\n\nSource: Anadolu Agency, Middle East Eye\n\n#Qatar #Iran #LNG #Gulf #MaritimeSecurity #EnergySecurity #Nakilat #MiddleEast #Geopolitics #IlmSanat",
+    "baslik": "Qatar accuses Iran of striking LNG tanker",
+    "plan": {
+      "etiket": "KEY DEVELOPMENT",
+      "baslik": "Qatar accuses **Iran** of striking **LNG tanker**",
+      "hook_satirlar": [
+        "Qatar says Iran",
+        "attacked its gas",
+        "**tanker** in the Gulf"
+      ],
+      "cumleler": [
+        "Qatar says Iran attacked one of its gas tankers in the Gulf.",
+        "The target: Al Shamal, an LNG carrier jointly owned by Nakilat.",
+        "An unidentified object struck the ship; no crew were hurt.",
+        "Doha called it a hostile act and a flagrant breach of international law.",
+        "Repeated attacks, it warned, mark a dangerous escalation threatening global energy supplies.",
+        "Qatar reserves the right to take all necessary measures.",
+        "Palestine declared full solidarity with Doha."
+      ],
+      "sahneler": [
+        {
+          "cumle": 0,
+          "gorsel_prompt": "19th-century academic oil painting of a vast gas tanker silhouette sailing across a dark Gulf sea at dusk, distant smoke on the horizon, dark desaturated navy and muted brass tones, dramatic chiaroscuro, cinematic wide composition, visible brushstrokes, no text",
+          "hareket_prompt": "Slow push-in toward the tanker, gentle swell on the water, faint drifting smoke on the horizon"
+        },
+        {
+          "cumle": 1,
+          "gorsel_prompt": "Detailed oil painting of a large liquefied natural gas carrier with spherical tanks on deck, moored near an industrial port under heavy clouds, navy and brass palette, dramatic side lighting, visible brushstrokes, no letters or markings",
+          "hareket_prompt": "Slow lateral drift along the hull, clouds moving softly overhead"
+        },
+        {
+          "cumle": 2,
+          "gorsel_prompt": "Dramatic oil painting of a tanker at night with a faint glow and rising smoke near its stern, empty dark sea, muted brass highlights on dark navy water, chiaroscuro, cinematic composition, visible brushstrokes, no people, no text",
+          "hareket_prompt": "Gentle push-in, smoke rising slowly, soft flicker of distant light"
+        },
+        {
+          "cumle": 3,
+          "gorsel_prompt": "Academic oil painting of a grand government ministry hall interior with tall arched windows, a long table with papers and an inkwell, dark navy shadows and warm brass lamplight, dramatic chiaroscuro, visible brushstrokes, no faces, no text",
+          "hareket_prompt": "Slow push-in toward the table, lamplight flickering softly"
+        },
+        {
+          "cumle": 4,
+          "gorsel_prompt": "Antique copperplate-style map of the Gulf region with engraved sea routes and small ship symbols, aged paper in muted brass and navy tones, dramatic vignette lighting, no letters or labels",
+          "hareket_prompt": "Slow drift across the map along the sea lanes, subtle light sweep"
+        },
+        {
+          "cumle": 5,
+          "gorsel_prompt": "19th-century oil painting of a coastal skyline at twilight seen from the sea, patrol boat silhouettes on calm water, dark navy sky with brass glow at the horizon, chiaroscuro, cinematic composition, visible brushstrokes, no text",
+          "hareket_prompt": "Slow pull-back from the skyline, light mist drifting over the water"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "damga",
+          "cumle": 2,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "STRUCK\nIN THE GULF",
+          "alt": "No crew injured"
+        },
+        {
+          "tur": "damga",
+          "cumle": 3,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "HOSTILE\nACT",
+          "alt": "Qatar MFA, Dec 23, 2026"
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 4,
+          "satirlar": [
+            "A dangerous",
+            "**escalation**",
+            "for global energy"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "kartlar",
+          "cumle": 5,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "QATAR",
+              "unvan": "Reserves right to respond",
+              "cumle": 5
+            },
+            {
+              "ulke": "PALESTINE",
+              "unvan": "Full solidarity with Doha",
+              "cumle": 6
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        }
+      ],
+      "aciklama": "Qatar accuses Iran of striking LNG tanker\n\nQatar's Ministry of Foreign Affairs has condemned in the strongest terms what it described as Iran's targeting of the liquefied natural gas carrier Al Shamal while it was sailing in the Gulf. The vessel is jointly owned by Qatar Gas Transport Company (Nakilat), which said the ship was hit by an unidentified object, that no crew members were injured, and that it was assessing the damage and any potential environmental impact.\n\nIn a statement dated 23 December 2026, Doha called the attack a hostile act and a flagrant violation of international law and the UN Charter, warning it posed a serious threat to maritime security, international trade and global energy supplies. The ministry said repeated attacks amounted to a dangerous escalation, urged Iran to immediately cease hostile acts against neighbouring states, and affirmed that Qatar reserves the right to take all necessary measures in line with international law.\n\nPalestine's Ministry of Foreign Affairs and Expatriates also condemned the attack and expressed full solidarity with Qatar.\n\nSource: Anadolu Agency, Middle East Eye\n\n#Qatar #Iran #LNG #Gulf #MaritimeSecurity #EnergySecurity #Nakilat #MiddleEast #Geopolitics #IlmSanat",
+      "tur": "haber",
+      "kaynaklar": [
+        {
+          "ad": "Anadolu Agency",
+          "baslik": "Qatar accuses Iran of attacking LNG tanker in Gulf",
+          "link": "https://www.aa.com.tr/en/middle-east/qatar-accuses-iran-of-attacking-lng-tanker-in-gulf/4169109"
+        },
+        {
+          "ad": "Middle East Eye",
+          "baslik": "Qatar condemns Iranian attack on tanker",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/qatar-condemns-iranian-attack-tanker"
+        },
+        {
+          "ad": "Middle East Eye",
+          "baslik": "Palestinian Foreign Ministry condemns attack on Qatari LNG tanker",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-foreign-ministry-condemns-attack-qatari-lng-tanker"
+        }
+      ]
+    },
+    "sonuc": "📸 Instagram: https://www.instagram.com/reel/DhUxrArA8z0/\n\n🎵 TikTok taslağı: gelen kutuna gönderildi — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
+    "tiktokTamam": true
   }
 }
