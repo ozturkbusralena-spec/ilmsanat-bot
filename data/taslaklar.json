@@ -14990,5 +14990,140 @@
     },
     "sonuc": "📸 Instagram: https://www.instagram.com/reel/DhXTGCbpRIt/\n\n🎵 TikTok taslağı: gelen kutuna gönderildi — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
     "tiktokTamam": true
+  },
+  "2026-12-25_1400_analiz": {
+    "zaman": "2026-12-25T13:00:00.000Z",
+    "tur": "analiz",
+    "durum": "kacirildi",
+    "guncelleme": "2026-12-25T15:03:02.303Z"
+  },
+  "2026-12-25_1800_haber": {
+    "zaman": "2026-12-25T17:00:00.000Z",
+    "tur": "haber",
+    "durum": "paylasildi",
+    "guncelleme": "2026-12-25T17:01:18.821Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-25_1800_haber/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1KHvxcebi31qDFlOhUefn7yDl208zzR2O&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-25_1800_haber/kapak_kucuk.jpg",
+    "aciklama": "Sudan says RSF crossed from Ethiopia\n\nEthiopian Prime Minister Abiy Ahmed acknowledged on Thursday that fighters of Sudan's paramilitary Rapid Support Forces (RSF) were present along the Ethiopia-Sudan border, saying they had been told to move away and that no attacks would be launched from Ethiopian territory. He reaffirmed Ethiopia's neutrality and renewed his offer to host talks. The statement marked a shift after months of denials.\n\nHours later, on Friday, the Sudanese Armed Forces said they were engaging RSF fighters who had crossed from Ethiopia at dawn into Gedaref state. A day earlier, the army said drones launched from inside Ethiopia had struck border areas of Gedaref, one of Sudan's most important agricultural regions. The escalation threatens farmland and risks more displacement and food insecurity in a war that began in April 2023.\n\nA Reuters investigation in February reported a secret camp in Ethiopia training thousands of RSF fighters, financed by the UAE according to sources; an internal document cited 4,300 trainees in early January. Abu Dhabi denies arming the RSF. Sudan's Foreign Ministry called Abiy's pledge a positive step but urged practical measures to implement it.\n\nSource: Al Jazeera, Middle East Eye, Middle East Monitor\n\n#Sudan #Ethiopia #RSF #Gedaref #HornOfAfrica #SudanWar #Geopolitics #Africa #IlmSanat",
+    "baslik": "Sudan says RSF crossed from Ethiopia",
+    "plan": {
+      "etiket": "ESCALATION",
+      "baslik": "Sudan says **RSF crossed** from **Ethiopia**",
+      "hook_satirlar": [
+        "Hours after Ethiopia's pledge,",
+        "Sudan says fighters crossed",
+        "from **Ethiopian** soil"
+      ],
+      "cumleler": [
+        "Hours after Ethiopia's pledge, Sudan says fighters crossed from Ethiopian soil.",
+        "Prime Minister Abiy Ahmed admitted RSF fighters were on the border and ordered them away.",
+        "On Friday, Sudan's army said RSF units crossed at dawn into Gedaref state.",
+        "It said drones from Ethiopia had already struck Gedaref, a vital farming region, on Thursday.",
+        "Reuters reported a UAE-funded camp in Ethiopia training thousands of RSF fighters; Abu Dhabi denies arming them.",
+        "Khartoum calls Abiy's pledge a positive step, but wants it enforced."
+      ],
+      "sahneler": [
+        {
+          "cumle": 0,
+          "gorsel_prompt": "19th-century academic oil painting of a vast dry borderland between highlands and plains at dawn, distant silhouettes of armed horsemen and trucks crossing a shallow riverbed, dark desaturated navy and muted brass tones, dramatic chiaroscuro, cinematic composition, visible brushstrokes, no text",
+          "hareket_prompt": "slow push-in toward the riverbed, faint dust drifting, dawn light slowly brightening on the horizon"
+        },
+        {
+          "cumle": 1,
+          "gorsel_prompt": "19th-century oil painting of a grand government hall interior with a lone lectern and heavy curtains, light falling through tall windows, no people's faces visible, dark navy and muted brass palette, dramatic chiaroscuro, visible brushstrokes, no text",
+          "hareket_prompt": "gentle drift across the hall, light shafts flickering softly, dust motes floating"
+        },
+        {
+          "cumle": 2,
+          "gorsel_prompt": "academic oil painting of fighters seen only as dark silhouettes advancing across open farmland at first light, smoke rising behind low hills, muted brass sky, navy shadows, dramatic chiaroscuro, cinematic wide composition, visible brushstrokes, no text",
+          "hareket_prompt": "slow lateral drift, smoke rising gently, clouds moving slowly across the sky"
+        },
+        {
+          "cumle": 3,
+          "gorsel_prompt": "19th-century oil painting of wide sorghum fields at dusk under a heavy sky, a small dark drone shape high in the clouds, distant thin smoke column, desaturated navy and brass tones, dramatic chiaroscuro, visible brushstrokes, no text",
+          "hareket_prompt": "slow push-in on the fields, clouds drifting, crops swaying softly in the wind"
+        },
+        {
+          "cumle": 4,
+          "gorsel_prompt": "antique copperplate engraving style map of the Sudan-Ethiopia frontier with mountains, rivers and a remote encampment of tents marked by small symbols, aged paper, navy ink and muted brass highlights, no letters or text",
+          "hareket_prompt": "slow push-in toward the encampment on the map, candlelight flickering across the paper"
+        },
+        {
+          "cumle": 5,
+          "gorsel_prompt": "academic oil painting of an empty diplomatic table with two chairs facing each other and a sealed document between them, candlelight, dark navy room with brass accents, dramatic chiaroscuro, visible brushstrokes, no text",
+          "hareket_prompt": "very slow push-in on the document, candle flame flickering gently"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "kartlar",
+          "cumle": 1,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "ETHIOPIA",
+              "unvan": "PM Abiy: RSF told to leave border",
+              "cumle": 1
+            },
+            {
+              "ulke": "SUDAN",
+              "unvan": "Army: RSF crossed at dawn",
+              "cumle": 2
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "damga",
+          "cumle": 3,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "GEDAREF\nSTRUCK",
+          "alt": "Drones launched from Ethiopia"
+        },
+        {
+          "tur": "damga",
+          "cumle": 4,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "4,300\nFIGHTERS",
+          "alt": "In training, early January (Reuters)"
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 5,
+          "satirlar": [
+            "A positive step,",
+            "but Sudan wants it **enforced**"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        }
+      ],
+      "aciklama": "Sudan says RSF crossed from Ethiopia\n\nEthiopian Prime Minister Abiy Ahmed acknowledged on Thursday that fighters of Sudan's paramilitary Rapid Support Forces (RSF) were present along the Ethiopia-Sudan border, saying they had been told to move away and that no attacks would be launched from Ethiopian territory. He reaffirmed Ethiopia's neutrality and renewed his offer to host talks. The statement marked a shift after months of denials.\n\nHours later, on Friday, the Sudanese Armed Forces said they were engaging RSF fighters who had crossed from Ethiopia at dawn into Gedaref state. A day earlier, the army said drones launched from inside Ethiopia had struck border areas of Gedaref, one of Sudan's most important agricultural regions. The escalation threatens farmland and risks more displacement and food insecurity in a war that began in April 2023.\n\nA Reuters investigation in February reported a secret camp in Ethiopia training thousands of RSF fighters, financed by the UAE according to sources; an internal document cited 4,300 trainees in early January. Abu Dhabi denies arming the RSF. Sudan's Foreign Ministry called Abiy's pledge a positive step but urged practical measures to implement it.\n\nSource: Al Jazeera, Middle East Eye, Middle East Monitor\n\n#Sudan #Ethiopia #RSF #Gedaref #HornOfAfrica #SudanWar #Geopolitics #Africa #IlmSanat",
+      "tur": "haber",
+      "kaynaklar": [
+        {
+          "ad": "Al Jazeera",
+          "baslik": "Sudan accuses RSF of launching attacks from Ethiopia",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/sudan-accuses-rsf-of-launching-attacks-from-ethiopia"
+        },
+        {
+          "ad": "Middle East Eye",
+          "baslik": "Ethiopia warns Sudan's RSF paramilitary against attacks from its soil",
+          "link": "https://www.middleeasteye.net/news/ethiopia-acknowledges-rsf-presence-sudan-border-warns-attacks-soil"
+        },
+        {
+          "ad": "Middle East Monitor",
+          "baslik": "Sudan welcomes Ethiopia’s pledge to prevent attacks from its territory, urges implementation",
+          "link": "https://www.middleeastmonitor.com/20261225-sudan-welcomes-ethiopias-pledge-to-prevent-attacks-from-its-territory-urges-implementation/"
+        }
+      ]
+    },
+    "sonuc": "📸 Instagram: https://www.instagram.com/reel/DhYQ5X4iJ-U/\n\n🎵 TikTok taslağı: gelen kutuna gönderildi — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
+    "tiktokTamam": true
   }
 }
