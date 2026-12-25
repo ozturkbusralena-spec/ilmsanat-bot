@@ -14859,5 +14859,136 @@
     },
     "sonuc": "📸 Instagram: https://www.instagram.com/reel/DhVsGRAtlQp/\n\n🎵 TikTok taslağı: gelen kutuna gönderildi — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
     "tiktokTamam": true
+  },
+  "2026-12-25_0900_haber": {
+    "zaman": "2026-12-25T08:00:00.000Z",
+    "tur": "haber",
+    "durum": "paylasildi",
+    "guncelleme": "2026-12-25T08:01:07.115Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-25_0900_haber/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1e5tsFxgd1NLry6URnPufjACxLZftOLFw&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-25_0900_haber/kapak_kucuk.jpg",
+    "aciklama": "Haftar hands Libya's eastern army to his son\n\nKhalifa Haftar, commander of the eastern-based, self-styled Libyan National Army, announced in a televised address marking the 75th anniversary of Libyan independence that he was passing command to his son, Gen. Saddam Haftar. On December 21, the eastern-based House of Representatives, after a closed session in Benghazi chaired by Speaker Al-Salhin al-Obeidi, appointed Saddam commander-in-chief on his father's nomination. Saddam had been named deputy commander in August 2025 and previously led the eastern ground forces as chief of staff.\n\nThe Tripoli-based High Council of State rejected the decision as unilateral, warning it could deepen divisions. The United States called it an important opportunity to unify Libya's institutions. According to media reports, a US initiative led by senior adviser Massad Boulos envisages a unified government under Abdul Hamid Dbeibah and a new Presidential Council headed by Saddam Haftar.\n\nAnalysts, including Hafed Elghwell of the Stimson Center, say the move formalises a dynastic succession within the Haftar family. Libya has been divided between rival eastern and western authorities since the 2011 uprising that toppled Muammar Gaddafi, and elections scheduled for December 2021 were postponed.\n\nSource: Anadolu Agency, Al Jazeera\n\n#Libya #Haftar #SaddamHaftar #Benghazi #Tripoli #NorthAfrica #Geopolitics #MiddleEast #WorldNews #IlmSanat",
+    "baslik": "Haftar hands Libya's eastern army to his son",
+    "plan": {
+      "etiket": "KEY DEVELOPMENT",
+      "baslik": "Haftar hands **Libya's eastern army** to **his son**",
+      "hook_satirlar": [
+        "Libya's most powerful commander",
+        "has handed his army",
+        "to his **son**"
+      ],
+      "cumleler": [
+        "Libya's most powerful commander has handed his army to his son.",
+        "Khalifa Haftar announced it in an address marking 75 years of independence.",
+        "The eastern parliament had already named Saddam Haftar commander-in-chief.",
+        "Tripoli's High Council of State called it unilateral.",
+        "Washington welcomed the move as a chance to unify institutions.",
+        "A reported US plan would make Saddam head of a new Presidential Council.",
+        "Critics see a dynasty forming.",
+        "Libya has been split between east and west since 2011."
+      ],
+      "sahneler": [
+        {
+          "cumle": 0,
+          "gorsel_prompt": "19th-century academic oil painting, an ornate military sabre being passed between two gloved hands in silhouette, faces hidden in shadow, dark desaturated navy and muted brass tones, dramatic chiaroscuro, cinematic composition, visible brushstrokes, no text",
+          "hareket_prompt": "slow push-in on the sabre, faint candlelight flicker across the blade"
+        },
+        {
+          "cumle": 1,
+          "gorsel_prompt": "19th-century academic oil painting, a grand Mediterranean coastal city at dusk with domed buildings and a harbour, distant festive lanterns, dark navy and muted brass palette, dramatic chiaroscuro, cinematic wide composition, visible brushstrokes, no text",
+          "hareket_prompt": "gentle lateral drift across the skyline, soft clouds moving slowly"
+        },
+        {
+          "cumle": 2,
+          "gorsel_prompt": "19th-century academic oil painting, an empty parliamentary chamber with dark wooden benches and tall arched windows, a single shaft of light on a central chair, navy and brass tones, dramatic chiaroscuro, visible brushstrokes, no text, no people",
+          "hareket_prompt": "slow push-in toward the lit chair, dust motes drifting in the light"
+        },
+        {
+          "cumle": 4,
+          "gorsel_prompt": "antique copperplate engraving style map of North Africa and the Mediterranean, Libya at the centre, compass rose and sea routes, muted brass and navy tones, dramatic lighting, no letters or labels",
+          "hareket_prompt": "slow zoom toward the Libyan coastline, subtle light sweep across the map"
+        },
+        {
+          "cumle": 6,
+          "gorsel_prompt": "19th-century academic oil painting, a dimly lit hall with a row of ornate military uniforms on stands and a heavy carved throne-like chair, dynastic atmosphere, dark navy and brass palette, dramatic chiaroscuro, visible brushstrokes, no faces, no text",
+          "hareket_prompt": "slow dolly along the row of uniforms, soft flicker of lamplight"
+        },
+        {
+          "cumle": 7,
+          "gorsel_prompt": "19th-century academic oil painting, vast Libyan desert at twilight divided by a long dry ridge, distant fortress silhouettes on either side, dark desaturated navy sky and muted brass sand, dramatic chiaroscuro, cinematic composition, visible brushstrokes, no text",
+          "hareket_prompt": "slow pull-back revealing the divided landscape, drifting dust and mist"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "damga",
+          "cumle": 1,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "75 YEARS OF\nINDEPENDENCE",
+          "alt": "Independent since Dec 24, 1951"
+        },
+        {
+          "tur": "kartlar",
+          "cumle": 2,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "SADDAM HAFTAR",
+              "unvan": "Named commander-in-chief",
+              "cumle": 2
+            },
+            {
+              "ulke": "HIGH COUNCIL OF STATE",
+              "unvan": "Rejected it as unilateral",
+              "cumle": 3
+            },
+            {
+              "ulke": "UNITED STATES",
+              "unvan": "Welcomed the appointment",
+              "cumle": 4
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 6,
+          "satirlar": [
+            "From father to son:",
+            "a **dynasty** forming"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "damga",
+          "cumle": 7,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "DIVIDED\nSINCE 2011",
+          "alt": "After Gaddafi's fall"
+        }
+      ],
+      "aciklama": "Haftar hands Libya's eastern army to his son\n\nKhalifa Haftar, commander of the eastern-based, self-styled Libyan National Army, announced in a televised address marking the 75th anniversary of Libyan independence that he was passing command to his son, Gen. Saddam Haftar. On December 21, the eastern-based House of Representatives, after a closed session in Benghazi chaired by Speaker Al-Salhin al-Obeidi, appointed Saddam commander-in-chief on his father's nomination. Saddam had been named deputy commander in August 2025 and previously led the eastern ground forces as chief of staff.\n\nThe Tripoli-based High Council of State rejected the decision as unilateral, warning it could deepen divisions. The United States called it an important opportunity to unify Libya's institutions. According to media reports, a US initiative led by senior adviser Massad Boulos envisages a unified government under Abdul Hamid Dbeibah and a new Presidential Council headed by Saddam Haftar.\n\nAnalysts, including Hafed Elghwell of the Stimson Center, say the move formalises a dynastic succession within the Haftar family. Libya has been divided between rival eastern and western authorities since the 2011 uprising that toppled Muammar Gaddafi, and elections scheduled for December 2021 were postponed.\n\nSource: Anadolu Agency, Al Jazeera\n\n#Libya #Haftar #SaddamHaftar #Benghazi #Tripoli #NorthAfrica #Geopolitics #MiddleEast #WorldNews #IlmSanat",
+      "tur": "haber",
+      "kaynaklar": [
+        {
+          "ad": "Anadolu Agency",
+          "baslik": "Libya’s Haftar hands over command of eastern-based army to son Saddam",
+          "link": "https://www.aa.com.tr/en/middle-east/libya-s-haftar-hands-over-command-of-eastern-based-army-to-son-saddam/4170526"
+        },
+        {
+          "ad": "Al Jazeera",
+          "baslik": "Can Libya overcome its divisions and build a unified army?",
+          "link": "https://www.aljazeera.com/news/2026/12/25/can-libya-overcome-its-divisions-and-build-a-unified-army"
+        }
+      ]
+    },
+    "sonuc": "📸 Instagram: https://www.instagram.com/reel/DhXTGCbpRIt/\n\n🎵 TikTok taslağı: gelen kutuna gönderildi — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
+    "tiktokTamam": true
   }
 }
