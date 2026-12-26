@@ -15125,5 +15125,257 @@
     },
     "sonuc": "📸 Instagram: https://www.instagram.com/reel/DhYQ5X4iJ-U/\n\n🎵 TikTok taslağı: gelen kutuna gönderildi — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
     "tiktokTamam": true
+  },
+  "2026-12-26_0900_haber": {
+    "zaman": "2026-12-26T08:00:00.000Z",
+    "tur": "haber",
+    "durum": "paylasildi",
+    "guncelleme": "2026-12-26T08:01:06.492Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-26_0900_haber/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1Fxt77SDHjkleqYTqqnm6_YFNMRlHdSLt&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-26_0900_haber/kapak_kucuk.jpg",
+    "aciklama": "Iraqi group claims drone attack on Kuwait\n\nThe Iraqi armed group Kataeb Hezbollah, affiliated with the Popular Mobilization Forces (Hashd al-Shaabi), claimed responsibility on Friday for Thursday's attack on a US base in Kuwait. The group said the operation answered a US strike launched from that base, referring to Monday's drone strike on a vehicle in Iraq's Dhi Qar province that, according to Iraqi Security Media Cell chief Lt. Gen. Saad Maan, killed four people and injured the driver. It did not name the facility or give details of damage.\n\nKuwait's army said on Thursday evening that its air defences were responding to hostile drones and that explosions heard were interceptions. On Friday, the Foreign Ministry condemned the attacks launched from Iraqi territory as a flagrant violation of sovereignty and a breach of international law, the UN Charter and UN Security Council Resolution 2817, invoking Article 51 on self-defence.\n\nThe ministry praised Iraqi Prime Minister Ali Falih al-Zaidi's efforts to bring weapons under state control, while urging Baghdad to prevent further attacks. Kuwait has previously accused armed groups of striking from Iraq since the US and Israel began the war on Iran in February.\n\nSource: Middle East Eye, Anadolu Agency\n\n#Kuwait #Iraq #KataebHezbollah #MiddleEast #Geopolitics #Gulf #PMF #Drones #Sovereignty #IlmSanat",
+    "baslik": "Iraqi group claims drone attack on Kuwait",
+    "plan": {
+      "etiket": "ESCALATION",
+      "baslik": "Iraqi group claims **drone attack** on **Kuwait**",
+      "hook_satirlar": [
+        "An Iraqi armed group",
+        "says it struck",
+        "a US base in **Kuwait**"
+      ],
+      "cumleler": [
+        "An Iraqi armed group says it struck a US base in Kuwait.",
+        "Kataeb Hezbollah claimed Thursday's drone operation on Friday, calling it retaliation.",
+        "It said a US strike launched from that base killed four people in Iraq's Dhi Qar province on Monday.",
+        "Kuwait's army said its air defences intercepted hostile drones on Thursday evening.",
+        "The Foreign Ministry called the attacks from Iraqi territory a flagrant violation of sovereignty.",
+        "Kuwait urged Baghdad to stop them, and invoked its right to self-defence."
+      ],
+      "sahneler": [
+        {
+          "cumle": 0,
+          "gorsel_prompt": "19th-century academic oil painting, a fortified desert military outpost at night on the Gulf coast, low walls and watchtowers silhouetted against a dark navy sky, faint brass-toned glow on the horizon, dramatic chiaroscuro, cinematic wide composition, visible brushstrokes, desaturated palette, no text",
+          "hareket_prompt": "Slow push-in toward the outpost, faint flicker of distant light on the horizon, drifting haze"
+        },
+        {
+          "cumle": 1,
+          "gorsel_prompt": "Copperplate engraving style scene, shadowy silhouettes of armed men standing on a riverbank in southern Mesopotamia at dusk, palm trees and reeds, muted brass and navy tones, dramatic chiaroscuro, faces hidden in shadow, no flags, no text",
+          "hareket_prompt": "Gentle lateral drift along the riverbank, slow mist rising from the water"
+        },
+        {
+          "cumle": 2,
+          "gorsel_prompt": "Antique map style oil painting of southern Iraq and the northern Gulf, Euphrates marshlands and desert road, a lone vehicle on an empty road under a heavy overcast sky, desaturated navy and brass tones, chiaroscuro, visible brushstrokes, no letters or labels",
+          "hareket_prompt": "Slow top-down drift across the map, clouds passing softly over the landscape"
+        },
+        {
+          "cumle": 3,
+          "gorsel_prompt": "19th-century oil painting of a night sky over a coastal desert city, small bright bursts high in the dark clouds like distant flashes, city rooftops in deep shadow, navy and muted brass palette, dramatic chiaroscuro, cinematic composition, no text",
+          "hareket_prompt": "Slow upward tilt toward the sky, soft flicker of distant flashes, clouds drifting"
+        },
+        {
+          "cumle": 4,
+          "gorsel_prompt": "Academic oil painting of a grand diplomatic hall interior, a long polished table with sealed documents and an inkwell under a single shaft of lamplight, heavy curtains, desaturated navy and brass tones, chiaroscuro, visible brushstrokes, no people's faces, no text",
+          "hareket_prompt": "Slow push-in on the documents, lamplight gently flickering"
+        },
+        {
+          "cumle": 5,
+          "gorsel_prompt": "Engraving-style antique map of the border between Iraq and Kuwait along the head of the Gulf, desert frontier and coastline, compass rose, muted brass and dark navy, dramatic lighting, no lettering or labels",
+          "hareket_prompt": "Slow drift along the border line, light mist and soft shifting shadows"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "kartlar",
+          "cumle": 1,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "KATAEB HEZBOLLAH",
+              "unvan": "Iraqi armed group in the PMF",
+              "cumle": 1
+            },
+            {
+              "ulke": "KUWAIT",
+              "unvan": "Air defences intercept drones",
+              "cumle": 3
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "damga",
+          "cumle": 2,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "FOUR KILLED\nDHI QAR",
+          "alt": "US strike, Monday"
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 4,
+          "satirlar": [
+            "A flagrant violation",
+            "of Kuwait's **sovereignty**"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "damga",
+          "cumle": 5,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "ARTICLE 51\nUN CHARTER",
+          "alt": "Right to self-defence"
+        }
+      ],
+      "aciklama": "Iraqi group claims drone attack on Kuwait\n\nThe Iraqi armed group Kataeb Hezbollah, affiliated with the Popular Mobilization Forces (Hashd al-Shaabi), claimed responsibility on Friday for Thursday's attack on a US base in Kuwait. The group said the operation answered a US strike launched from that base, referring to Monday's drone strike on a vehicle in Iraq's Dhi Qar province that, according to Iraqi Security Media Cell chief Lt. Gen. Saad Maan, killed four people and injured the driver. It did not name the facility or give details of damage.\n\nKuwait's army said on Thursday evening that its air defences were responding to hostile drones and that explosions heard were interceptions. On Friday, the Foreign Ministry condemned the attacks launched from Iraqi territory as a flagrant violation of sovereignty and a breach of international law, the UN Charter and UN Security Council Resolution 2817, invoking Article 51 on self-defence.\n\nThe ministry praised Iraqi Prime Minister Ali Falih al-Zaidi's efforts to bring weapons under state control, while urging Baghdad to prevent further attacks. Kuwait has previously accused armed groups of striking from Iraq since the US and Israel began the war on Iran in February.\n\nSource: Middle East Eye, Anadolu Agency\n\n#Kuwait #Iraq #KataebHezbollah #MiddleEast #Geopolitics #Gulf #PMF #Drones #Sovereignty #IlmSanat",
+      "tur": "haber",
+      "kaynaklar": [
+        {
+          "ad": "Middle East Eye",
+          "baslik": "Iraq's Kataeb Hezbollah claims Thursday attack on Kuwait",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iraqs-kataeb-hezbollah-claims-thursday-attack-kuwait"
+        },
+        {
+          "ad": "Anadolu Agency",
+          "baslik": "Iraq’s Kataib Hezbollah claims Thursday attack on US base in Kuwait",
+          "link": "https://www.aa.com.tr/en/middle-east/iraq-s-kataib-hezbollah-claims-thursday-attack-on-us-base-in-kuwait/4171390"
+        },
+        {
+          "ad": "Anadolu Agency",
+          "baslik": "Kuwait condemns drone attacks from Iraq, urges Baghdad to act",
+          "link": "https://www.aa.com.tr/en/middle-east/kuwait-condemns-drone-attacks-from-iraq-urges-baghdad-to-act/4171287"
+        }
+      ]
+    },
+    "sonuc": "📸 Instagram: https://www.instagram.com/reel/DhZ342uRWlv/\n\n🎵 TikTok taslağı: gelen kutuna gönderildi — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
+    "tiktokTamam": true
+  },
+  "2026-12-26_1100_tablo": {
+    "zaman": "2026-12-26T10:00:00.000Z",
+    "tur": "tablo",
+    "durum": "onay_bekliyor",
+    "guncelleme": "2026-12-26T07:06:59.779Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-26_1100_tablo/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1v_56SQrNyR6Y2EE8vAKD1Zli9l8Com2o&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-26_1100_tablo/kapak_kucuk.jpg",
+    "aciklama": "Gérôme's Bashi-Bazouk: A Soldier in Silk\n\nJean-Léon Gérôme (Vesoul 1824 – Paris 1904) painted Bashi-Bazouk in 1868–69. The title refers to the irregular troops of the Ottoman army, whose reputation for indiscipline was widely repeated in nineteenth-century Europe. Gérôme, however, presents a composed, quiet figure, and the true subject of the canvas becomes the richly patterned fabric rendered with near-tactile precision.\n\nGérôme trained under Paul Delaroche, travelled to Egypt for the first time in 1856 and returned to the Near East repeatedly. As a professor at the École des Beaux-Arts in Paris, he shaped generations of students. His highly finished academic style lent his Orientalist works an air of documentary truth, even when they were composed in the studio.\n\nScholars today read such images with nuance: they are records of artistic skill and genuine fascination, but also of European fantasy and the power to define the 'East' for Western audiences. The painting is in the collection of The Metropolitan Museum of Art, New York.\n\nSource: The Metropolitan Museum of Art\n\n#Gerome #Orientalism #OrientalistArt #BashiBazouk #OttomanEmpire #ArtHistory #MetMuseum #19thCenturyArt #AcademicArt #IlmSanat",
+    "baslik": "Gérôme's Bashi-Bazouk: A Soldier in Silk",
+    "plan": {
+      "baslik": "Gérôme's **Bashi-Bazouk**: A Soldier in **Silk**",
+      "hook_satirlar": [
+        "Named after a feared soldier,",
+        "painted as a study",
+        "in **silk**."
+      ],
+      "cumleler": [
+        "Gérôme named this portrait after a feared kind of soldier, then lavished his skill on silk.",
+        "Bashi-bazouks were irregular troops of the Ottoman army, notorious in Europe for their indiscipline.",
+        "Yet this man appears calm and still, wrapped in shimmering, intricately patterned fabric.",
+        "Gérôme painted him in 1868 to 1869, around the time of his travels in the Near East.",
+        "Born in Vesoul in 1824, he trained under Paul Delaroche and first visited Egypt in 1856.",
+        "He became an influential professor at the École des Beaux-Arts in Paris.",
+        "His polished finish made studio scenes look like eyewitness records, an illusion historians now examine critically.",
+        "The canvas belongs to the Metropolitan Museum of Art in New York."
+      ],
+      "odaklar": [
+        {
+          "cumle": 0,
+          "odak": "genel"
+        },
+        {
+          "cumle": 1,
+          "odak": "sol_ust"
+        },
+        {
+          "cumle": 2,
+          "odak": "orta"
+        },
+        {
+          "cumle": 4,
+          "odak": "sag_ust"
+        },
+        {
+          "cumle": 6,
+          "odak": "sag_alt"
+        },
+        {
+          "cumle": 7,
+          "odak": "genel"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "kartlar",
+          "cumle": 1,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "BASHI-BAZOUK",
+              "unvan": "Irregular Ottoman soldier",
+              "cumle": 1
+            },
+            {
+              "ulke": "GÉRÔME",
+              "unvan": "French academic painter",
+              "cumle": 3
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "damga",
+          "cumle": 4,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "JEAN-LÉON\nGÉRÔME",
+          "alt": "Vesoul 1824 – Paris 1904"
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 6,
+          "satirlar": [
+            "Polished like a document,",
+            "composed like **theatre**"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "damga",
+          "cumle": 7,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "THE MET\nNEW YORK",
+          "alt": "Oil on canvas, 1868–69"
+        }
+      ],
+      "aciklama": "Gérôme's Bashi-Bazouk: A Soldier in Silk\n\nJean-Léon Gérôme (Vesoul 1824 – Paris 1904) painted Bashi-Bazouk in 1868–69. The title refers to the irregular troops of the Ottoman army, whose reputation for indiscipline was widely repeated in nineteenth-century Europe. Gérôme, however, presents a composed, quiet figure, and the true subject of the canvas becomes the richly patterned fabric rendered with near-tactile precision.\n\nGérôme trained under Paul Delaroche, travelled to Egypt for the first time in 1856 and returned to the Near East repeatedly. As a professor at the École des Beaux-Arts in Paris, he shaped generations of students. His highly finished academic style lent his Orientalist works an air of documentary truth, even when they were composed in the studio.\n\nScholars today read such images with nuance: they are records of artistic skill and genuine fascination, but also of European fantasy and the power to define the 'East' for Western audiences. The painting is in the collection of The Metropolitan Museum of Art, New York.\n\nSource: The Metropolitan Museum of Art\n\n#Gerome #Orientalism #OrientalistArt #BashiBazouk #OttomanEmpire #ArtHistory #MetMuseum #19thCenturyArt #AcademicArt #IlmSanat",
+      "etiket": "ORIENTALIST ART",
+      "tur": "tablo",
+      "eser": {
+        "baslik": "Bashi-Bazouk",
+        "ressam": "Jean-Léon Gérôme",
+        "ressamBilgi": "French, Vesoul 1824–1904 Paris",
+        "tarih": "1868–69",
+        "teknik": "Oil on canvas",
+        "gorsel": "https://images.metmuseum.org/CRDImages/ep/original/DP243839.jpg",
+        "link": "https://www.metmuseum.org/art/collection/search/440723",
+        "kaynak": "The Metropolitan Museum of Art"
+      },
+      "kaynaklar": [
+        {
+          "ad": "The Metropolitan Museum of Art",
+          "baslik": "Bashi-Bazouk",
+          "link": "https://www.metmuseum.org/art/collection/search/440723"
+        }
+      ]
+    }
   }
 }
