@@ -15504,5 +15504,134 @@
     },
     "sonuc": "📸 Instagram: https://www.instagram.com/reel/DhafOsLhXyx/\n\n🎵 TikTok taslağı: gelen kutuna gönderildi — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
     "tiktokTamam": true
+  },
+  "2026-12-26_1800_haber": {
+    "zaman": "2026-12-26T17:00:00.000Z",
+    "tur": "haber",
+    "durum": "paylasildi",
+    "guncelleme": "2026-12-26T18:28:14.217Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-26_1800_haber/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1yjkSMWGLxXx2K3NtMwB2m-yCmdgeDTBI&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-26_1800_haber/kapak_kucuk.jpg",
+    "aciklama": "Iraq on maximum alert after militia threats\n\nOn 26 December 2026, Iraq's Office of the Commander-in-Chief of the Armed Forces ordered all military and security forces to raise alert and combat readiness to maximum levels, stepping up intelligence and field operations to protect citizens and vital infrastructure. Interior Minister Yasser al-Maliki deployed security units across Baghdad.\n\nThe order followed threats by Kataib Hezbollah, which told residents within 250 metres of the US Embassy in Baghdad to leave from 6pm, urged customers to withdraw deposits from a bank it linked to Prime Minister Ali al-Zaidi, and told employees of companies it tied to him to quit within three days. A day earlier, the group claimed a drone attack on a US military base in Kuwait; Kuwait said drones had been launched from Iraqi territory.\n\nTensions have grown as al-Zaidi's government seeks to bring all weapons under state control. Earlier this month, three brigades linked to the group were ordered to disband after a deadline to withdraw from Jurf al-Sakhar, a demand the group rejected.\n\nSource: Anadolu Agency, Middle East Eye\n\n#Iraq #Baghdad #KataibHezbollah #MiddleEast #Kuwait #Geopolitics #Security #WorldNews #IlmSanat",
+    "baslik": "Iraq on maximum alert after militia threats",
+    "plan": {
+      "etiket": "ESCALATION",
+      "baslik": "Iraq on **maximum alert** after **militia threats**",
+      "hook_satirlar": [
+        "Iraq puts its entire military",
+        "on **maximum** alert",
+        "against a militia on its own soil"
+      ],
+      "cumleler": [
+        "Iraq has put its entire military on maximum alert, against a militia on its own soil.",
+        "Kataib Hezbollah told residents near the US Embassy in Baghdad to leave.",
+        "It also threatened businesses it links to Prime Minister Ali al-Zaidi.",
+        "Baghdad ordered all forces to raise combat readiness to the highest level.",
+        "A day earlier, the group claimed a drone attack on a US base in Kuwait.",
+        "The clash follows al-Zaidi's push to bring all weapons under state control."
+      ],
+      "sahneler": [
+        {
+          "cumle": 0,
+          "gorsel_prompt": "19th-century academic oil painting of Baghdad at dusk, silhouettes of armoured vehicles and soldiers along the Tigris riverbank, domes and palms in the distance, dark desaturated navy and muted brass tones, dramatic chiaroscuro, cinematic composition, visible brushstrokes, no text",
+          "hareket_prompt": "slow push-in toward the riverbank, faint mist drifting over the water, subtle flicker of distant lights"
+        },
+        {
+          "cumle": 1,
+          "gorsel_prompt": "academic oil painting of a fortified embassy compound behind high concrete walls in a riverside city at night, empty streets, shuttered houses nearby, dark navy and brass palette, dramatic chiaroscuro, visible brushstrokes, no flags, no text",
+          "hareket_prompt": "gentle lateral drift along the wall, soft light flicker from windows, light haze"
+        },
+        {
+          "cumle": 2,
+          "gorsel_prompt": "19th-century oil painting of a grand bank hall interior with marble columns and empty counters, long shadows cast by a single lamp, muted brass and deep navy tones, chiaroscuro, cinematic composition, visible brushstrokes, no text",
+          "hareket_prompt": "slow push-in down the empty hall, lamp light flickering gently"
+        },
+        {
+          "cumle": 3,
+          "gorsel_prompt": "copperplate engraving style antique map of Iraq with the Tigris and Euphrates, small brass military markers spread across the country, candlelit war table, dark navy and muted brass tones, dramatic chiaroscuro, no letters or text",
+          "hareket_prompt": "slow overhead drift across the map, candlelight flickering softly"
+        },
+        {
+          "cumle": 4,
+          "gorsel_prompt": "academic oil painting of a desert military airbase at night, silhouetted hangars under a dark sky, a faint small shape crossing the clouds, distant glow on the horizon, navy and brass palette, chiaroscuro, visible brushstrokes, no text",
+          "hareket_prompt": "slow push-in toward the horizon, clouds drifting slowly, faint glow pulsing gently"
+        },
+        {
+          "cumle": 5,
+          "gorsel_prompt": "19th-century oil painting of rifles and weapons stacked in an orderly row inside a stone government armoury, shaft of light through a high window, dust in the air, dark navy and muted brass tones, dramatic chiaroscuro, visible brushstrokes, no text",
+          "hareket_prompt": "slow push-in toward the light beam, dust particles drifting softly"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "kartlar",
+          "cumle": 1,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "KATAIB HEZBOLLAH",
+              "unvan": "Armed faction issuing threats",
+              "cumle": 1
+            },
+            {
+              "ulke": "ALI AL-ZAIDI",
+              "unvan": "Prime Minister of Iraq",
+              "cumle": 2
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "damga",
+          "cumle": 3,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "MAXIMUM\nALERT",
+          "alt": "26 December 2026"
+        },
+        {
+          "tur": "damga",
+          "cumle": 4,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "DRONE ATTACK\nKUWAIT",
+          "alt": "US military base"
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 5,
+          "satirlar": [
+            "All weapons",
+            "under **state** control"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        }
+      ],
+      "aciklama": "Iraq on maximum alert after militia threats\n\nOn 26 December 2026, Iraq's Office of the Commander-in-Chief of the Armed Forces ordered all military and security forces to raise alert and combat readiness to maximum levels, stepping up intelligence and field operations to protect citizens and vital infrastructure. Interior Minister Yasser al-Maliki deployed security units across Baghdad.\n\nThe order followed threats by Kataib Hezbollah, which told residents within 250 metres of the US Embassy in Baghdad to leave from 6pm, urged customers to withdraw deposits from a bank it linked to Prime Minister Ali al-Zaidi, and told employees of companies it tied to him to quit within three days. A day earlier, the group claimed a drone attack on a US military base in Kuwait; Kuwait said drones had been launched from Iraqi territory.\n\nTensions have grown as al-Zaidi's government seeks to bring all weapons under state control. Earlier this month, three brigades linked to the group were ordered to disband after a deadline to withdraw from Jurf al-Sakhar, a demand the group rejected.\n\nSource: Anadolu Agency, Middle East Eye\n\n#Iraq #Baghdad #KataibHezbollah #MiddleEast #Kuwait #Geopolitics #Security #WorldNews #IlmSanat",
+      "tur": "haber",
+      "kaynaklar": [
+        {
+          "ad": "Anadolu Agency",
+          "baslik": "Iraq puts military, security forces on highest alert after Kataib Hezbollah threats",
+          "link": "https://www.aa.com.tr/en/middle-east/iraq-puts-military-security-forces-on-highest-alert-after-kataib-hezbollah-threats/4171874"
+        },
+        {
+          "ad": "Middle East Eye",
+          "baslik": "Iraq on high alert after Kataeb Hezbollah warns residents near US embassy to leave",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/iraq-high-alert-after-kataeb-hezbollah-warns-residents-near-us-embassy"
+        },
+        {
+          "ad": "Middle East Eye",
+          "baslik": "Iraq on high alert after Kataeb Hezbollah warns residents near US embassy to leave",
+          "link": "https://www.middleeasteye.net/news/iraq-high-alert-after-kataeb-hezbollah-warns-residents-near-us-embassy-leave"
+        }
+      ]
+    },
+    "sonuc": "📸 Instagram: https://www.instagram.com/reel/Dha_qQEgjIB/\n\n🎵 TikTok taslağı: gelen kutuna gönderildi — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
+    "tiktokTamam": true
   }
 }
