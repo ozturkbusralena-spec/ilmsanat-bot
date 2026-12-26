@@ -15258,8 +15258,8 @@
   "2026-12-26_1100_tablo": {
     "zaman": "2026-12-26T10:00:00.000Z",
     "tur": "tablo",
-    "durum": "onay_bekliyor",
-    "guncelleme": "2026-12-26T07:06:59.779Z",
+    "durum": "suresi_gecti",
+    "guncelleme": "2026-12-26T13:33:08.588Z",
     "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-26_1100_tablo/video.mp4",
     "driveUrl": "https://drive.usercontent.google.com/download?id=1v_56SQrNyR6Y2EE8vAKD1Zli9l8Com2o&export=download&confirm=t",
     "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-26_1100_tablo/kapak_kucuk.jpg",
@@ -15377,5 +15377,132 @@
         }
       ]
     }
+  },
+  "2026-12-26_1400_analiz": {
+    "zaman": "2026-12-26T13:00:00.000Z",
+    "tur": "analiz",
+    "durum": "paylasildi",
+    "guncelleme": "2026-12-26T13:45:12.881Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-26_1400_analiz/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1N3jQc8oDfOflwr5aOZ_KL9KezABF4-Iy&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-26_1400_analiz/kapak_kucuk.jpg",
+    "aciklama": "Israel on Iran: Coordination, Not Moderation\n\nGadi Eisenkot's government took office on 10 December after the October Knesset elections, ending Benjamin Netanyahu's tenure. In an analysis for Anadolu Agency, Dr. Yusuf Bahadır Keskin (Amasya University) argues that the new prime minister has not retreated from the goal of preventing Iran from reaching nuclear weapons capability. Israeli officials place an estimated 440 kg uranium stockpile, enough for 11 bombs if further enriched, at the top of his agenda, with missiles second.\n\nThe shift, Keskin writes, is in method: Eisenkot holds that the Iranian regime could collapse through economic pressure, blockade and internal dynamics rather than air strikes, and ties any decision on war to a shared calculation with Washington. His first face-to-face meeting with Donald Trump on 22 December produced no strike timetable but a joint strategy team, led on the Israeli side by National Security Adviser Nitzan Alon.\n\nAssoc. Prof. Muhammed Hüseyin Mercan (Ankara Yıldırım Beyazıt University) similarly notes that Israel signalled no change of stance on Iran, only that it would not enter open conflict without US leadership. Keskin concludes that if no common formula is found on the fate of Iran's uranium, the military option could come back to the fore.\n\nSource: Anadolu Agency (Analysis by Dr. Yusuf Bahadır Keskin and Assoc. Prof. Muhammed Hüseyin Mercan)\n\n#Israel #Iran #Eisenkot #Trump #MiddleEast #Geopolitics #NuclearProgram #ForeignPolicy #Analysis #IlmSanat",
+    "baslik": "Israel on Iran: Coordination, Not Moderation",
+    "plan": {
+      "etiket": "ANALYSIS",
+      "baslik": "Israel on Iran: **Coordination**, Not **Moderation**",
+      "hook_satirlar": [
+        "Israel's new leader hasn't softened on Iran",
+        "He has **synced**",
+        "with Washington"
+      ],
+      "cumleler": [
+        "Israel's new leader hasn't softened on Iran; he has synced with Washington.",
+        "Gadi Eisenkot replaced Benjamin Netanyahu on December 10.",
+        "His goal is unchanged: no Iranian nuclear weapons capability.",
+        "Israeli officials point to about 440 kilograms of uranium, enough for eleven bombs if enriched further.",
+        "What changes is method.",
+        "Eisenkot believes the regime can fall through blockade and economic pressure, not air strikes.",
+        "Meeting Trump on December 22, he left with a joint strategy team, not a strike date.",
+        "But if no formula on that uranium emerges, the military option may return."
+      ],
+      "sahneler": [
+        {
+          "cumle": 0,
+          "gorsel_prompt": "19th-century academic oil painting, two silhouetted statesmen seen from behind at opposite ends of a long candlelit table covered with an antique map of the Middle East, dark desaturated navy and muted brass tones, dramatic chiaroscuro, cinematic composition, visible brushstrokes, no text",
+          "hareket_prompt": "Slow push-in toward the map on the table, candle flames flickering gently"
+        },
+        {
+          "cumle": 1,
+          "gorsel_prompt": "19th-century oil painting of an empty government chamber at dusk, a single high-backed chair beside tall windows, long shadows across a marble floor, dark navy and muted brass palette, dramatic chiaroscuro, visible brushstrokes, no people's faces, no text",
+          "hareket_prompt": "Gentle lateral drift across the chamber, soft light shifting through the windows"
+        },
+        {
+          "cumle": 2,
+          "gorsel_prompt": "Copperplate engraving style antique map of Persia and the Levant, brass compass and dividers resting on it, dark desaturated navy and aged brass tones, dramatic side lighting, cinematic composition, no letters or labels",
+          "hareket_prompt": "Slow overhead push-in on the map, faint dust drifting in the light"
+        },
+        {
+          "cumle": 3,
+          "gorsel_prompt": "19th-century academic oil painting of sealed heavy metal canisters stacked in a dim stone vault, a single shaft of cold light, dark navy and muted brass tones, dramatic chiaroscuro, visible brushstrokes, ominous atmosphere, no text or symbols",
+          "hareket_prompt": "Very slow push-in through the vault, thin mist hanging in the light beam"
+        },
+        {
+          "cumle": 5,
+          "gorsel_prompt": "19th-century marine oil painting of dark warships forming a blockade line across a misty gulf at twilight, distant coastline, desaturated navy and muted brass palette, dramatic chiaroscuro, visible brushstrokes, no flags, no text",
+          "hareket_prompt": "Slow drift along the line of ships, mist rolling softly over the water"
+        },
+        {
+          "cumle": 6,
+          "gorsel_prompt": "19th-century academic oil painting of a grand conference room with silhouetted advisers gathered around a lamp-lit table of maps and documents, faces in shadow, dark navy and brass tones, dramatic chiaroscuro, cinematic composition, visible brushstrokes, no readable text",
+          "hareket_prompt": "Slow push-in toward the table, lamplight flickering subtly, clouds of smoke drifting"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "kartlar",
+          "cumle": 1,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "GADI EISENKOT",
+              "unvan": "Israeli PM since 10 December",
+              "cumle": 1
+            },
+            {
+              "ulke": "BENJAMIN NETANYAHU",
+              "unvan": "Former prime minister",
+              "cumle": 1
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "damga",
+          "cumle": 3,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "440 KG\nURANIUM",
+          "alt": "Enough for 11 bombs"
+        },
+        {
+          "tur": "damga",
+          "cumle": 6,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "JOINT\nSTRATEGY TEAM",
+          "alt": "22 December"
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 7,
+          "satirlar": [
+            "No uranium formula?",
+            "The **military** option",
+            "may return"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        }
+      ],
+      "aciklama": "Israel on Iran: Coordination, Not Moderation\n\nGadi Eisenkot's government took office on 10 December after the October Knesset elections, ending Benjamin Netanyahu's tenure. In an analysis for Anadolu Agency, Dr. Yusuf Bahadır Keskin (Amasya University) argues that the new prime minister has not retreated from the goal of preventing Iran from reaching nuclear weapons capability. Israeli officials place an estimated 440 kg uranium stockpile, enough for 11 bombs if further enriched, at the top of his agenda, with missiles second.\n\nThe shift, Keskin writes, is in method: Eisenkot holds that the Iranian regime could collapse through economic pressure, blockade and internal dynamics rather than air strikes, and ties any decision on war to a shared calculation with Washington. His first face-to-face meeting with Donald Trump on 22 December produced no strike timetable but a joint strategy team, led on the Israeli side by National Security Adviser Nitzan Alon.\n\nAssoc. Prof. Muhammed Hüseyin Mercan (Ankara Yıldırım Beyazıt University) similarly notes that Israel signalled no change of stance on Iran, only that it would not enter open conflict without US leadership. Keskin concludes that if no common formula is found on the fate of Iran's uranium, the military option could come back to the fore.\n\nSource: Anadolu Agency (Analysis by Dr. Yusuf Bahadır Keskin and Assoc. Prof. Muhammed Hüseyin Mercan)\n\n#Israel #Iran #Eisenkot #Trump #MiddleEast #Geopolitics #NuclearProgram #ForeignPolicy #Analysis #IlmSanat",
+      "tur": "analiz",
+      "kaynaklar": [
+        {
+          "ad": "Anadolu Ajansı Analiz",
+          "baslik": "İsrail'in İran stratejisi: Ilımlılık değil, eş güdüm",
+          "link": "https://www.aa.com.tr/tr/analiz/israilin-iran-stratejisi-ilimlilik-degil-es-gudum/4168597"
+        },
+        {
+          "ad": "Anadolu Ajansı Analiz",
+          "baslik": "Eisenkot-Trump görüşmesi: Yeni bir dönemin başlangıcı mı?",
+          "link": "https://www.aa.com.tr/tr/analiz/eisenkot-trump-gorusmesi-yeni-bir-donemin-baslangici-mi/4169604"
+        }
+      ]
+    },
+    "sonuc": "📸 Instagram: https://www.instagram.com/reel/DhafOsLhXyx/\n\n🎵 TikTok taslağı: gelen kutuna gönderildi — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
+    "tiktokTamam": true
   }
 }
