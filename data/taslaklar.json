@@ -15892,8 +15892,8 @@
   "2026-12-27_1400_analiz": {
     "zaman": "2026-12-27T13:00:00.000Z",
     "tur": "analiz",
-    "durum": "onay_bekliyor",
-    "guncelleme": "2026-12-27T10:15:31.698Z",
+    "durum": "paylasildi",
+    "guncelleme": "2026-12-27T14:46:11.937Z",
     "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-27_1400_analiz/video.mp4",
     "driveUrl": "https://drive.usercontent.google.com/download?id=1loKte1LWdBy-NAdOSa0UY4C1pbVA9IiX&export=download&confirm=t",
     "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-27_1400_analiz/kapak_kucuk.jpg",
@@ -16006,6 +16006,137 @@
           "link": "https://www.aa.com.tr/tr/analiz/hizbullah-in-varolus-gosterileri-ve-siyasi-cikmazlar/4170774"
         }
       ]
-    }
+    },
+    "sonuc": "📸 Instagram: https://www.instagram.com/reel/DhdLCEhOQZW/\n\n🎵 TikTok taslağı: gelen kutuna gönderildi — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
+    "tiktokTamam": true
+  },
+  "2026-12-27_1800_haber": {
+    "zaman": "2026-12-27T17:00:00.000Z",
+    "tur": "haber",
+    "durum": "paylasildi",
+    "guncelleme": "2026-12-27T17:01:19.265Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-27_1800_haber/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1clZFH5iA23SezaXQnD0Z79CouphCsGGb&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-27_1800_haber/kapak_kucuk.jpg",
+    "aciklama": "Houthis hit Jeddah power station, coalition says\n\nThe Saudi-led coalition said the Houthis attacked a power transmission station in Jeddah, vowing in a statement on X to respond firmly to what it called systematic Houthi attacks on civilians and civilian infrastructure. It gave no details on casualties or damage.\n\nHours earlier, coalition spokesman Maj. Gen. Turki al-Maliki said air defences intercepted and destroyed two Houthi drones launched toward western Saudi Arabia. A day before that, Saudi Civil Defense said two women, an Egyptian and a Syrian, were killed and 24 people injured by falling debris from a Houthi cruise missile intercepted over the Riyadh region, with limited damage to civilian properties.\n\nYemen has been in conflict since the Houthis seized Sanaa and several provinces in September 2014. A Saudi-led coalition intervened in March 2015 in support of the internationally recognised government.\n\nSource: Anadolu Agency, Middle East Eye\n\n#Yemen #Houthis #SaudiArabia #Jeddah #Riyadh #MiddleEast #RedSea #Geopolitics #IlmSanat",
+    "baslik": "Houthis hit Jeddah power station, coalition says",
+    "plan": {
+      "etiket": "ESCALATION",
+      "baslik": "Houthis hit **Jeddah power station**, coalition says",
+      "hook_satirlar": [
+        "The Houthis struck",
+        "a power station",
+        "in **Jeddah**"
+      ],
+      "cumleler": [
+        "The Saudi-led coalition says the Houthis struck a power transmission station in Jeddah.",
+        "No casualty or damage details were given.",
+        "Hours earlier, air defences destroyed two Houthi drones heading for western Saudi Arabia.",
+        "A day before, debris from an intercepted cruise missile killed two women over the Riyadh region and injured 24.",
+        "The coalition now vows a firm response to what it calls systematic attacks on civilians.",
+        "Yemen's war began in 2014, when the Houthis seized Sanaa."
+      ],
+      "sahneler": [
+        {
+          "cumle": 0,
+          "gorsel_prompt": "19th-century academic oil painting of a Red Sea coastal city at night, silhouetted electrical transmission towers and a power station glowing with a distant orange fire, dark desaturated navy sky, muted brass highlights, dramatic chiaroscuro, cinematic wide composition, visible brushstrokes, no people, no text",
+          "hareket_prompt": "Slow push-in toward the glowing station, faint smoke drifting upward, subtle light flicker on the towers"
+        },
+        {
+          "cumle": 1,
+          "gorsel_prompt": "Dark oil painting of an empty industrial yard at dawn after an incident, haze and thin smoke hanging over transformers and cables, navy and muted brass palette, heavy chiaroscuro, visible brushstrokes, no people, no text",
+          "hareket_prompt": "Gentle lateral drift through the haze, mist slowly thinning"
+        },
+        {
+          "cumle": 2,
+          "gorsel_prompt": "19th-century oil painting of a desert night sky over western Arabia, two small dark winged silhouettes caught in searchlight beams above a rocky coastline, deep navy tones with brass light, dramatic chiaroscuro, cinematic composition, visible brushstrokes, no text",
+          "hareket_prompt": "Slow upward tilt following the searchlight beams, soft clouds drifting"
+        },
+        {
+          "cumle": 3,
+          "gorsel_prompt": "Academic oil painting of a sprawling desert capital at night seen from afar, faint glowing streaks and scattered embers falling from the sky over rooftops, desaturated navy and muted brass, chiaroscuro, visible brushstrokes, no faces, no blood, no text",
+          "hareket_prompt": "Very slow push-in over the rooftops, embers drifting gently downward"
+        },
+        {
+          "cumle": 4,
+          "gorsel_prompt": "Copperplate engraving style scene of a fortified command chamber, a large table with an antique map of the Arabian Peninsula, brass instruments and a single lamp, silhouetted officers seen from behind, navy and brass tones, dramatic chiaroscuro, no text",
+          "hareket_prompt": "Slow push-in toward the map table, lamp light flickering softly"
+        },
+        {
+          "cumle": 5,
+          "gorsel_prompt": "Antique map style oil painting of Yemen's highlands with an old walled mountain city of tall tower houses, storm clouds gathering above, muted navy and brass palette, chiaroscuro, visible brushstrokes, no text or letters",
+          "hareket_prompt": "Slow drift across the mountain city, storm clouds rolling gently"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "damga",
+          "cumle": 1,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "JEDDAH\nSTRIKE",
+          "alt": "No damage details released"
+        },
+        {
+          "tur": "kartlar",
+          "cumle": 2,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "SAUDI-LED COALITION",
+              "unvan": "2 drones intercepted",
+              "cumle": 2
+            },
+            {
+              "ulke": "SAUDI CIVIL DEFENSE",
+              "unvan": "2 killed, 24 injured near Riyadh",
+              "cumle": 3
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 4,
+          "satirlar": [
+            "Coalition vows",
+            "a **firm** response"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "damga",
+          "cumle": 5,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "WAR SINCE\n2014",
+          "alt": "Coalition intervened March 2015"
+        }
+      ],
+      "aciklama": "Houthis hit Jeddah power station, coalition says\n\nThe Saudi-led coalition said the Houthis attacked a power transmission station in Jeddah, vowing in a statement on X to respond firmly to what it called systematic Houthi attacks on civilians and civilian infrastructure. It gave no details on casualties or damage.\n\nHours earlier, coalition spokesman Maj. Gen. Turki al-Maliki said air defences intercepted and destroyed two Houthi drones launched toward western Saudi Arabia. A day before that, Saudi Civil Defense said two women, an Egyptian and a Syrian, were killed and 24 people injured by falling debris from a Houthi cruise missile intercepted over the Riyadh region, with limited damage to civilian properties.\n\nYemen has been in conflict since the Houthis seized Sanaa and several provinces in September 2014. A Saudi-led coalition intervened in March 2015 in support of the internationally recognised government.\n\nSource: Anadolu Agency, Middle East Eye\n\n#Yemen #Houthis #SaudiArabia #Jeddah #Riyadh #MiddleEast #RedSea #Geopolitics #IlmSanat",
+      "tur": "haber",
+      "kaynaklar": [
+        {
+          "ad": "Anadolu Agency",
+          "baslik": "Houthis attack power transmission station in Jeddah: Saudi-led coalition",
+          "link": "https://www.aa.com.tr/en/middle-east/houthis-attack-power-transmission-station-in-jeddah-saudi-led-coalition/4172532"
+        },
+        {
+          "ad": "Anadolu Agency",
+          "baslik": "Saudi-led coalition intercepts 2 Houthi drones targeting western Saudi Arabia",
+          "link": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-intercepts-2-houthi-drones-targeting-western-saudi-arabia/4172204"
+        },
+        {
+          "ad": "Middle East Eye",
+          "baslik": "Saudi-led coalition intercepts two Houthi drones over Saudi Arabia",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-intercepts-two-houthi-drones-over-saudi-arabia"
+        }
+      ]
+    },
+    "sonuc": "📸 Instagram: https://www.instagram.com/reel/Dhdae77vXVK/\n\n🎵 TikTok taslağı: gelen kutuna gönderildi — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
+    "tiktokTamam": true
   }
 }
