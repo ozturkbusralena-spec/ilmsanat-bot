@@ -15633,5 +15633,379 @@
     },
     "sonuc": "📸 Instagram: https://www.instagram.com/reel/Dha_qQEgjIB/\n\n🎵 TikTok taslağı: gelen kutuna gönderildi — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
     "tiktokTamam": true
+  },
+  "2026-12-27_0900_haber": {
+    "zaman": "2026-12-27T08:00:00.000Z",
+    "tur": "haber",
+    "durum": "paylasildi",
+    "guncelleme": "2026-12-27T08:01:05.703Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-27_0900_haber/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1J2l14eDNAZo45NKdITQ_Zmqmls5ZbfwY&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-27_0900_haber/kapak_kucuk.jpg",
+    "aciklama": "Israel kills Hezbollah chief of staff near Beirut\n\nAn Israeli strike on an apartment building in Dohet al-Hoss, Mount Lebanon, south of Beirut, on 26 December 2026 killed Hezbollah's military chief of staff, Bilal Abu Issa, also known as Mohammad Ali Sharaf. It was the closest attack to the Lebanese capital in months. Hezbollah confirmed his death on Sunday, saying he had been appointed in 2025 to oversee military planning and rebuilding efforts. An Israeli military official described him as the engine behind Hezbollah's attempts to restore its capabilities.\n\nAbu Issa had replaced Haytham Ali Tabatabai, killed in an Israeli strike in Beirut, who had himself succeeded Ali Karaki. The strike is the first on a senior Hezbollah figure since Prime Minister Gadi Eisenkot took office on 10 December; the United States was reportedly notified beforehand.\n\nThe attack comes despite a ceasefire in effect since 17 April and a US-mediated framework agreement signed on 26 June, which ties Israeli withdrawal to Hezbollah's disarmament. Hezbollah leader Naim Qassem has called the deal null and void, while Israeli troops remain in southern Lebanon.\n\nSource: Al Jazeera, Anadolu Agency, Middle East Eye\n\n#Hezbollah #Lebanon #Israel #Beirut #MiddleEast #Geopolitics #Eisenkot #Ceasefire #WorldNews #IlmSanat",
+    "baslik": "Israel kills Hezbollah chief of staff near Beirut",
+    "plan": {
+      "etiket": "KEY DEVELOPMENT",
+      "baslik": "Israel kills **Hezbollah chief of staff** near **Beirut**",
+      "hook_satirlar": [
+        "Hezbollah loses its",
+        "**third** chief of staff",
+        "in about three years"
+      ],
+      "cumleler": [
+        "Hezbollah has lost its third military chief of staff in about three years.",
+        "The Israeli strike hit an apartment south of Beirut, the closest attack to the capital in months.",
+        "Hezbollah confirmed that Bilal Abu Issa, also known as Mohammad Ali Sharaf, was killed.",
+        "Israel called him the engine behind the group's rearmament.",
+        "It is the first such strike since Prime Minister Gadi Eisenkot took office on December 10.",
+        "It comes despite an April ceasefire and a US-brokered deal tying Israeli withdrawal to disarmament."
+      ],
+      "sahneler": [
+        {
+          "cumle": 0,
+          "gorsel_prompt": "19th-century academic oil painting, the Lebanese coastline south of Beirut at dusk, terraced hills of Mount Lebanon rising behind low stone buildings, a single plume of grey smoke drifting into a stormy sky, dark desaturated navy and muted brass tones, dramatic chiaroscuro, cinematic vertical composition, visible brushstrokes, no text",
+          "hareket_prompt": "slow push-in toward the smoke plume, clouds drifting gently, faint light flicker on the horizon"
+        },
+        {
+          "cumle": 1,
+          "gorsel_prompt": "academic oil painting of a damaged multi-storey residential apartment building at night on a coastal slope, shattered windows glowing faintly, dust hanging in the air, emergency lantern light below, no people visible, dark navy and brass palette, dramatic chiaroscuro, visible brushstrokes, no text",
+          "hareket_prompt": "slow upward drift along the facade, dust and mist floating softly, lantern light flickering"
+        },
+        {
+          "cumle": 2,
+          "gorsel_prompt": "symbolic 19th-century oil painting, an empty commander's chair beside a wooden table with folded military maps and a brass compass in a dim room, a single candle casting long shadows, muted navy and brass tones, chiaroscuro, visible brushstrokes, no text, no faces",
+          "hareket_prompt": "gentle push-in on the empty chair, candle flame flickering softly"
+        },
+        {
+          "cumle": 3,
+          "gorsel_prompt": "copperplate engraving style scene of a shadowy underground workshop with stacked crates and silhouetted machinery under arched stone vaults, smoky lamplight, dark desaturated navy and muted brass, dramatic chiaroscuro, cinematic composition, no text or letters",
+          "hareket_prompt": "slow lateral drift through the vault, haze shifting, lamplight flickering gently"
+        },
+        {
+          "cumle": 4,
+          "gorsel_prompt": "academic oil painting of a grand government hall at night, long empty council table with brass lamps and sealed documents, tall windows showing a dark city, silhouette of a lone figure seen from behind at a window, navy and brass palette, chiaroscuro, visible brushstrokes, no text, no recognisable face",
+          "hareket_prompt": "slow push-in along the council table toward the window, soft lamp flicker"
+        },
+        {
+          "cumle": 5,
+          "gorsel_prompt": "antique engraved map of Lebanon and the eastern Mediterranean coast on aged parchment, mountains and river valleys rendered in fine hatching, brass dividers and a candle resting on the map, dark navy and muted brass tones, dramatic side lighting, no lettering or text",
+          "hareket_prompt": "slow overhead drift across the map from the coast toward the south, candle light flickering"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "damga",
+          "cumle": 1,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "STRIKE NEAR\nBEIRUT",
+          "alt": "26 December 2026"
+        },
+        {
+          "tur": "kartlar",
+          "cumle": 2,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "HEZBOLLAH",
+              "unvan": "Confirms chief of staff killed",
+              "cumle": 2
+            },
+            {
+              "ulke": "ISRAEL",
+              "unvan": "Says he led rearmament",
+              "cumle": 3
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 4,
+          "satirlar": [
+            "First senior strike",
+            "under PM **Eisenkot**"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "damga",
+          "cumle": 5,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "CEASEFIRE\nSINCE APRIL 17",
+          "alt": "Framework deal: June 26"
+        }
+      ],
+      "aciklama": "Israel kills Hezbollah chief of staff near Beirut\n\nAn Israeli strike on an apartment building in Dohet al-Hoss, Mount Lebanon, south of Beirut, on 26 December 2026 killed Hezbollah's military chief of staff, Bilal Abu Issa, also known as Mohammad Ali Sharaf. It was the closest attack to the Lebanese capital in months. Hezbollah confirmed his death on Sunday, saying he had been appointed in 2025 to oversee military planning and rebuilding efforts. An Israeli military official described him as the engine behind Hezbollah's attempts to restore its capabilities.\n\nAbu Issa had replaced Haytham Ali Tabatabai, killed in an Israeli strike in Beirut, who had himself succeeded Ali Karaki. The strike is the first on a senior Hezbollah figure since Prime Minister Gadi Eisenkot took office on 10 December; the United States was reportedly notified beforehand.\n\nThe attack comes despite a ceasefire in effect since 17 April and a US-mediated framework agreement signed on 26 June, which ties Israeli withdrawal to Hezbollah's disarmament. Hezbollah leader Naim Qassem has called the deal null and void, while Israeli troops remain in southern Lebanon.\n\nSource: Al Jazeera, Anadolu Agency, Middle East Eye\n\n#Hezbollah #Lebanon #Israel #Beirut #MiddleEast #Geopolitics #Eisenkot #Ceasefire #WorldNews #IlmSanat",
+      "tur": "haber",
+      "kaynaklar": [
+        {
+          "ad": "Al Jazeera",
+          "baslik": "Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut",
+          "link": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut"
+        },
+        {
+          "ad": "Anadolu Agency",
+          "baslik": "Hezbollah confirms senior military commander killed in Israeli airstrike south of Beirut",
+          "link": "https://www.aa.com.tr/en/middle-east/hezbollah-confirms-senior-military-commander-killed-in-israeli-airstrike-south-of-beirut/4172162"
+        },
+        {
+          "ad": "Middle East Eye",
+          "baslik": "Hezbollah confirms chief of staff Bilal Abou Issa killed in Israeli strike",
+          "link": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-confirms-chief-staff-bilal-abou-issa-killed-israeli-strike"
+        }
+      ]
+    },
+    "sonuc": "📸 Instagram: https://www.instagram.com/reel/DhccrqJO983/\n\n🎵 TikTok taslağı: gelen kutuna gönderildi — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
+    "tiktokTamam": true
+  },
+  "2026-12-27_1100_tablo": {
+    "zaman": "2026-12-27T10:00:00.000Z",
+    "tur": "tablo",
+    "durum": "paylasildi",
+    "guncelleme": "2026-12-27T10:01:37.470Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-27_1100_tablo/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1b1_QQMuScfyoCAm29UkZ2bIixzI0s7_l&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-27_1100_tablo/kapak_kucuk.jpg",
+    "aciklama": "Alma-Tadema's Egypt Before Egypt\n\n\"An Egyptian in a Doorway\" (1865), oil on wood, is an early work by Sir Lawrence Alma-Tadema, painted while he was still based on the Continent. A lone figure stands framed by a doorway, an intimate composition that anticipates the archaeological settings that would later define his career.\n\nBorn in Dronrijp in the Netherlands in 1836 and trained in Antwerp, Alma-Tadema moved to London in 1870, became a British subject and was knighted in 1899. He died in Wiesbaden in 1912. His Egyptian scenes of the 1860s were built from museum collections and published sources long before he visited Egypt himself.\n\nThe painting invites a nuanced reading of Orientalism: scholarly attention to ancient objects and architecture sits alongside a vision of the East composed for European audiences. The work is in the collection of The Metropolitan Museum of Art, New York.\n\nSource: The Metropolitan Museum of Art\n\n#AlmaTadema #OrientalistArt #Orientalism #AncientEgypt #VictorianArt #ArtHistory #MetMuseum #OilPainting #IlmSanat",
+    "baslik": "Alma-Tadema's Egypt Before Egypt",
+    "plan": {
+      "baslik": "Alma-Tadema's **Egypt** Before **Egypt**",
+      "hook_satirlar": [
+        "He painted ancient **Egypt**",
+        "decades before",
+        "he ever went there"
+      ],
+      "cumleler": [
+        "Alma-Tadema painted ancient Egypt decades before he ever set foot there.",
+        "In 1865, he placed a single Egyptian figure in a doorway, on a small wooden panel.",
+        "The doorway frames the figure like a stage, turning an ordinary threshold into a glimpse of antiquity.",
+        "His Egypt was assembled from museums, books and objects, not from travel.",
+        "That is the Orientalist paradox: careful archaeology, yet a world imagined from Europe.",
+        "Born in Dronrijp, in the Netherlands, in 1836, he trained in Antwerp.",
+        "He settled in London in 1870, became a British subject, and was knighted in 1899.",
+        "He died in Wiesbaden in 1912, famed for reconstructing the ancient world.",
+        "This early panel now belongs to the Metropolitan Museum of Art in New York."
+      ],
+      "odaklar": [
+        {
+          "cumle": 0,
+          "odak": "genel"
+        },
+        {
+          "cumle": 1,
+          "odak": "orta"
+        },
+        {
+          "cumle": 2,
+          "odak": "sol_ust"
+        },
+        {
+          "cumle": 3,
+          "odak": "sag_alt"
+        },
+        {
+          "cumle": 5,
+          "odak": "orta"
+        },
+        {
+          "cumle": 7,
+          "odak": "genel"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "buyuk",
+          "cumle": 4,
+          "satirlar": [
+            "Careful archaeology,",
+            "an **imagined** world"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "damga",
+          "cumle": 5,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "SIR LAWRENCE\nALMA-TADEMA",
+          "alt": "1836–1912"
+        },
+        {
+          "tur": "kartlar",
+          "cumle": 6,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "NETHERLANDS",
+              "unvan": "Born in Dronrijp, 1836",
+              "cumle": 5
+            },
+            {
+              "ulke": "BRITAIN",
+              "unvan": "London from 1870, knighted 1899",
+              "cumle": 6
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "damga",
+          "cumle": 8,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "THE MET\nNEW YORK",
+          "alt": "Oil on wood, 1865"
+        }
+      ],
+      "aciklama": "Alma-Tadema's Egypt Before Egypt\n\n\"An Egyptian in a Doorway\" (1865), oil on wood, is an early work by Sir Lawrence Alma-Tadema, painted while he was still based on the Continent. A lone figure stands framed by a doorway, an intimate composition that anticipates the archaeological settings that would later define his career.\n\nBorn in Dronrijp in the Netherlands in 1836 and trained in Antwerp, Alma-Tadema moved to London in 1870, became a British subject and was knighted in 1899. He died in Wiesbaden in 1912. His Egyptian scenes of the 1860s were built from museum collections and published sources long before he visited Egypt himself.\n\nThe painting invites a nuanced reading of Orientalism: scholarly attention to ancient objects and architecture sits alongside a vision of the East composed for European audiences. The work is in the collection of The Metropolitan Museum of Art, New York.\n\nSource: The Metropolitan Museum of Art\n\n#AlmaTadema #OrientalistArt #Orientalism #AncientEgypt #VictorianArt #ArtHistory #MetMuseum #OilPainting #IlmSanat",
+      "etiket": "ORIENTALIST ART",
+      "tur": "tablo",
+      "eser": {
+        "baslik": "An Egyptian in a Doorway",
+        "ressam": "Sir Lawrence Alma-Tadema",
+        "ressamBilgi": "British (born The Netherlands), Dronrijp 1836–1912 Wiesbaden",
+        "tarih": "1865",
+        "teknik": "Oil on wood",
+        "gorsel": "https://images.metmuseum.org/CRDImages/ep/original/DP-16686-001.jpg",
+        "link": "https://www.metmuseum.org/art/collection/search/441350",
+        "kaynak": "The Metropolitan Museum of Art"
+      },
+      "kaynaklar": [
+        {
+          "ad": "The Metropolitan Museum of Art",
+          "baslik": "An Egyptian in a Doorway",
+          "link": "https://www.metmuseum.org/art/collection/search/441350"
+        }
+      ]
+    },
+    "sonuc": "📸 Instagram: https://www.instagram.com/reel/Dhcqc8-hh-8/\n\n🎵 TikTok taslağı: gelen kutuna gönderildi — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
+    "tiktokTamam": true
+  },
+  "2026-12-27_1400_analiz": {
+    "zaman": "2026-12-27T13:00:00.000Z",
+    "tur": "analiz",
+    "durum": "onay_bekliyor",
+    "guncelleme": "2026-12-27T10:15:31.698Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-27_1400_analiz/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1loKte1LWdBy-NAdOSa0UY4C1pbVA9IiX&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-27_1400_analiz/kapak_kucuk.jpg",
+    "aciklama": "Hezbollah's street fight and the Shiite rift\n\nHezbollah's protests in Lebanon are approaching their first month with no retreat from either the group or the government, suggesting a long-term power struggle rather than a passing dispute. Secretary-General Naim Qassem has framed the demonstrations as a struggle to protect the movement's existence, while the army's close security presence and supporters' restraint have so far prevented wider civil unrest.\n\nIn an analysis for Anadolu Agency, Dr. Tuba Yıldız of Istanbul University's Faculty of Theology argues that the protests have exposed shifts within the Shiite duo. Amal has withheld street support, and a surprise Iranian delegation to Beirut was read as an effort to ease tensions. After the 1988–1990 'War of the Brothers', Hezbollah took the military role and Amal leader Nabih Berri shaped politics; today Hezbollah increasingly relies on Berri's parliamentary and institutional weight.\n\nThe core dispute is the future of southern Lebanon as UNIFIL's phased withdrawal, expected to finish by the end of 2027, approaches. Hezbollah rejects a US-led monitoring mechanism outside the UN, while the government seeks multinational support and army control in the south. Without a compromise, the author expects new political crises.\n\nSource: Anadolu Agency (Analysis by Dr. Tuba Yıldız)\n\n#Lebanon #Hezbollah #Amal #NabihBerri #UNIFIL #MiddleEast #Geopolitics #Beirut #IlmSanat",
+    "baslik": "Hezbollah's street fight and the Shiite rift",
+    "plan": {
+      "etiket": "ANALYSIS",
+      "baslik": "Hezbollah's **street fight** and the **Shiite rift**",
+      "hook_satirlar": [
+        "Hezbollah's protests near",
+        "their first month —",
+        "no one has **stepped back**"
+      ],
+      "cumleler": [
+        "Hezbollah's protests in Lebanon near their first month, and neither side has stepped back.",
+        "Naim Qassem calls it a fight for the group's existence.",
+        "Yet its Shiite partner Amal has stayed off the streets.",
+        "After their 1988–1990 War of the Brothers, Hezbollah kept the guns and Nabih Berri ran politics.",
+        "Now Hezbollah needs Berri's parliamentary weight to protect its arms.",
+        "Iran sent a surprise delegation to Beirut to steady the alliance.",
+        "The real prize is the south, as UN peacekeepers leave by late 2027.",
+        "Hezbollah rejects US-led oversight; the government wants the army in charge."
+      ],
+      "sahneler": [
+        {
+          "cumle": 0,
+          "gorsel_prompt": "19th-century academic oil painting of a crowded Beirut street at dusk, anonymous silhouetted crowds holding torches beneath old Ottoman-era stone buildings, distant soldiers in shadow, dark desaturated navy and muted brass tones, dramatic chiaroscuro, cinematic vertical composition, visible brushstrokes, no text",
+          "hareket_prompt": "Slow push-in toward the crowd, torchlight gently flickering, faint drifting smoke"
+        },
+        {
+          "cumle": 2,
+          "gorsel_prompt": "Academic oil painting of an empty stone square beside a quiet mosque courtyard at night, a single lantern, a closed wooden door, contrast with distant glow of protests on the horizon, dark navy and brass palette, dramatic chiaroscuro, visible brushstrokes, no text",
+          "hareket_prompt": "Gentle lateral drift across the empty square, lantern light softly flickering"
+        },
+        {
+          "cumle": 3,
+          "gorsel_prompt": "Copperplate engraving style scene of two cloaked silhouetted figures facing each other across a table, one with a rifle resting beside him, the other with ledgers and a quill, candlelit chamber, muted brass and navy tones, deep chiaroscuro, no faces visible, no text",
+          "hareket_prompt": "Slow push-in between the two figures, candle flame trembling softly"
+        },
+        {
+          "cumle": 5,
+          "gorsel_prompt": "19th-century oil painting of a carriage convoy arriving at a grand Beirut government building at night, silhouetted envoys ascending marble steps, mist rolling in from the sea, dark desaturated navy and muted brass, cinematic chiaroscuro, visible brushstrokes, no text",
+          "hareket_prompt": "Slow upward tilt along the steps, mist drifting, soft lamp flicker"
+        },
+        {
+          "cumle": 6,
+          "gorsel_prompt": "Antique engraved map of southern Lebanon with hills, rivers and coastline, a small watchtower with pale painted helmets resting on a parapet, sunset fading over the border hills, navy and brass tones, dramatic lighting, no letters or labels",
+          "hareket_prompt": "Slow drift across the map toward the southern hills, clouds passing slowly"
+        },
+        {
+          "cumle": 7,
+          "gorsel_prompt": "Academic oil painting of a lone military outpost on a southern Lebanese hilltop at dawn, silhouetted soldiers watching the valley, storm clouds gathering above, dark navy and muted brass palette, dramatic chiaroscuro, visible brushstrokes, no flags, no text",
+          "hareket_prompt": "Slow push-in toward the outpost, storm clouds rolling gently, light shifting"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "kartlar",
+          "cumle": 1,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "HEZBOLLAH",
+              "unvan": "Naim Qassem, Secretary-General",
+              "cumle": 1
+            },
+            {
+              "ulke": "AMAL",
+              "unvan": "Nabih Berri, leader — no street support",
+              "cumle": 2
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "damga",
+          "cumle": 3,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "WAR OF THE\nBROTHERS",
+          "alt": "1988–1990"
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 4,
+          "satirlar": [
+            "The Shiite dependence",
+            "has **reversed**"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "damga",
+          "cumle": 6,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "UNIFIL\nWITHDRAWAL",
+          "alt": "By end of 2027"
+        }
+      ],
+      "aciklama": "Hezbollah's street fight and the Shiite rift\n\nHezbollah's protests in Lebanon are approaching their first month with no retreat from either the group or the government, suggesting a long-term power struggle rather than a passing dispute. Secretary-General Naim Qassem has framed the demonstrations as a struggle to protect the movement's existence, while the army's close security presence and supporters' restraint have so far prevented wider civil unrest.\n\nIn an analysis for Anadolu Agency, Dr. Tuba Yıldız of Istanbul University's Faculty of Theology argues that the protests have exposed shifts within the Shiite duo. Amal has withheld street support, and a surprise Iranian delegation to Beirut was read as an effort to ease tensions. After the 1988–1990 'War of the Brothers', Hezbollah took the military role and Amal leader Nabih Berri shaped politics; today Hezbollah increasingly relies on Berri's parliamentary and institutional weight.\n\nThe core dispute is the future of southern Lebanon as UNIFIL's phased withdrawal, expected to finish by the end of 2027, approaches. Hezbollah rejects a US-led monitoring mechanism outside the UN, while the government seeks multinational support and army control in the south. Without a compromise, the author expects new political crises.\n\nSource: Anadolu Agency (Analysis by Dr. Tuba Yıldız)\n\n#Lebanon #Hezbollah #Amal #NabihBerri #UNIFIL #MiddleEast #Geopolitics #Beirut #IlmSanat",
+      "tur": "analiz",
+      "kaynaklar": [
+        {
+          "ad": "Anadolu Ajansı Analiz",
+          "baslik": "Hizbullah’ın \"varoluş\" gösterileri ve siyasi çıkmazlar",
+          "link": "https://www.aa.com.tr/tr/analiz/hizbullah-in-varolus-gosterileri-ve-siyasi-cikmazlar/4170774"
+        }
+      ]
+    }
   }
 }
