@@ -16138,5 +16138,132 @@
     },
     "sonuc": "📸 Instagram: https://www.instagram.com/reel/Dhdae77vXVK/\n\n🎵 TikTok taslağı: gelen kutuna gönderildi — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
     "tiktokTamam": true
+  },
+  "2026-12-28_0900_haber": {
+    "zaman": "2026-12-28T08:00:00.000Z",
+    "tur": "haber",
+    "durum": "kacirildi",
+    "guncelleme": "2026-12-28T10:18:04.699Z"
+  },
+  "2026-12-28_1400_analiz": {
+    "zaman": "2026-12-28T13:00:00.000Z",
+    "tur": "analiz",
+    "durum": "paylasildi",
+    "guncelleme": "2026-12-28T13:02:32.922Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-28_1400_analiz/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1SiT_0AQnb9FUAnb0CwRBtGNz8mmtCin_&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-28_1400_analiz/kapak_kucuk.jpg",
+    "aciklama": "Tehran's 2027 agenda: crises, pressures and new balances\n\nIn an analysis published by Anadolu Agency on 28 December 2026, Hakkı Uygur examines the challenges Iran will face in the new year.\n\nAccording to Uygur, these challenges are not limited to the direct consequences of the war with the United States, the economic conditions the country is in, or opposition political groups. His analysis frames Tehran's coming year around crises, pressures and shifting balances.\n\nSource: Hakkı Uygur, Anadolu Agency (Anadolu Ajansı) Analysis\n\n#Iran #Tehran #MiddleEast #Geopolitics #USIran #IranEconomy #Analysis #2027 #IlmSanat",
+    "baslik": "Tehran's 2027 agenda: crises and new balances",
+    "plan": {
+      "etiket": "ANALYSIS",
+      "baslik": "Tehran's **2027 agenda**: crises and **new balances**",
+      "hook_satirlar": [
+        "Iran enters 2027",
+        "facing more than",
+        "a war's **aftermath**"
+      ],
+      "cumleler": [
+        "Iran enters 2027 facing more than a war's aftermath.",
+        "That is the core argument of a new analysis by Hakkı Uygur for Anadolu Agency.",
+        "Published on 28 December 2026, it maps Tehran's agenda for the year ahead.",
+        "Three pressures are obvious.",
+        "First, the direct consequences of the war with the United States.",
+        "Second, the economic conditions the country is living through.",
+        "Third, the opposition political groups.",
+        "But Uygur argues the list does not end there.",
+        "His framing points to a year of crises, pressures and new balances.",
+        "For Tehran, the challenge is wider than any single front."
+      ],
+      "sahneler": [
+        {
+          "cumle": 0,
+          "gorsel_prompt": "19th-century academic oil painting of Tehran at dusk seen from a hillside, domes and minarets beneath heavy storm clouds, Alborz mountains looming behind, dark desaturated navy and muted brass tones, dramatic chiaroscuro, cinematic vertical composition, visible brushstrokes, no text",
+          "hareket_prompt": "Slow push-in toward the city skyline, clouds drifting gently overhead, faint flicker of distant lamplight"
+        },
+        {
+          "cumle": 1,
+          "gorsel_prompt": "Dim study interior painted in 19th-century academic style, a scholar's desk with an antique map of Persia, brass oil lamp, quill and stacked books, silhouette of a figure seen from behind, navy shadows and brass highlights, chiaroscuro, visible brushstrokes, no letters or text",
+          "hareket_prompt": "Gentle drift across the desk, lamp flame flickering softly, dust motes floating in the light"
+        },
+        {
+          "cumle": 3,
+          "gorsel_prompt": "Antique copperplate engraving style map of Iran and the surrounding region, aged parchment tinted in muted navy and brass, three faint brass compass markers placed on the land, dramatic vignette lighting, no text or labels",
+          "hareket_prompt": "Slow top-down push-in over the map, subtle light sweep across the parchment"
+        },
+        {
+          "cumle": 5,
+          "gorsel_prompt": "19th-century oil painting of a quiet covered Persian bazaar, shuttered stalls, empty brass scales on a counter, shafts of pale light through vaulted ceiling openings, dark navy and muted brass palette, chiaroscuro, visible brushstrokes, no people's faces, no text",
+          "hareket_prompt": "Slow dolly forward through the bazaar corridor, light beams shimmering with drifting dust"
+        },
+        {
+          "cumle": 7,
+          "gorsel_prompt": "Academic oil painting of a vast Persian palace hall at night, a large chessboard on a carved table with scattered pieces, tall arched windows showing a stormy sky, navy darkness and brass candlelight, dramatic chiaroscuro, cinematic composition, no text",
+          "hareket_prompt": "Slow push-in toward the chessboard, candle flames flickering, faint lightning glow at the windows"
+        },
+        {
+          "cumle": 9,
+          "gorsel_prompt": "Romantic 19th-century oil painting of a lone fortress on a high plateau surrounded by mist, roads branching in several directions toward a dark horizon, muted brass sunset light breaking through navy clouds, chiaroscuro, visible brushstrokes, no text",
+          "hareket_prompt": "Slow pull-back revealing the plateau, mist rolling gently, clouds drifting across the fading light"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "damga",
+          "cumle": 2,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "ANADOLU\nANALYSIS",
+          "alt": "28 December 2026"
+        },
+        {
+          "tur": "kartlar",
+          "cumle": 4,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "UNITED STATES",
+              "unvan": "War and its direct consequences",
+              "cumle": 4
+            },
+            {
+              "ulke": "ECONOMY",
+              "unvan": "Conditions inside Iran",
+              "cumle": 5
+            },
+            {
+              "ulke": "OPPOSITION",
+              "unvan": "Political groups",
+              "cumle": 6
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 8,
+          "satirlar": [
+            "Crises.",
+            "Pressures.",
+            "New **balances**."
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        }
+      ],
+      "aciklama": "Tehran's 2027 agenda: crises, pressures and new balances\n\nIn an analysis published by Anadolu Agency on 28 December 2026, Hakkı Uygur examines the challenges Iran will face in the new year.\n\nAccording to Uygur, these challenges are not limited to the direct consequences of the war with the United States, the economic conditions the country is in, or opposition political groups. His analysis frames Tehran's coming year around crises, pressures and shifting balances.\n\nSource: Hakkı Uygur, Anadolu Agency (Anadolu Ajansı) Analysis\n\n#Iran #Tehran #MiddleEast #Geopolitics #USIran #IranEconomy #Analysis #2027 #IlmSanat",
+      "tur": "analiz",
+      "kaynaklar": [
+        {
+          "ad": "Anadolu Ajansı Analiz",
+          "baslik": "Tahran'ın 2027 ajandası: Krizler, baskılar ve yeni dengeler",
+          "link": "https://www.aa.com.tr/tr/analiz/tahranin-2027-ajandasi-krizler-baskilar-ve-yeni-dengeler/4173098"
+        }
+      ]
+    },
+    "sonuc": "📸 Instagram: https://www.instagram.com/reel/Dhfjz94toaY/\n\n🎵 TikTok taslağı: gelen kutuna gönderildi — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
+    "tiktokTamam": true
   }
 }
