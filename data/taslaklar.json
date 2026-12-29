@@ -16271,5 +16271,136 @@
     "tur": "haber",
     "durum": "kacirildi",
     "guncelleme": "2026-12-28T20:54:03.069Z"
+  },
+  "2026-12-29_0900_haber": {
+    "zaman": "2026-12-29T08:00:00.000Z",
+    "tur": "haber",
+    "durum": "kacirildi",
+    "guncelleme": "2026-12-29T11:26:12.913Z"
+  },
+  "2026-12-29_1400_analiz": {
+    "zaman": "2026-12-29T13:00:00.000Z",
+    "tur": "analiz",
+    "durum": "paylasildi",
+    "guncelleme": "2026-12-29T13:01:44.801Z",
+    "video": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-29_1400_analiz/video.mp4",
+    "driveUrl": "https://drive.usercontent.google.com/download?id=1ptzIn_RlUTReNRu67rfDlXpXxl0Czojn&export=download&confirm=t",
+    "kapak": "/home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-12-29_1400_analiz/kapak_kucuk.jpg",
+    "aciklama": "Gallabat Crisis: A New Threshold for Sudan–Ethiopia\n\nAn analysis published by Anadolu Agency (Anadolu Ajansı, Analysis section) describes the Gallabat crisis as a new threshold in the long-running tension between Sudan and Ethiopia.\n\n\nThis video summarises the framing of the analysis; readers are encouraged to consult the original article for the author's full argument.\n\nSource: Anadolu Agency (Anadolu Ajansı) – Analysis\n\n#Sudan #Ethiopia #Gallabat #HornOfAfrica #Geopolitics #Africa #RegionalSecurity #Analysis #IlmSanat",
+    "baslik": "Gallabat Crisis: A New Threshold for Sudan–Ethiopia",
+    "plan": {
+      "etiket": "ANALYSIS",
+      "baslik": "**Gallabat** Crisis: A New **Threshold** for Sudan–Ethiopia",
+      "hook_satirlar": [
+        "Sudan–Ethiopia tension",
+        "has a new threshold:",
+        "**Gallabat**"
+      ],
+      "cumleler": [
+        "In the Sudan–Ethiopia standoff, one name now marks a new threshold: Gallabat.",
+        "That is the framing of a new analysis from Anadolu Agency.",
+        "Tension between Khartoum and Addis Ababa is not new.",
+        "But the analysis presents the Gallabat crisis as a step beyond what came before.",
+        "The episode is no longer only a matter between two capitals.",
+        "It has drawn reactions from across the region.",
+        "The analysis weighs those regional responses alongside the crisis itself.",
+        "For two neighbours, every new threshold raises the stakes.",
+        "Gallabat is now the name to watch."
+      ],
+      "sahneler": [
+        {
+          "cumle": 0,
+          "gorsel_prompt": "Antique copperplate engraving style map of the Horn of Africa and the Nile basin, rendered as a 19th-century academic oil painting, dark desaturated navy and muted brass tones, a single small border settlement glowing faintly under dramatic chiaroscuro, cinematic vertical composition, visible brushstrokes, no text or letters",
+          "hareket_prompt": "Slow push-in toward the glowing settlement on the map, faint candlelight flicker across the parchment"
+        },
+        {
+          "cumle": 1,
+          "gorsel_prompt": "Dim 19th-century study with a heavy wooden desk, scattered dispatches without legible writing, brass compass and oil lamp, navy shadows and muted brass highlights, dramatic chiaroscuro, academic oil painting with visible brushstrokes, no text or letters",
+          "hareket_prompt": "Gentle lateral drift across the desk, lamp flame flickering softly"
+        },
+        {
+          "cumle": 3,
+          "gorsel_prompt": "Wide semi-arid borderland at dusk, a lone dirt road crossing low hills toward a distant small town of mud-brick houses, storm clouds gathering, dark navy sky and muted brass light, dramatic chiaroscuro, 19th-century academic oil painting, cinematic vertical composition, no people's faces, no text",
+          "hareket_prompt": "Slow push-in along the road, clouds drifting gradually overhead"
+        },
+        {
+          "cumle": 4,
+          "gorsel_prompt": "Two distant city silhouettes on opposite horizons facing each other across a darkened plain, symbolic composition, navy and muted brass palette, dramatic chiaroscuro, 19th-century oil painting with visible brushstrokes, no flags, no text",
+          "hareket_prompt": "Slow pull-back revealing both horizons, light mist drifting across the plain"
+        },
+        {
+          "cumle": 5,
+          "gorsel_prompt": "Antique engraved map table seen from above with several brass markers placed around a central region, silhouettes of unseen observers' hands at the edges, dark navy and brass tones, chiaroscuro lighting, 19th-century academic oil painting, no faces, no text or letters",
+          "hareket_prompt": "Slow overhead drift across the map, soft flicker of lamplight"
+        },
+        {
+          "cumle": 7,
+          "gorsel_prompt": "A lone watchtower silhouette on a hill above a quiet border town at night, faint lanterns glowing, heavy clouds over a navy sky with brass moonlight, dramatic chiaroscuro, 19th-century academic oil painting, cinematic vertical composition, visible brushstrokes, no text",
+          "hareket_prompt": "Very slow push-in toward the watchtower, clouds drifting and lanterns flickering gently"
+        }
+      ],
+      "grafikler": [
+        {
+          "tur": "kartlar",
+          "cumle": 2,
+          "satirlar": [],
+          "kartlar": [
+            {
+              "ulke": "SUDAN",
+              "unvan": "Capital: Khartoum",
+              "cumle": 2
+            },
+            {
+              "ulke": "ETHIOPIA",
+              "unvan": "Capital: Addis Ababa",
+              "cumle": 2
+            }
+          ],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "damga",
+          "cumle": 3,
+          "satirlar": [],
+          "kartlar": [],
+          "ust": "NEW\nTHRESHOLD",
+          "alt": "Gallabat crisis"
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 5,
+          "satirlar": [
+            "A bilateral dispute",
+            "now a **regional** concern"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        },
+        {
+          "tur": "buyuk",
+          "cumle": 8,
+          "satirlar": [
+            "The name to watch:",
+            "**Gallabat**"
+          ],
+          "kartlar": [],
+          "ust": "",
+          "alt": ""
+        }
+      ],
+      "aciklama": "Gallabat Crisis: A New Threshold for Sudan–Ethiopia\n\nAn analysis published by Anadolu Agency (Anadolu Ajansı, Analysis section) describes the Gallabat crisis as a new threshold in the long-running tension between Sudan and Ethiopia.\n\n\nThis video summarises the framing of the analysis; readers are encouraged to consult the original article for the author's full argument.\n\nSource: Anadolu Agency (Anadolu Ajansı) – Analysis\n\n#Sudan #Ethiopia #Gallabat #HornOfAfrica #Geopolitics #Africa #RegionalSecurity #Analysis #IlmSanat",
+      "tur": "analiz",
+      "kaynaklar": [
+        {
+          "ad": "Anadolu Ajansı Analiz",
+          "baslik": "Sudan-Etiyopya geriliminde yeni eşik: Gallabat krizi ve bölgesel tepkiler",
+          "link": "https://www.aa.com.tr/tr/analiz/sudan-etiyopya-geriliminde-yeni-esik-gallabat-krizi-ve-bolgesel-tepkiler/4174285"
+        }
+      ]
+    },
+    "sonuc": "📸 Instagram: https://www.instagram.com/reel/DhiIqSnIP74/\n\n🎵 TikTok taslağı: gelen kutuna gönderildi — TikTok'ta Gelen Kutusu → sistem bildirimlerinden ya da Profil → Taslaklar'dan açıp paylaşabilirsin.",
+    "tiktokTamam": true
   }
 }
