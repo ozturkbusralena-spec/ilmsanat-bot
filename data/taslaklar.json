@@ -16415,5 +16415,18 @@
     "durum": "hata",
     "guncelleme": "2026-12-30T06:36:56.232Z",
     "hata": "Claude API kredisi yok. platform.claude.com → Settings → Billing'den kredi yüklenmeli (5 $ yeterli)."
+  },
+  "2026-12-30_1400_analiz": {
+    "zaman": "2026-12-30T13:00:00.000Z",
+    "tur": "analiz",
+    "durum": "kacirildi",
+    "guncelleme": "2026-12-30T14:40:41.858Z"
+  },
+  "2026-12-30_1800_haber": {
+    "zaman": "2026-12-30T17:00:00.000Z",
+    "tur": "haber",
+    "durum": "hata",
+    "guncelleme": "2026-12-30T14:40:53.627Z",
+    "hata": "Claude API kredisi yok. platform.claude.com → Settings → Billing'den kredi yüklenmeli (5 $ yeterli)."
   }
 }
