@@ -16408,5 +16408,12 @@
     "tur": "haber",
     "durum": "kacirildi",
     "guncelleme": "2026-12-29T18:59:03.268Z"
+  },
+  "2026-12-30_0900_haber": {
+    "zaman": "2026-12-30T08:00:00.000Z",
+    "tur": "haber",
+    "durum": "hata",
+    "guncelleme": "2026-12-30T06:36:56.232Z",
+    "hata": "Claude API kredisi yok. platform.claude.com → Settings → Billing'den kredi yüklenmeli (5 $ yeterli)."
   }
 }
