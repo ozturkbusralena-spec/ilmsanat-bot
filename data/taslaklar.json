@@ -16428,5 +16428,12 @@
     "durum": "hata",
     "guncelleme": "2026-12-30T14:40:53.627Z",
     "hata": "Claude API kredisi yok. platform.claude.com → Settings → Billing'den kredi yüklenmeli (5 $ yeterli)."
+  },
+  "2026-12-31_0900_haber": {
+    "zaman": "2026-12-31T08:00:00.000Z",
+    "tur": "haber",
+    "durum": "hata",
+    "guncelleme": "2026-12-31T08:19:39.031Z",
+    "hata": "Claude API kredisi yok. platform.claude.com → Settings → Billing'den kredi yüklenmeli (5 $ yeterli)."
   }
 }
