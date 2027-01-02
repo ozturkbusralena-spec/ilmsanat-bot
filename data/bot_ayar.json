@@ -1,10 +1,10 @@
 {
   "durdu": false,
-  "saglikTarihi": "2027-01-01",
+  "saglikTarihi": "2027-01-02",
   "epostaAlarmlari": {
-    "saglik": "2027-01-01",
-    "kacirildi_2027-01-01_0900_haber": "2027-01-01",
-    "uretim_2027-01-01_1400_analiz": "2027-01-01",
-    "uretim_2027-01-01_1800_haber": "2027-01-01"
+    "saglik": "2027-01-02",
+    "kacirildi_2027-01-02_0900_haber": "2027-01-02",
+    "kacirildi_2027-01-02_1100_tablo": "2027-01-02",
+    "uretim_2027-01-02_1400_analiz": "2027-01-02"
   }
 }

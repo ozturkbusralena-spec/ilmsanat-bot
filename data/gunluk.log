@@ -1,16 +1,3 @@
-14.11.2026, 07:00:31 Tek tur başladı
-14.11.2026, 07:00:32 [2026-11-14_0900_haber] üretim başladı (haber)
-14.11.2026, 07:00:49 Seçilen haber: Al Jazeera — Trump, Xi and Putin to hold first three-way summit in China (Trump, Xi ve Putin'in Çin'de Iran savaşını ve nükleer silahları görüşeceği ilk üçlü zirve, büyük güç jeopolitiğinin Orta Doğu ile kesiştiği günün en önemli gelişmesi ve henüz işlenmedi.)
-14.11.2026, 07:01:11 [2026-11-14_0900_haber] Magnific: ses, görseller, müzik…
-14.11.2026, 07:01:34 [2026-11-14_0900_haber] Kling hareket klipleri (2)…
-14.11.2026, 07:05:05 [2026-11-14_0900_haber] Remotion kurgusu…
-14.11.2026, 07:10:20 [2026-11-14_0900_haber] Video hazır: /home/runner/work/ilmsanat-bot/ilmsanat-bot/data/isler/2026-11-14_0900_haber/video.mp4
-14.11.2026, 07:10:31 Tek tur bitti
-14.11.2026, 07:58:30 Tek tur başladı
-14.11.2026, 07:58:34 Tek tur bitti
-14.11.2026, 08:54:26 Tek tur başladı
-14.11.2026, 08:54:27 Paylaşım saati bekleniyor (09:00)
-14.11.2026, 09:00:04 Instagram: video işleniyor…
 14.11.2026, 09:00:53 TikTok: video yükleniyor… v_inbox_file~v2.7707933995795286038
 14.11.2026, 09:03:48 Tek tur bitti
 14.11.2026, 09:39:02 Tek tur başladı
@@ -1998,3 +1985,16 @@ Dün: 0/3 paylaşıldı
 2.1.2027, 00:50:26 Tek tur bitti
 2.1.2027, 05:17:22 Tek tur başladı
 2.1.2027, 05:17:27 Tek tur bitti
+2.1.2027, 12:35:15 Tek tur başladı
+2.1.2027, 12:35:18 ALARM Sabah kontrolünde sorun var, düzeltilmezse paylaşımlar duracak:
+• Claude API: kredi bitti (platform.claude.com → Billing)
+
+Dün: 0/3 paylaşıldı
+• 09:00 kacirildi
+• 14:00 hata
+• 18:00 hata
+2.1.2027, 12:35:18 ALARM 09:00 HABER kaçırıldı: o saatlerde bot hiç çalışmadı (GitHub zamanlayıcısı gecikti).
+2.1.2027, 12:35:18 ALARM 11:00 PAZAR TABLOSU kaçırıldı: o saatlerde bot hiç çalışmadı (GitHub zamanlayıcısı gecikti).
+2.1.2027, 12:35:18 [2027-01-02_1400_analiz] üretim başladı (analiz)
+2.1.2027, 12:35:25 ALARM ANALİZ taslağı (14:00) hazırlanamadı: Claude API kredisi yok. platform.claude.com → Settings → Billing'den kredi yüklenmeli (5 $ yeterli).
+2.1.2027, 12:35:25 Tek tur bitti
